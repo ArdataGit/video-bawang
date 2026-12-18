@@ -49,8 +49,8 @@ def base(meta, label=None, prog=0.0):
     d.ellipse((-260, H - 300, 300, H + 260), fill=(232, 246, 252))
     # header
     d.rounded_rectangle((60, 44, 60 + 54, 98), 14, fill=PRI)
-    d.text((87, 71), "U", font=F("pb", 32), fill="white", anchor="mm")
-    d.text((128, 50), "ujikom.id", font=F("pb", 34), fill=INK)
+    d.text((87, 71), meta.get("logo_letter", meta["cta_domain"][0].upper()), font=F("pb", 32), fill="white", anchor="mm")
+    d.text((128, 50), meta["cta_domain"], font=F("pb", 34), fill=INK)
     if label:
         f = F("ps", 24); tw = d.textlength(label, font=f)
         d.rounded_rectangle((W - 80 - tw - 40, 50, W - 80, 96), 23, fill=CARD, outline=LINE, width=2)
@@ -71,14 +71,14 @@ def title_slide(meta, big, small, prog, tag=None):
     para(d, (120, y + 24), small, F("im", 36), SUB, 1450)
     return im
 
-def list_slide(meta, head, items, prog, num=None, flow=False):
+def list_slide(meta, head, items, prog, num=None, flow=False, notes=None):
     im, d = base(meta, meta["chip"], prog)
     x, y = 120, 170
     if num:
         d.text((x, y), num, font=F("pb", 30), fill=PRI2); y += 50
     d.text((x, y), head, font=F("pb", 60), fill=INK); y += 120
     if flow:
-        n = len(items); bw = 360; gap = (W - 240 - n * bw) // (n - 1)
+        n = len(items); bw = min(360, (W - 240 - (n - 1) * 64) // n); gap = (W - 240 - n * bw) // (n - 1)
         for i, t in enumerate(items):
             bx = 120 + i * (bw + gap)
             col = OK if i == n - 1 else PRI
@@ -90,7 +90,7 @@ def list_slide(meta, head, items, prog, num=None, flow=False):
             if i < n - 1:
                 ax = bx + bw + 14; d.polygon([(ax, y + 60), (ax + gap - 28, y + 75), (ax, y + 90)], fill=PRI2)
         y += 210
-        items = meta.get("_flow_notes", [])
+        items = notes if notes is not None else meta.get("_flow_notes", [])
     for t in items:
         d.ellipse((x, y + 14, x + 22, y + 36), fill=PRI)
         y = para(d, (x + 48, y), t, F("im", 38), INK, 1600) + 26
@@ -147,11 +147,12 @@ def q_slide(meta, i, q, stage, prog):
 def cta_slide(meta, prog):
     im, d = base(meta, meta["chip"], prog)
     d.rounded_rectangle((120, 220, W - 120, 860), 40, fill=PRI)
-    d.text((W // 2, 360), "Latihan Soal UKP Lengkap", font=F("pb", 70), fill="white", anchor="mm")
-    d.text((W // 2, 450), "Pembahasan detail + simulasi CAT seperti ujian asli", font=F("im", 38), fill=(220, 232, 255), anchor="mm")
+    c = meta.get("cta_slide", {"title": "Latihan Soal UKP Lengkap", "sub": "Pembahasan detail + simulasi CAT seperti ujian asli", "foot": "Siapkan diri sebelum periode UKP 2027 dibuka"})
+    d.text((W // 2, 360), c["title"], font=F("pb", 70), fill="white", anchor="mm")
+    d.text((W // 2, 450), c["sub"], font=F("im", 38), fill=(220, 232, 255), anchor="mm")
     d.rounded_rectangle((W // 2 - 330, 560, W // 2 + 330, 690), 65, fill="white")
     d.text((W // 2, 625), meta["cta_domain"], font=F("pb", 64), fill=PRI, anchor="mm")
-    d.text((W // 2, 780), "Siapkan diri sebelum periode UKP 2027 dibuka", font=F("im", 34), fill="white", anchor="mm")
+    d.text((W // 2, 780), c["foot"], font=F("im", 34), fill="white", anchor="mm")
     return im
 
 # ---------- cue ----------
@@ -171,8 +172,45 @@ def main():
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav],
                                capture_output=True, text=True).stdout)
     qs = meta["questions"]; meta["nq"] = len(qs); meta["chip"] = meta.get("chip", "UKP BPPK 2027 • Tingkat A")
-    inf = meta["info"]; ords = ["pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh", "kedelapan", "kesembilan", "kesepuluh"]
+    inf = meta.get("info", {}); ords = ["pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh", "kedelapan", "kesembilan", "kesepuluh"]
     S = []  # (start, maker)
+    t = 0.0
+    if "sections" in meta:
+        build_generic(meta, words, S)
+    else:
+        build_legacy(meta, words, S, qs, inf, ords)
+    finish(meta, S, dur, wav, out, stills)
+
+def add_questions(meta, words, S, t):
+    ords = ["pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh", "kedelapan", "kesembilan", "kesepuluh"]
+    for i, q in enumerate(meta["questions"]):
+        t = find(words, f"Soal {ords[i]}", t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 0, p)))
+        t = find(words, "Jawabannya", t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 1, p)))
+        t = find(words, "Jebakan", t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 2, p)))
+        t = find(words, q.get("trick_cue", "Trik"), t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 3, p)))
+    return t
+
+def build_generic(meta, words, S):
+    """sections: [{cue, type: title|list|flow|questions|cta, ...}]; section pertama tanpa cue (mulai 0)."""
+    t = 0.0
+    for k, sec in enumerate(meta["sections"]):
+        ty = sec["type"]
+        if ty == "questions":
+            t = add_questions(meta, words, S, t); continue
+        if k: t = find(words, sec["cue"], t)
+        if ty == "title":
+            mk = lambda p, s=sec: title_slide(meta, s["big"], s.get("small", ""), p, s.get("tag"))
+        elif ty == "list":
+            mk = lambda p, s=sec: list_slide(meta, s["head"], s["items"], p, s.get("num"))
+        elif ty == "flow":
+            mk = lambda p, s=sec: list_slide(meta, s["head"], s["flow_items"], p, s.get("num"), flow=True, notes=s.get("notes", []))
+        elif ty == "cta":
+            mk = lambda p: cta_slide(meta, p)
+        else:
+            raise SystemExit(f"type section tidak dikenal: {ty}")
+        S.append((t, mk))
+
+def build_legacy(meta, words, S, qs, inf, ords):
     t = 0.0
     S.append((0.0, lambda p: title_slide(meta, meta["hook_big"], meta["hook_small"], p, "MULAI 1 JANUARI 2027")))
     t = find(words, "Halo", 0); S.append((t, lambda p: title_slide(meta, meta["title"], "Kenapa wajib • Jadwal & cara daftar • Kisi-kisi • 10 soal + pembahasan", p, "UJI KOMPETENSI PERPAJAKAN")))
@@ -190,6 +228,8 @@ def main():
         t = find(words, cue, t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 3, p)))
     t = find(words, "Itu tadi", t); S.append((t, lambda p: list_slide(meta, "Strategi Waktu", meta["strategi"], p)))
     t = find(words, "Kalau Anda ingin latihan", t); S.append((t, lambda p: cta_slide(meta, p)))
+
+def finish(meta, S, dur, wav, out, stills):
     os.makedirs("build/frames", exist_ok=True)
     lst = []
     for k, (st, mk) in enumerate(S):

@@ -1,0 +1,211 @@
+{
+  "slug": "soal-tes-masuk-sma-terpadu-krida-nusantara-2027",
+  "platform": "utbk",
+  "cta_domain": "utbk.or.id",
+  "format": "youtube-16x9",
+  "chip": "SPMB Krida Nusantara 2027/2028",
+  "title": "Soal Tes Masuk SMA Terpadu Krida Nusantara 2027/2028 + Pembahasan",
+  "source": "https://utbk.or.id/soal-tes-masuk-sma-terpadu-krida-nusantara/",
+  "cta": "Latihan soal lengkap di utbk.or.id",
+  "cta_slide": {
+    "title": "Latihan Soal Lengkap",
+    "sub": "Matematika, IPA, B. Indonesia, B. Inggris + pembahasan",
+    "foot": "Tes seleksi 27 Januari - 4 Februari 2027. Mulai latihan sekarang."
+  },
+  "sections": [
+    {"type": "title", "tag": "SPMB 2027/2028", "big": "Biaya tes seleksinya Rp3,6 juta.", "small": "Jangan sampai gagal karena tidak pernah lihat bentuk soalnya."},
+    {"cue": "Halo", "type": "title", "tag": "SMA TERPADU KRIDA NUSANTARA", "big": "Soal Tes Masuk SMA Terpadu Krida Nusantara 2027/2028", "small": "Jadwal & tahapan • Syarat • Kisi-kisi • 10 soal + pembahasan • Tips tes jasmani"},
+    {"cue": "Pertama", "type": "list", "num": "01", "head": "Jadwal SPMB 2027/2028", "items": [
+      "Registrasi daring: 19 Oktober 2026 - 16 Januari 2027",
+      "Kirim berkas fisik paling lambat 21 Januari 2027 (cap pos)",
+      "Verifikasi berkas, nomor tes dikirim lewat email (cek folder spam)",
+      "Pelaksanaan tes: 27 Januari - 4 Februari 2027",
+      "Pengumuman kelulusan: 20 Maret 2027"]},
+    {"cue": "Kedua", "type": "flow", "num": "02", "head": "Tahapan Seleksi", "flow_items": [
+      "Registrasi daring", "Bayar biaya tes Rp3,6 juta", "Kirim berkas fisik", "Ikuti rangkaian tes", "Pengumuman"],
+      "notes": [
+        "Rangkaian tes: akademik, psikotes, kesehatan, wawancara, kesegaran jasmani",
+        "Rp3,6 juta adalah biaya tes seleksi, bukan biaya sekolah"]},
+    {"cue": "Ketiga", "type": "list", "num": "03", "head": "Syarat Utama", "items": [
+      "Siswa kelas IX SMP/sederajat, lulus tahun pelajaran 2026/2027",
+      "Nilai rapor minimal 70: Matematika, IPA, IPS, B. Indonesia, B. Inggris",
+      "Rata-rata rapor semester 1-4 minimal 80",
+      "Tidak pernah tinggal kelas, bukan siswa pindahan/lulusan tahun lalu",
+      "Sehat dan bersedia tinggal di asrama (berkacamata tetap boleh)"]},
+    {"cue": "Keempat", "type": "list", "num": "04", "head": "Kisi-kisi Tes Akademik", "items": [
+      "Matematika: aljabar, fungsi kuadrat, aritmetika sosial, geometri, statistika, peluang",
+      "IPA: gaya & gerak, energi, listrik, optik, sel, organ tubuh, genetika, ekosistem",
+      "B. Indonesia: ide pokok, EYD, kata baku, kalimat efektif, penalaran verbal",
+      "B. Inggris: reading, grammar, tenses, passive voice, vocabulary"]},
+    {"cue": "Sekarang kita masuk", "type": "title", "tag": "SESI SOAL", "big": "Saatnya Latihan!", "small": "10 soal pilihan dari 4 mapel. Jawab dulu sebelum pembahasan muncul."},
+    {"type": "questions"},
+    {"cue": "Itu tadi", "type": "list", "num": "05", "head": "Tips Tes Kesegaran Jasmani", "items": [
+      "Latihan rutin 3-4 kali seminggu mulai sekarang, jangan sistem kebut",
+      "Lari: bangun daya tahan dengan lari 12 menit + lari interval",
+      "Push-up: badan lurus, dada turun dekat lantai, jangan setengah gerakan",
+      "Sit-up: gerakan penuh dan berirama, napas teratur",
+      "Hari H: tidur cukup, sarapan ringan 2 jam sebelum tes, pemanasan"]},
+    {"cue": "Kalau Anda ingin latihan", "type": "cta"}
+  ],
+  "questions": [
+    {
+      "materi": "Matematika",
+      "q": "Harga sebuah tas setelah mendapat diskon 20%, lalu diskon tambahan 10%, adalah Rp144.000. Berapa harga awal tas tersebut?",
+      "options": ["Rp180.000", "Rp200.000", "Rp205.700", "Rp190.000", "Rp172.800"],
+      "answer": "B",
+      "steps": [
+        "Diskon 20% -> sisa 80% = 0,8",
+        "Diskon tambahan 10% -> sisa 90% = 0,9",
+        "Harga akhir = 0,8 x 0,9 x harga awal = 0,72 x harga awal",
+        "Harga awal = 144.000 : 0,72 = Rp200.000"
+      ],
+      "trap": "Diskon 20% + 10% dianggap 30%, sehingga 144.000 : 0,7 = Rp205.700. Diskon bertingkat tidak dijumlahkan.",
+      "trick": "Diskon bertingkat: kalikan sisa persennya (0,8 x 0,9 = 0,72), lalu bagi harga akhir dengan angka itu."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Koordinat titik puncak grafik fungsi f(x) = x² - 6x + 5 adalah ...",
+      "options": ["(-3, 32)", "(3, 4)", "(6, 5)", "(3, -4)", "(-3, -4)"],
+      "answer": "D",
+      "steps": [
+        "a = 1, b = -6, c = 5",
+        "x puncak = -b / 2a = -(-6) / 2 = 3",
+        "y puncak = f(3) = 9 - 18 + 5 = -4",
+        "Titik puncak (3, -4); a > 0 sehingga titik minimum"
+      ],
+      "trap": "Lupa tanda minus pada -b/2a sehingga x = -3, lalu memilih (-3, 32) atau (-3, -4).",
+      "trick": "Cari x dulu dengan -b/2a, lalu substitusi ke f(x). Cek cepat: akar 1 dan 5, puncak tepat di tengah, x = 3."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Dua dadu dilempar bersamaan satu kali. Peluang muncul jumlah mata dadu 8 adalah ...",
+      "options": ["5/36", "1/6", "1/12", "5/18", "7/36"],
+      "answer": "A",
+      "steps": [
+        "Ruang sampel dua dadu: 6 x 6 = 36",
+        "Pasangan berjumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2)",
+        "Banyak kejadian = 5",
+        "Peluang = 5/36"
+      ],
+      "trap": "Menganggap (2,6) dan (6,2) sama, sehingga hanya 3 kejadian (1/12). Dua dadu itu berbeda, urutan dihitung.",
+      "trick": "Jumlah 2 sampai 7 punya kejadian 1-2-3-4-5-6, lalu turun lagi: jumlah 8 = 5 kejadian."
+    },
+    {
+      "materi": "IPA - Fisika",
+      "q": "Sebuah mobil bermassa 1.200 kg bergerak dari keadaan diam hingga mencapai kecepatan 20 m/s dalam waktu 8 sekon. Besar gaya resultan yang bekerja pada mobil adalah ...",
+      "options": ["2.500 N", "24.000 N", "9.600 N", "1.920 N", "3.000 N"],
+      "answer": "E",
+      "steps": [
+        "Percepatan a = Δv / t = (20 - 0) / 8 = 2,5 m/s²",
+        "Hukum II Newton: F = m x a",
+        "F = 1.200 x 2,5",
+        "F = 3.000 N"
+      ],
+      "trap": "Langsung mengalikan massa dengan kecepatan (1.200 x 20 = 24.000). Itu momentum, bukan gaya.",
+      "trick": "Gaya butuh percepatan: F = m x Δv / Δt. Cari a dulu, baru kalikan massa."
+    },
+    {
+      "materi": "IPA - Fisika",
+      "q": "Dua resistor 6 Ω dan 3 Ω disusun paralel, lalu dihubungkan ke baterai 12 V. Kuat arus total yang mengalir adalah ...",
+      "options": ["1,33 A", "2 A", "4 A", "6 A", "8 A"],
+      "answer": "D",
+      "steps": [
+        "Paralel: 1/Rp = 1/6 + 1/3 = 1/6 + 2/6 = 3/6",
+        "Rp = 2 Ω",
+        "Hukum Ohm: I = V / R = 12 / 2",
+        "I = 6 A"
+      ],
+      "trap": "Hambatan dijumlah seperti seri (9 Ω), hasilnya 1,33 A. Ingat: susunan paralel membuat hambatan total lebih kecil.",
+      "trick": "Dua resistor paralel: Rp = (R1 x R2) / (R1 + R2) = 18 / 9 = 2 Ω."
+    },
+    {
+      "materi": "IPA - Biologi",
+      "q": "Tanaman bunga merah (MM) disilangkan dengan bunga putih (mm). Merah dominan penuh terhadap putih. Jika F1 disilangkan sesamanya, perbandingan fenotipe F2 adalah ...",
+      "options": ["1 : 2 : 1", "9 : 3 : 3 : 1", "1 : 1", "2 : 1", "3 merah : 1 putih"],
+      "answer": "E",
+      "steps": [
+        "P: MM x mm -> F1 semua Mm (merah)",
+        "F1 x F1: Mm x Mm",
+        "F2 genotipe: 1 MM : 2 Mm : 1 mm",
+        "Fenotipe: MM + Mm = merah (3), mm = putih (1) -> 3 : 1"
+      ],
+      "trap": "Memilih 1 : 2 : 1. Itu perbandingan genotipe, bukan fenotipe. 9 : 3 : 3 : 1 untuk persilangan dua sifat (dihibrid).",
+      "trick": "Monohibrid dominan penuh: fenotipe 3 : 1, genotipe 1 : 2 : 1. Cek dulu soal minta fenotipe atau genotipe."
+    },
+    {
+      "materi": "B. Indonesia",
+      "q": "Kalimat berikut yang seluruh katanya baku sesuai KBBI adalah ...",
+      "options": [
+        "Hasil analisa itu akan dibahas pada rapat besok.",
+        "Petugas apotik menjelaskan aturan minum obat.",
+        "Kami mengurus surat izin di kantor kelurahan.",
+        "Siswa wajib mengikuti praktek kimia setiap Senin.",
+        "Jadual ujian diumumkan melalui laman sekolah."
+      ],
+      "answer": "C",
+      "steps": [
+        "analisa -> baku: analisis",
+        "apotik -> baku: apotek",
+        "praktek -> baku: praktik",
+        "jadual -> baku: jadwal; izin sudah baku, jadi C benar"
+      ],
+      "trap": "Kata tidak baku seperti analisa dan praktek terasa wajar karena sering dipakai sehari-hari.",
+      "trick": "Hafalkan pasangan yang sering keluar: analisis, apotek, praktik, jadwal, izin, kualitas, risiko, nasihat."
+    },
+    {
+      "materi": "B. Indonesia",
+      "q": "Kalimat efektif terdapat pada ...",
+      "options": [
+        "Bagi para peserta-peserta diharap hadir tepat waktu.",
+        "Para peserta diharapkan hadir tepat waktu.",
+        "Kepada peserta diharapkan agar supaya hadir tepat waktu.",
+        "Para peserta sekalian harap hadir pada tepat waktunya.",
+        "Dengan hadirnya para peserta maka acara dimulai."
+      ],
+      "answer": "B",
+      "steps": [
+        "A: 'para' + kata ulang = makna jamak ganda; 'Bagi' menghilangkan subjek",
+        "C: 'Kepada' menghilangkan subjek; 'agar supaya' pemborosan kata",
+        "D: susunan kata rancu; E: 'dengan... maka' membuat subjek kabur",
+        "B: subjek (para peserta) dan predikat (diharapkan) jelas, hemat kata"
+      ],
+      "trap": "Kalimat yang terdengar sopan dan resmi, seperti 'Kepada peserta diharapkan', justru tidak efektif karena tidak punya subjek.",
+      "trick": "Cek tiga hal: ada subjek-predikat, tidak ada kata mubazir (para + kata ulang, agar supaya), dan susunan logis."
+    },
+    {
+      "materi": "B. Inggris",
+      "q": "\"The school principal announces the test results every year.\" The passive form of the sentence is ...",
+      "options": [
+        "The test results are announced by the school principal every year.",
+        "The test results were announced by the school principal every year.",
+        "The test results is announced by the school principal every year.",
+        "The test results are announce by the school principal every year.",
+        "The test results have been announced by the school principal every year."
+      ],
+      "answer": "A",
+      "steps": [
+        "Kalimat aktif: Simple Present (announces)",
+        "Pola pasif Simple Present: am/is/are + V3",
+        "Subjek baru 'the test results' jamak -> are",
+        "V3 announce = announced -> are announced"
+      ],
+      "trap": "Mengubah tenses (were / have been), memakai 'is' untuk subjek jamak, atau lupa mengubah kata kerja ke V3.",
+      "trick": "Pasif = to be sesuai tenses aktif + V3. Tenses tidak boleh berubah, to be ikut subjek baru."
+    },
+    {
+      "materi": "B. Inggris",
+      "q": "By the time the bus arrived, the students ... at the stop for an hour.",
+      "options": ["waited", "have waited", "had been waiting", "are waiting", "will wait"],
+      "answer": "C",
+      "steps": [
+        "'By the time + Simple Past (arrived)' -> kejadian lain sudah lebih dulu",
+        "Kejadian yang lebih dulu memakai Past Perfect",
+        "Ada durasi 'for an hour' -> aktivitas berlangsung terus",
+        "Past Perfect Continuous: had been waiting"
+      ],
+      "trap": "Memilih 'waited' karena kalimatnya masa lampau, padahal penanda 'by the time' dan 'for an hour' menuntut past perfect.",
+      "trick": "By the time + past -> had + V3; ada 'for + durasi' -> had been + V-ing.",
+      "trick_cue": "Triknya"
+    }
+  ]
+}
