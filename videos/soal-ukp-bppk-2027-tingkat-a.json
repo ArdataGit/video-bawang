@@ -35,7 +35,13 @@
     {
       "materi": "PPh OP",
       "q": "Pak Budi menikah, istrinya tidak bekerja. Ia menanggung penuh 3 anak kandung dan 1 keponakan. Berapa PTKP Pak Budi untuk tahun pajak 2026?",
-      "options": ["Rp67.500.000", "Rp72.000.000", "Rp76.500.000", "Rp126.000.000", "Rp58.500.000"],
+      "options": [
+        "Rp67.500.000",
+        "Rp72.000.000",
+        "Rp76.500.000",
+        "Rp126.000.000",
+        "Rp58.500.000"
+      ],
       "answer": "B",
       "steps": [
         "PTKP diri sendiri: Rp54.000.000",
@@ -49,7 +55,13 @@
     {
       "materi": "PPh OP",
       "q": "Penghasilan Kena Pajak (PKP) Bu Rina setahun Rp300.000.000. Berapa PPh terutang menurut tarif Pasal 17 UU HPP?",
-      "options": ["Rp75.000.000", "Rp45.000.000", "Rp41.500.000", "Rp44.000.000", "Rp15.000.000"],
+      "options": [
+        "Rp75.000.000",
+        "Rp45.000.000",
+        "Rp41.500.000",
+        "Rp44.000.000",
+        "Rp15.000.000"
+      ],
       "answer": "D",
       "steps": [
         "Lapisan 1: 5% x 60 juta = 3 juta",
@@ -58,12 +70,19 @@
         "Total: 3 + 28,5 + 12,5 = Rp44.000.000"
       ],
       "trap": "Memakai lapisan lama (50 juta) menghasilkan 45 juta; mengalikan 25% ke seluruh PKP menghasilkan 75 juta.",
-      "trick": "Hafalkan batas lapisan UU HPP: 60 - 250 - 500 juta - 5 miliar, tarif 5-15-25-30-35%."
+      "trick": "Hafalkan batas lapisan UU HPP: 60 - 250 - 500 juta - 5 miliar, tarif 5-15-25-30-35%.",
+      "trick_cue": "Hafalkan"
     },
     {
       "materi": "KUP",
       "q": "Batas akhir penyampaian SPT Tahunan PPh Orang Pribadi tahun pajak 2026 dan sanksi denda bila terlambat adalah ...",
-      "options": ["31 Maret 2027; denda Rp100.000", "30 April 2027; denda Rp100.000", "31 Maret 2027; denda Rp1.000.000", "30 April 2027; denda Rp1.000.000", "31 Maret 2027; denda Rp500.000"],
+      "options": [
+        "31 Maret 2027; denda Rp100.000",
+        "30 April 2027; denda Rp100.000",
+        "31 Maret 2027; denda Rp1.000.000",
+        "30 April 2027; denda Rp1.000.000",
+        "31 Maret 2027; denda Rp500.000"
+      ],
       "answer": "A",
       "steps": [
         "Pasal 3 UU KUP: SPT Tahunan OP paling lama 3 bulan setelah akhir tahun pajak -> 31 Maret 2027",
@@ -77,7 +96,13 @@
     {
       "materi": "KUP",
       "q": "SKPKB untuk PT Maju dikirim tanggal 10 Februari 2027. Paling lambat kapan PT Maju dapat mengajukan keberatan?",
-      "options": ["10 Maret 2027", "10 April 2027", "10 Agustus 2027", "10 Februari 2028", "10 Mei 2027"],
+      "options": [
+        "10 Maret 2027",
+        "10 April 2027",
+        "10 Agustus 2027",
+        "10 Februari 2028",
+        "10 Mei 2027"
+      ],
       "answer": "E",
       "steps": [
         "Pasal 25 ayat (3) UU KUP: keberatan diajukan paling lama 3 bulan",
@@ -86,12 +111,19 @@
         "Syarat: pajak yang disetujui dalam pembahasan akhir hasil pemeriksaan wajib dilunasi dulu"
       ],
       "trap": "Menghitung dari tanggal surat diterima, atau tertukar dengan jangka waktu DJP memutus keberatan (12 bulan).",
-      "trick": "Keberatan & banding sama-sama 3 bulan; DJP memutus keberatan maksimal 12 bulan."
+      "trick": "Keberatan & banding sama-sama 3 bulan; DJP memutus keberatan maksimal 12 bulan.",
+      "trick_cue": "Ingat saja"
     },
     {
       "materi": "PPh Potput",
       "q": "PT Andalan membayar jasa konsultan manajemen kepada PT Bijak (ber-NPWP) sebesar Rp50.000.000 di luar PPN. Berapa PPh Pasal 23 yang dipotong?",
-      "options": ["Rp2.000.000", "Rp7.500.000", "Rp1.000.000", "Rp500.000", "Rp1.100.000"],
+      "options": [
+        "Rp2.000.000",
+        "Rp7.500.000",
+        "Rp1.000.000",
+        "Rp500.000",
+        "Rp1.100.000"
+      ],
       "answer": "C",
       "steps": [
         "Jasa konsultan termasuk jasa lain objek PPh Pasal 23",
@@ -105,7 +137,13 @@
     {
       "materi": "PPh Potput",
       "q": "Dalam skema tarif efektif rata-rata (TER) PP 58/2023, kapan pemotong menghitung PPh 21 pegawai tetap menggunakan tarif Pasal 17 secara setahun penuh?",
-      "options": ["Pada masa pajak terakhir (Desember, atau bulan pegawai berhenti bekerja)", "Setiap bulan sepanjang tahun", "Setiap akhir triwulan", "Saat pegawai melaporkan SPT Tahunan", "Pada masa pajak Januari"],
+      "options": [
+        "Pada masa pajak terakhir (Desember, atau bulan pegawai berhenti bekerja)",
+        "Setiap bulan sepanjang tahun",
+        "Setiap akhir triwulan",
+        "Saat pegawai melaporkan SPT Tahunan",
+        "Pada masa pajak Januari"
+      ],
       "answer": "A",
       "steps": [
         "Januari s.d. November: PPh 21 = TER bulanan x penghasilan bruto sebulan",
@@ -119,7 +157,13 @@
     {
       "materi": "PPN",
       "q": "Faktur pajak masukan masa Maret 2027 belum dikreditkan oleh PKP. Paling lambat pada masa pajak apa pajak masukan itu masih dapat dikreditkan?",
-      "options": ["April 2027", "Mei 2027", "Desember 2027", "Juni 2027", "Maret 2028"],
+      "options": [
+        "April 2027",
+        "Mei 2027",
+        "Desember 2027",
+        "Juni 2027",
+        "Maret 2028"
+      ],
       "answer": "D",
       "steps": [
         "Pasal 9 ayat (9a) UU PPN: pajak masukan boleh dikreditkan pada masa pajak tidak sama",
@@ -133,7 +177,13 @@
     {
       "materi": "PPN",
       "q": "Pernyataan yang tepat tentang PPN atas ekspor Barang Kena Pajak berwujud oleh PKP adalah ...",
-      "options": ["Dibebaskan dari PPN dan pajak masukannya tidak dapat dikreditkan", "Dikenai tarif 0% dan pajak masukan terkait tetap dapat dikreditkan", "Dikenai tarif 12% yang ditanggung pembeli luar negeri", "Dikenai tarif efektif 11% dengan DPP nilai lain 11/12", "Bukan objek PPN sehingga tidak perlu dilaporkan di SPT Masa PPN"],
+      "options": [
+        "Dibebaskan dari PPN dan pajak masukannya tidak dapat dikreditkan",
+        "Dikenai tarif 0% dan pajak masukan terkait tetap dapat dikreditkan",
+        "Dikenai tarif 12% yang ditanggung pembeli luar negeri",
+        "Dikenai tarif efektif 11% dengan DPP nilai lain 11/12",
+        "Bukan objek PPN sehingga tidak perlu dilaporkan di SPT Masa PPN"
+      ],
       "answer": "B",
       "steps": [
         "Ekspor BKP berwujud adalah objek PPN (Pasal 4 ayat (1) huruf f UU PPN)",
@@ -147,7 +197,13 @@
     {
       "materi": "Bea Meterai",
       "q": "Dokumen berikut yang terutang Bea Meterai Rp10.000 menurut UU 10/2020 adalah ...",
-      "options": ["Kuitansi pembayaran sebesar Rp5.000.000", "Kuitansi pembayaran sebesar Rp4.900.000", "Ijazah sarjana", "Struk belanja minimarket Rp2.000.000", "Surat perjanjian sewa rumah senilai Rp3.000.000"],
+      "options": [
+        "Kuitansi pembayaran sebesar Rp5.000.000",
+        "Kuitansi pembayaran sebesar Rp4.900.000",
+        "Ijazah sarjana",
+        "Struk belanja minimarket Rp2.000.000",
+        "Surat perjanjian sewa rumah senilai Rp3.000.000"
+      ],
       "answer": "E",
       "steps": [
         "Surat perjanjian adalah objek Bea Meterai berapa pun nilainya",
@@ -161,7 +217,13 @@
     {
       "materi": "Bea Meterai",
       "q": "Kuitansi senilai Rp10.000.000 dibuat tanggal 2 Mei 2027 dan diserahkan kepada pihak pembayar tanggal 5 Mei 2027. Kapan Bea Meterai terutang dan siapa pihak yang terutang?",
-      "options": ["2 Mei 2027; pembuat kuitansi", "5 Mei 2027; pembuat kuitansi", "5 Mei 2027; penerima kuitansi", "2 Mei 2027; penerima kuitansi", "Saat kuitansi dibayar lunas; kedua pihak"],
+      "options": [
+        "2 Mei 2027; pembuat kuitansi",
+        "5 Mei 2027; pembuat kuitansi",
+        "5 Mei 2027; penerima kuitansi",
+        "2 Mei 2027; penerima kuitansi",
+        "Saat kuitansi dibayar lunas; kedua pihak"
+      ],
       "answer": "C",
       "steps": [
         "Kuitansi adalah dokumen yang dibuat sepihak",
@@ -173,5 +235,13 @@
       "trick": "Sepihak: saat diserahkan, ditanggung penerima."
     }
   ],
-  "cta": "Latihan soal UKP lengkap dengan pembahasan di ujikom.id"
+  "cta": "Latihan soal UKP lengkap dengan pembahasan di ujikom.id",
+  "hook_big": "Brevet saja tidak cukup lagi untuk jadi kuasa wajib pajak.",
+  "hook_small": "Wajib lulus UKP dulu. Passing grade 60.",
+  "strategi": [
+    "100 soal dalam 210 menit: rata-rata ±2 menit per soal",
+    "Kerjakan dulu soal konsep yang cepat",
+    "Tandai soal hitungan panjang, kembali di akhir",
+    "Passing grade 60 dihitung dari nilai total"
+  ]
 }
