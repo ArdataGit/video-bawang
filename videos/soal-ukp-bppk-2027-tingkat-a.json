@@ -1,0 +1,177 @@
+{
+  "slug": "soal-ukp-bppk-2027-tingkat-a",
+  "platform": "ujikom",
+  "cta_domain": "ujikom.id",
+  "format": "youtube-16x9",
+  "title": "Soal Uji Kompetensi Perpajakan (UKP) BPPK 2027 Tingkat A + Pembahasan",
+  "hook": "Mulai 1 Januari 2027 brevet saja tidak cukup jadi kuasa wajib pajak. Wajib lulus UKP dulu, passing grade 60.",
+  "info": {
+    "kenapa_wajib": [
+      "PMK 44/2026: brevet & ijazah pajak hanya diakui sampai 31 Desember 2026",
+      "Mulai 1 Januari 2027 kuasa (pihak lain, termasuk karyawan) wajib punya SKT",
+      "Alur: lulus UKP -> SKK dari BPPK -> SKT dari Kemenkeu -> boleh jadi kuasa",
+      "PMK 55/2026: UKP diselenggarakan BPPK secara elektronik; SKK berlaku 3 tahun"
+    ],
+    "jadwal_daftar": [
+      "2026: 40 periode (26 Okt - 17 Des 2026); periode 2027 menunggu pengumuman BPPK",
+      "Daftar daring di klc.kemenkeu.go.id/sertifikasi, gratis",
+      "Lengkapi profil & dokumen -> verifikasi -> pilih periode & tingkat -> uji coba perangkat",
+      "Boleh langsung pilih Tingkat A, B, atau C (tidak berjenjang)"
+    ],
+    "format": [
+      "100 soal pilihan ganda, 210 menit (3,5 jam)",
+      "Online dari lokasi masing-masing, diawasi Zoom + AI proctoring",
+      "Passing grade 60 dari nilai total, bukan per materi; tanpa kalkulator (lembar hitung di CAT)"
+    ],
+    "kisi_kisi_A": [
+      "PPh Orang Pribadi & SPT PPh OP",
+      "KUP, PPSP & Pengadilan Pajak",
+      "PPh Potong/Pungut (21, 23, 26, 4(2))",
+      "PPN & SPT PPN",
+      "Bea Meterai"
+    ]
+  },
+  "questions": [
+    {
+      "materi": "PPh OP",
+      "q": "Pak Budi menikah, istrinya tidak bekerja. Ia menanggung penuh 3 anak kandung dan 1 keponakan. Berapa PTKP Pak Budi untuk tahun pajak 2026?",
+      "options": ["Rp67.500.000", "Rp72.000.000", "Rp76.500.000", "Rp126.000.000", "Rp58.500.000"],
+      "answer": "B",
+      "steps": [
+        "PTKP diri sendiri: Rp54.000.000",
+        "Tambahan kawin: Rp4.500.000",
+        "Tanggungan maksimal 3 orang: 3 x Rp4.500.000 = Rp13.500.000",
+        "Total: 54 + 4,5 + 13,5 = Rp72.000.000 (status K/3)"
+      ],
+      "trap": "Keponakan ikut dihitung jadi 4 tanggungan (Rp76,5 juta). Tanggungan dibatasi maksimal 3 orang.",
+      "trick": "Rumus cepat: 54 + 4,5 x (kawin + tanggungan, maks 3)."
+    },
+    {
+      "materi": "PPh OP",
+      "q": "Penghasilan Kena Pajak (PKP) Bu Rina setahun Rp300.000.000. Berapa PPh terutang menurut tarif Pasal 17 UU HPP?",
+      "options": ["Rp75.000.000", "Rp45.000.000", "Rp41.500.000", "Rp44.000.000", "Rp15.000.000"],
+      "answer": "D",
+      "steps": [
+        "Lapisan 1: 5% x 60 juta = 3 juta",
+        "Lapisan 2: 15% x 190 juta (60-250 juta) = 28,5 juta",
+        "Lapisan 3: 25% x 50 juta (250-300 juta) = 12,5 juta",
+        "Total: 3 + 28,5 + 12,5 = Rp44.000.000"
+      ],
+      "trap": "Memakai lapisan lama (50 juta) menghasilkan 45 juta; mengalikan 25% ke seluruh PKP menghasilkan 75 juta.",
+      "trick": "Hafalkan batas lapisan UU HPP: 60 - 250 - 500 juta - 5 miliar, tarif 5-15-25-30-35%."
+    },
+    {
+      "materi": "KUP",
+      "q": "Batas akhir penyampaian SPT Tahunan PPh Orang Pribadi tahun pajak 2026 dan sanksi denda bila terlambat adalah ...",
+      "options": ["31 Maret 2027; denda Rp100.000", "30 April 2027; denda Rp100.000", "31 Maret 2027; denda Rp1.000.000", "30 April 2027; denda Rp1.000.000", "31 Maret 2027; denda Rp500.000"],
+      "answer": "A",
+      "steps": [
+        "Pasal 3 UU KUP: SPT Tahunan OP paling lama 3 bulan setelah akhir tahun pajak -> 31 Maret 2027",
+        "Pasal 7 UU KUP: denda terlambat SPT Tahunan OP Rp100.000",
+        "Badan: 4 bulan (30 April) dengan denda Rp1.000.000",
+        "SPT Masa PPN: Rp500.000; SPT Masa lainnya: Rp100.000"
+      ],
+      "trap": "Tertukar dengan ketentuan WP Badan (30 April, Rp1 juta) atau denda SPT Masa PPN (Rp500 ribu).",
+      "trick": "OP: 3 bulan, 100 ribu. Badan: 4 bulan, 1 juta."
+    },
+    {
+      "materi": "KUP",
+      "q": "SKPKB untuk PT Maju dikirim tanggal 10 Februari 2027. Paling lambat kapan PT Maju dapat mengajukan keberatan?",
+      "options": ["10 Maret 2027", "10 April 2027", "10 Agustus 2027", "10 Februari 2028", "10 Mei 2027"],
+      "answer": "E",
+      "steps": [
+        "Pasal 25 ayat (3) UU KUP: keberatan diajukan paling lama 3 bulan",
+        "Dihitung sejak tanggal dikirim surat ketetapan pajak",
+        "10 Februari + 3 bulan = 10 Mei 2027",
+        "Syarat: pajak yang disetujui dalam pembahasan akhir hasil pemeriksaan wajib dilunasi dulu"
+      ],
+      "trap": "Menghitung dari tanggal surat diterima, atau tertukar dengan jangka waktu DJP memutus keberatan (12 bulan).",
+      "trick": "Keberatan & banding sama-sama 3 bulan; DJP memutus keberatan maksimal 12 bulan."
+    },
+    {
+      "materi": "PPh Potput",
+      "q": "PT Andalan membayar jasa konsultan manajemen kepada PT Bijak (ber-NPWP) sebesar Rp50.000.000 di luar PPN. Berapa PPh Pasal 23 yang dipotong?",
+      "options": ["Rp2.000.000", "Rp7.500.000", "Rp1.000.000", "Rp500.000", "Rp1.100.000"],
+      "answer": "C",
+      "steps": [
+        "Jasa konsultan termasuk jasa lain objek PPh Pasal 23",
+        "Tarif 2% dari jumlah bruto, tidak termasuk PPN",
+        "2% x Rp50.000.000 = Rp1.000.000",
+        "Tanpa NPWP tarifnya 100% lebih tinggi (4%) = Rp2.000.000"
+      ],
+      "trap": "Menghitung dari nilai termasuk PPN (Rp1,1 juta) atau memakai tarif 15% untuk dividen/royalti (Rp7,5 juta).",
+      "trick": "PPh 23: jasa 2%, dividen-bunga-royalti-hadiah 15%."
+    },
+    {
+      "materi": "PPh Potput",
+      "q": "Dalam skema tarif efektif rata-rata (TER) PP 58/2023, kapan pemotong menghitung PPh 21 pegawai tetap menggunakan tarif Pasal 17 secara setahun penuh?",
+      "options": ["Pada masa pajak terakhir (Desember, atau bulan pegawai berhenti bekerja)", "Setiap bulan sepanjang tahun", "Setiap akhir triwulan", "Saat pegawai melaporkan SPT Tahunan", "Pada masa pajak Januari"],
+      "answer": "A",
+      "steps": [
+        "Januari s.d. November: PPh 21 = TER bulanan x penghasilan bruto sebulan",
+        "Masa pajak terakhir: hitung PPh 21 setahun dengan tarif Pasal 17",
+        "PPh 21 Desember = PPh setahun - PPh yang sudah dipotong Jan-Nov",
+        "Masa pajak terakhir = Desember, atau bulan pegawai berhenti bekerja"
+      ],
+      "trap": "Mengira TER berlaku 12 bulan penuh tanpa perhitungan ulang di akhir tahun.",
+      "trick": "TER untuk 11 bulan, Pasal 17 untuk 1 bulan terakhir."
+    },
+    {
+      "materi": "PPN",
+      "q": "Faktur pajak masukan masa Maret 2027 belum dikreditkan oleh PKP. Paling lambat pada masa pajak apa pajak masukan itu masih dapat dikreditkan?",
+      "options": ["April 2027", "Mei 2027", "Desember 2027", "Juni 2027", "Maret 2028"],
+      "answer": "D",
+      "steps": [
+        "Pasal 9 ayat (9a) UU PPN: pajak masukan boleh dikreditkan pada masa pajak tidak sama",
+        "Paling lama 3 masa pajak setelah berakhirnya masa pajak saat faktur dibuat",
+        "Maret + 3 masa pajak = April, Mei, Juni -> paling lambat Juni 2027",
+        "Syarat: belum dibebankan sebagai biaya dan belum dilakukan pemeriksaan"
+      ],
+      "trap": "Memakai aturan lama sebelum UU HPP atau menghitung sampai akhir tahun buku.",
+      "trick": "Masa faktur + 3 masa berikutnya."
+    },
+    {
+      "materi": "PPN",
+      "q": "Pernyataan yang tepat tentang PPN atas ekspor Barang Kena Pajak berwujud oleh PKP adalah ...",
+      "options": ["Dibebaskan dari PPN dan pajak masukannya tidak dapat dikreditkan", "Dikenai tarif 0% dan pajak masukan terkait tetap dapat dikreditkan", "Dikenai tarif 12% yang ditanggung pembeli luar negeri", "Dikenai tarif efektif 11% dengan DPP nilai lain 11/12", "Bukan objek PPN sehingga tidak perlu dilaporkan di SPT Masa PPN"],
+      "answer": "B",
+      "steps": [
+        "Ekspor BKP berwujud adalah objek PPN (Pasal 4 ayat (1) huruf f UU PPN)",
+        "Tarifnya 0% (Pasal 7 ayat (2))",
+        "Tarif 0% bukan pembebasan: pajak masukan tetap dapat dikreditkan, bisa lebih bayar dan restitusi",
+        "Transaksi ekspor tetap dilaporkan di SPT Masa PPN"
+      ],
+      "trap": "Menyamakan tarif 0% dengan fasilitas dibebaskan (yang pajak masukannya tidak dapat dikreditkan).",
+      "trick": "0% = tetap objek + PM bisa dikreditkan. Dibebaskan = PM tidak bisa dikreditkan."
+    },
+    {
+      "materi": "Bea Meterai",
+      "q": "Dokumen berikut yang terutang Bea Meterai Rp10.000 menurut UU 10/2020 adalah ...",
+      "options": ["Kuitansi pembayaran sebesar Rp5.000.000", "Kuitansi pembayaran sebesar Rp4.900.000", "Ijazah sarjana", "Struk belanja minimarket Rp2.000.000", "Surat perjanjian sewa rumah senilai Rp3.000.000"],
+      "answer": "E",
+      "steps": [
+        "Surat perjanjian adalah objek Bea Meterai berapa pun nilainya",
+        "Dokumen yang menyatakan jumlah uang terutang hanya jika nilainya lebih dari Rp5.000.000",
+        "Kuitansi tepat Rp5.000.000 belum melewati batas, jadi tidak terutang",
+        "Ijazah termasuk dokumen yang tidak dikenai Bea Meterai"
+      ],
+      "trap": "Kuitansi tepat Rp5 juta dianggap terutang. Syaratnya LEBIH DARI Rp5 juta.",
+      "trick": "Perjanjian: selalu kena. Dokumen uang: di atas 5 juta."
+    },
+    {
+      "materi": "Bea Meterai",
+      "q": "Kuitansi senilai Rp10.000.000 dibuat tanggal 2 Mei 2027 dan diserahkan kepada pihak pembayar tanggal 5 Mei 2027. Kapan Bea Meterai terutang dan siapa pihak yang terutang?",
+      "options": ["2 Mei 2027; pembuat kuitansi", "5 Mei 2027; pembuat kuitansi", "5 Mei 2027; penerima kuitansi", "2 Mei 2027; penerima kuitansi", "Saat kuitansi dibayar lunas; kedua pihak"],
+      "answer": "C",
+      "steps": [
+        "Kuitansi adalah dokumen yang dibuat sepihak",
+        "Pasal 8 UU 10/2020: dokumen sepihak terutang saat dokumen diserahkan -> 5 Mei 2027",
+        "Pasal 9: dokumen sepihak terutang oleh penerima dokumen",
+        "Penerima kuitansi = pihak pembayar"
+      ],
+      "trap": "Mengira saat terutang adalah tanggal dibuat (itu untuk surat perjanjian: saat ditandatangani).",
+      "trick": "Sepihak: saat diserahkan, ditanggung penerima."
+    }
+  ],
+  "cta": "Latihan soal UKP lengkap dengan pembahasan di ujikom.id"
+}
