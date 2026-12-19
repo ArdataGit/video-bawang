@@ -1,0 +1,235 @@
+{
+  "slug": "soal-akademik-bintara-polri-2027",
+  "platform": "casis",
+  "cta_domain": "casis.or.id",
+  "brand": {"domain": "casis.or.id", "letter": "C"},
+  "chip": "Bintara Polri 2027 • Tes Akademik",
+  "format": "youtube-16x9",
+  "title": "10 Soal Akademik Bintara Polri 2027 + Pembahasan",
+  "hook": "Pendaftaran Polri biasanya dibuka sekitar Maret. Kalau baru belajar setelah buka, sudah telat.",
+  "sections": [
+    {"kind": "title", "tag": "BINTARA POLRI 2027",
+     "big": "Pendaftaran Polri biasanya dibuka sekitar Maret.",
+     "small": "Kalau baru belajar setelah pendaftaran dibuka, sudah telat."},
+    {"cue": "Halo", "kind": "title", "tag": "TES AKADEMIK BINTARA",
+     "big": "Soal Akademik Bintara Polri 2027 + Pembahasan",
+     "small": "Timeline seleksi • Kisi-kisi • 10 soal + pembahasan • Simulasi waktu CAT"},
+    {"cue": "Pertama", "kind": "flow", "num": "01", "head": "Timeline Seleksi Bintara (pola 2026)",
+     "items": ["Daftar online 9–30 Maret", "Administrasi & Kesehatan (April)", "CAT Psikologi & Akademik (Mei)", "Tahap lanjutan & sidang akhir", "Buka pendidikan 20 Juli"],
+     "notes": ["Tanggal tiap tahap bisa berbeda per Polda", "Jadwal 2027 menunggu pengumuman resmi di penerimaan.polri.go.id", "Dari daftar ke tes akademik hanya ±2 bulan: mulai belajar dari sekarang"]},
+    {"cue": "Kedua", "kind": "list", "num": "02", "head": "Kisi-kisi Tes Akademik",
+     "items": ["Pengetahuan Umum, termasuk UU Kepolisian", "Wawasan Kebangsaan: Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika", "Bahasa Indonesia: kata baku, ejaan, kalimat efektif (diujikan di sejumlah jalur)", "Bahasa Inggris: grammar & vocabulary", "Matematika: hitungan dasar, kecepatan, rata-rata"]},
+    {"cue": "Sekarang kita masuk", "kind": "title", "tag": "SESI SOAL",
+     "big": "Saatnya Latihan!", "small": "10 soal, 2 per materi. Jawab dulu sebelum pembahasan muncul."}
+  ],
+  "sections_after": [
+    {"cue": "Itu tadi", "kind": "list", "num": "03", "head": "Simulasi Waktu CAT",
+     "items": ["Jumlah soal & durasi resmi mengikuti pengumuman panitia", "Latih ritme ±1 menit per soal: 50 soal dalam 50 menit, pakai timer", "Hafalan (PU & Wawasan Kebangsaan): maksimal 30 detik", "Soal hitungan macet? Tandai, lewati, kembali di akhir"]},
+    {"cue": "Kalau Anda ingin latihan", "kind": "cta"}
+  ],
+  "cta_slide": {"head": "Latihan Soal Bintara Lengkap", "sub": "Pembahasan detail + simulasi CAT dengan timer",
+                "foot": "Mulai persiapan sebelum pendaftaran Maret 2027 dibuka"},
+  "questions": [
+    {
+      "materi": "Pengetahuan Umum",
+      "q": "Menurut Pasal 13 UU Nomor 2 Tahun 2002 tentang Kepolisian, yang BUKAN tugas pokok Polri adalah ...",
+      "options": [
+        "Memelihara keamanan dan ketertiban masyarakat",
+        "Menegakkan hukum",
+        "Menjaga kedaulatan dan keutuhan wilayah negara dari ancaman militer",
+        "Memberikan perlindungan dan pengayoman kepada masyarakat",
+        "Memberikan pelayanan kepada masyarakat"
+      ],
+      "answer": "C",
+      "steps": [
+        "Pasal 13 UU 2/2002: tugas pokok Polri ada tiga",
+        "1) Memelihara kamtibmas, 2) menegakkan hukum",
+        "3) Memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat",
+        "Menjaga kedaulatan & keutuhan wilayah adalah tugas TNI (UU 34/2004)"
+      ],
+      "trap": "Soal memakai kata BUKAN. Opsi D dan E sama-sama bagian dari tugas pokok ketiga yang dipecah dua.",
+      "trick": "Polri = keamanan dalam negeri, hukum, layanan. TNI = pertahanan negara."
+    },
+    {
+      "materi": "Pengetahuan Umum",
+      "q": "Hari Bhayangkara diperingati setiap tanggal 1 Juli. Peristiwa yang mendasarinya adalah ...",
+      "options": [
+        "Kepolisian ditetapkan langsung bertanggung jawab kepada Perdana Menteri (1946)",
+        "Polri resmi dipisahkan dari ABRI",
+        "Kapolri pertama dilantik bersamaan dengan Proklamasi",
+        "Polri dan TNI dibentuk pada hari yang sama",
+        "UU Kepolisian Nomor 2 Tahun 2002 disahkan"
+      ],
+      "answer": "A",
+      "steps": [
+        "1 Juli 1946: Penetapan Pemerintah No. 11/S.D. Tahun 1946",
+        "Djawatan Kepolisian Negara tidak lagi di bawah Kementerian Dalam Negeri",
+        "Kepolisian langsung bertanggung jawab kepada Perdana Menteri",
+        "Kapolri pertama: R.S. Soekanto"
+      ],
+      "trap": "Tertukar dengan pemisahan Polri dari ABRI, yang terjadi 1 April 1999, bukan 1 Juli.",
+      "trick": "1 Juli = 1946, polisi berdiri sendiri. 1 April = 1999, pisah dari ABRI."
+    },
+    {
+      "materi": "Wawasan Kebangsaan",
+      "q": "Ketentuan \"Negara Indonesia adalah negara hukum\" tercantum dalam ...",
+      "options": [
+        "Pasal 1 ayat (1) UUD 1945",
+        "Pasal 1 ayat (2) UUD 1945",
+        "Pembukaan UUD 1945 alinea keempat",
+        "Pasal 27 ayat (1) UUD 1945",
+        "Pasal 1 ayat (3) UUD 1945"
+      ],
+      "answer": "E",
+      "steps": [
+        "Pasal 1 ayat (1): Indonesia negara kesatuan berbentuk republik",
+        "Pasal 1 ayat (2): kedaulatan di tangan rakyat, dilaksanakan menurut UUD",
+        "Pasal 1 ayat (3): Negara Indonesia adalah negara hukum",
+        "Ayat (3) ditambahkan lewat amandemen ketiga (2001)"
+      ],
+      "trap": "Pasal 27 ayat (1) memang bicara hukum, tapi isinya kesamaan kedudukan warga negara di depan hukum.",
+      "trick": "Pasal 1 urut: bentuk negara, kedaulatan, negara hukum (1-2-3)."
+    },
+    {
+      "materi": "Wawasan Kebangsaan",
+      "q": "Semboyan Bhinneka Tunggal Ika berasal dari kitab ...",
+      "options": [
+        "Negarakertagama karya Mpu Prapanca",
+        "Sutasoma karya Mpu Tantular",
+        "Arjunawiwaha karya Mpu Kanwa",
+        "Pararaton karya Mpu Tantular",
+        "Sutasoma karya Mpu Prapanca"
+      ],
+      "answer": "B",
+      "steps": [
+        "Bhinneka Tunggal Ika diambil dari Kitab Sutasoma (masa Majapahit)",
+        "Pengarangnya Mpu Tantular",
+        "Lanjutannya: tan hana dharma mangrwa (tidak ada kebenaran yang mendua)",
+        "Tertulis pada lambang negara Garuda Pancasila (Pasal 36A UUD 1945)"
+      ],
+      "trap": "Pengarang ditukar: Mpu Prapanca menulis Negarakertagama, bukan Sutasoma. Opsi E menjebak di sini.",
+      "trick": "Tantular - Tunggal: sama-sama huruf T."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Kelompok kata berikut yang semuanya baku adalah ...",
+      "options": [
+        "aktifitas, analisa, praktek",
+        "aktivitas, analisa, praktik",
+        "aktifitas, analisis, praktik",
+        "aktivitas, analisis, praktik",
+        "aktivitas, analisis, praktek"
+      ],
+      "answer": "D",
+      "steps": [
+        "aktivitas (baku) - aktifitas (tidak baku)",
+        "analisis (baku) - analisa (tidak baku)",
+        "praktik (baku) - praktek (tidak baku)",
+        "Hanya opsi D yang ketiganya baku"
+      ],
+      "trap": "Opsi B, C, E masing-masing hanya salah satu kata. Cek ketiga kata, jangan berhenti di kata pertama.",
+      "trick": "Kata serapan ikut bentuk asing: activity jadi aktivitas, analysis jadi analisis."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Kalimat berikut yang efektif adalah ...",
+      "options": [
+        "Para peserta diharapkan hadir pukul 07.00 WIB.",
+        "Para peserta-peserta diharapkan hadir pukul 07.00 WIB.",
+        "Bagi seluruh peserta diharapkan hadir pukul 07.00 WIB.",
+        "Peserta diharapkan agar supaya hadir pukul 07.00 WIB.",
+        "Sejak dari pukul 07.00 WIB peserta sudah hadir."
+      ],
+      "answer": "A",
+      "steps": [
+        "B: 'para' + kata ulang = makna jamak ganda (pleonasme)",
+        "C: 'bagi' di awal membuat kalimat kehilangan subjek",
+        "D: 'agar supaya' bermakna sama (pleonasme)",
+        "E: 'sejak dari' bermakna sama (pleonasme); A hemat dan bersubjek jelas"
+      ],
+      "trap": "Opsi C terdengar wajar saat diucapkan, padahal subjeknya hilang karena diawali kata depan 'bagi'.",
+      "trick": "Cari kata mubazir yang dobel makna, lalu cek subjek: tidak boleh diawali kata depan."
+    },
+    {
+      "materi": "Bahasa Inggris",
+      "q": "If I had studied harder, I ... the test last year.",
+      "options": [
+        "will pass",
+        "would pass",
+        "would have passed",
+        "had passed",
+        "pass"
+      ],
+      "answer": "C",
+      "steps": [
+        "Ada 'had studied' (past perfect) dan 'last year': pengandaian masa lampau",
+        "Ini conditional type 3",
+        "Pola: If + had + V3, ... would have + V3",
+        "Jadi: would have passed"
+      ],
+      "trap": "Memilih 'would pass' (type 2) karena terlihat mirip. Type 2 untuk pengandaian masa kini.",
+      "trick": "Lihat 'had + V3' di klausa if, langsung pasangkan 'would have + V3'."
+    },
+    {
+      "materi": "Bahasa Inggris",
+      "q": "The suspect ... by the police last night.",
+      "options": [
+        "arrests",
+        "is arrested",
+        "has arrested",
+        "was arresting",
+        "was arrested"
+      ],
+      "answer": "E",
+      "steps": [
+        "Subjek 'the suspect' dikenai tindakan, ada 'by the police': kalimat pasif",
+        "Keterangan 'last night': simple past",
+        "Pasif simple past: was/were + V3",
+        "The suspect was arrested by the police last night"
+      ],
+      "trap": "'is arrested' sudah pasif tetapi present, tidak cocok dengan 'last night'.",
+      "trick": "Ada 'by' = pasif (be + V3). Lalu cocokkan to be dengan keterangan waktu."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Seorang casis berlari 12 menit dan menempuh jarak 2.400 meter. Berapa kecepatan rata-ratanya dalam km/jam?",
+      "options": [
+        "10 km/jam",
+        "12 km/jam",
+        "20 km/jam",
+        "200 km/jam",
+        "14,4 km/jam"
+      ],
+      "answer": "B",
+      "steps": [
+        "Jarak: 2.400 m = 2,4 km",
+        "Waktu: 12 menit = 12/60 jam = 0,2 jam",
+        "Kecepatan = 2,4 : 0,2 = 12 km/jam",
+        "Cek: 200 m/menit x 60 = 12.000 m/jam = 12 km/jam"
+      ],
+      "trap": "2.400 : 12 = 200 itu satuannya meter per menit, bukan km/jam. Opsi D menjebak di sini.",
+      "trick": "meter per menit x 0,06 = km per jam. 200 x 0,06 = 12."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Nilai rata-rata 30 peserta adalah 70. Setelah 10 peserta lain bergabung, rata-ratanya menjadi 72. Berapa rata-rata nilai 10 peserta baru?",
+      "options": [
+        "72",
+        "74",
+        "76",
+        "78",
+        "80"
+      ],
+      "answer": "D",
+      "steps": [
+        "Total awal: 30 x 70 = 2.100",
+        "Total akhir: 40 x 72 = 2.880",
+        "Total 10 peserta baru: 2.880 - 2.100 = 780",
+        "Rata-rata: 780 : 10 = 78"
+      ],
+      "trap": "Mengira rata-rata peserta baru cukup 72, sama dengan rata-rata akhir. Padahal mereka harus menaikkan rata-rata kelompok lama.",
+      "trick": "Rata-rata baru = 72 + (30 x 2) : 10 = 72 + 6 = 78."
+    }
+  ],
+  "cta": "Latihan soal akademik Bintara Polri lengkap dengan pembahasan di casis.or.id"
+}
