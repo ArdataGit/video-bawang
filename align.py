@@ -3,7 +3,7 @@
 Pakai: python3 align.py <naskah_studio.txt> <words.json> <out_aligned.json>
 Hasil kata-kata NASKAH (ejaan pasti) + waktu, jadi cue di render.py selalu ketemu."""
 import json, re, sys, difflib
-def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
+def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower()).replace("ck", "k")
 txt = open(sys.argv[1]).read().split("\n", 2)[2]  # lewati baris instruksi gaya
 S = txt.split(); sn = [norm(w) for w in S]
 Wd = json.load(open(sys.argv[2])); wn = [norm(w[2]) for w in Wd]
