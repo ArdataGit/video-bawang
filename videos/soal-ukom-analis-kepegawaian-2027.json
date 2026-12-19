@@ -1,0 +1,220 @@
+{
+  "slug": "soal-ukom-analis-kepegawaian-2027",
+  "platform": "ujikom",
+  "cta_domain": "ujikom.id",
+  "brand": {"domain": "ujikom.id", "letter": "U"},
+  "chip": "Ukom JF Kepegawaian 2027 • Kenaikan Jenjang",
+  "format": "youtube-16x9",
+  "title": "Soal Ukom Analis Kepegawaian Kenaikan Jenjang 2027 + Pembahasan (Teknis, Manajerial, Sosio-Kultural)",
+  "hook": "BKN sekarang membuka Ukom JF Kepegawaian 12 kali setahun. Peluangnya ada tiap bulan, persiapannya kapan?",
+  "sources": [
+    "Surat Edaran Kepala BKN Nomor 1 Tahun 2026 tentang Panduan Penyelenggaraan Uji Kompetensi JF di Bidang Manajemen ASN (20 Januari 2026)",
+    "Surat Kepala BKN Nomor 2786/B-BJ.01.01/Sd/K/2025 (Ukom 4 kali menjadi 12 kali setahun)",
+    "PermenPANRB 1/2020 (Anjab-ABK), PermenPANRB 1/2023 (angka kredit), PermenPANRB 6/2022 (kinerja), PP 94/2021 (disiplin), PP 11/2017 jo. PP 17/2020 (pengembangan kompetensi)"
+  ],
+  "sections": [
+    {"kind": "title", "tag": "UKOM JF KEPEGAWAIAN",
+     "big": "BKN kini membuka Ukom JF Kepegawaian 12 kali setahun.",
+     "small": "Peluangnya ada tiap bulan. Persiapannya kapan?"},
+    {"cue": "Halo", "kind": "title", "tag": "UJI KOMPETENSI KENAIKAN JENJANG",
+     "big": "Soal Ukom Analis Kepegawaian 2027 + Pembahasan",
+     "small": "Alur Ukom • 3 komponen kompetensi • 10 soal + pembahasan (termasuk SJT) • Nilai minimal kelulusan"},
+    {"cue": "Pertama", "kind": "flow", "num": "01", "head": "Alur Ukom JF Manajemen ASN",
+     "items": ["Usulan tgl 1–7 tiap bulan", "Seleksi administrasi", "Pra-ukom (wajib hadir)", "Ujian daring", "Pengumuman minggu ke-4"],
+     "notes": ["Usulan diinput admin instansi di reg-ukom.bkn.go.id; ujian di ujikom.bkn.go.id",
+               "Nama jabatannya kini Analis SDM Aparatur (rumpun JF Manajemen ASN)",
+               "Dasar: SE Kepala BKN No. 1 Tahun 2026, Ukom 12 kali dalam setahun"]},
+    {"cue": "Kedua", "kind": "list", "num": "02", "head": "Tiga Komponen yang Diuji",
+     "items": ["Teknis: Anjab & ABK, angka kredit, kinerja ASN, disiplin, pengembangan kompetensi",
+               "Manajerial: integritas, kerja sama, komunikasi, orientasi hasil, pelayanan publik, pengembangan diri & orang lain, mengelola perubahan, pengambilan keputusan",
+               "Sosial kultural: perekat bangsa, menghargai keberagaman",
+               "Manajerial & sosial kultural kita latih dengan soal SJT: pilih respons paling tepat"]},
+    {"cue": "Sekarang kita masuk", "kind": "title", "tag": "SESI SOAL",
+     "big": "Saatnya Latihan!", "small": "10 soal: 5 teknis, 3 manajerial, 2 sosial kultural. Jawab dulu sebelum pembahasan muncul."}
+  ],
+  "sections_after": [
+    {"cue": "Itu tadi", "kind": "list", "num": "03", "head": "Bobot & Nilai Minimal Kelulusan",
+     "items": ["Nilai minimal 70 untuk semua jenjang, kecuali Ahli Utama: 80",
+               "Ahli Pertama, Terampil, Mahir: teknis 75% • manajerial & sosial kultural 25%",
+               "Ahli Muda & Penyelia: 70% • 30%",
+               "Ahli Madya & Ahli Utama: 65% • 35%",
+               "Belum lulus? Ada Ukom remedial. Sertifikat lulus berlaku 2 tahun"]},
+    {"cue": "Kalau Anda ingin latihan", "kind": "cta"}
+  ],
+  "cta_slide": {"head": "Latihan Soal Ukom JF Kepegawaian", "sub": "Soal teknis, manajerial & SJT + pembahasan lengkap",
+                "foot": "Ukom dibuka tiap bulan. Mulai siapkan dari sekarang"},
+  "questions": [
+    {
+      "materi": "Teknis • Anjab & ABK",
+      "q": "Sebuah unit menerima 6.000 berkas usul layanan per tahun. Waktu penyelesaian tiap berkas 25 menit. Dengan jam kerja efektif 1.250 jam per tahun, kebutuhan pegawai untuk tugas ini adalah ...",
+      "options": ["120 orang", "3 orang", "2 orang", "4 orang", "5 orang"],
+      "answer": "C",
+      "steps": [
+        "Beban kerja: 6.000 × 25 menit = 150.000 menit",
+        "Ubah ke jam: 150.000 : 60 = 2.500 jam",
+        "Bagi jam kerja efektif: 2.500 : 1.250",
+        "Kebutuhan pegawai = 2 orang"
+      ],
+      "trap": "Lupa mengubah menit ke jam: 150.000 : 1.250 = 120. Opsi A menjebak di sini.",
+      "trick": "1.250 jam = 75.000 menit. Langsung 150.000 : 75.000 = 2."
+    },
+    {
+      "materi": "Teknis • Angka Kredit",
+      "q": "Seorang Analis Kepegawaian Ahli Pertama memperoleh predikat kinerja Baik dua tahun berturut-turut. Angka kredit dari konversi predikat kinerja selama dua tahun itu adalah ...",
+      "options": ["12,5", "25", "37,5", "18,75", "50"],
+      "answer": "B",
+      "steps": [
+        "Koefisien tahunan Ahli Pertama: 12,5 (PermenPANRB 1/2023)",
+        "Predikat Baik = 100% koefisien",
+        "Satu tahun: 100% × 12,5 = 12,5",
+        "Dua tahun: 12,5 × 2 = 25"
+      ],
+      "trap": "Berhenti di 12,5 (hanya satu tahun), atau memakai 150% yang khusus untuk predikat Sangat Baik.",
+      "trick": "Baik = 100%, Sangat Baik = 150%. Ahli Pertama: 12,5 per tahun."
+    },
+    {
+      "materi": "Teknis • Disiplin PNS",
+      "q": "Seorang PNS berkinerja tinggi terbukti tidak masuk kerja tanpa alasan sah selama 7 hari kerja (kumulatif dalam setahun). Menurut PP 94 Tahun 2021, hukuman disiplinnya adalah ...",
+      "options": ["Teguran lisan", "Teguran tertulis", "Pemotongan tunjangan kinerja 25% selama 6 bulan",
+                  "Tidak dihukum karena kinerjanya tinggi", "Pernyataan tidak puas secara tertulis"],
+      "answer": "E",
+      "steps": [
+        "3 hari: teguran lisan",
+        "4–6 hari: teguran tertulis",
+        "7–10 hari: pernyataan tidak puas secara tertulis",
+        "11 hari ke atas: masuk hukuman sedang (potong tunkin 25%)"
+      ],
+      "trap": "Kinerja tinggi tidak menghapus pelanggaran. Disiplin dan kinerja dinilai terpisah (opsi D).",
+      "trick": "Hafal ambang hukuman ringan: 3 - 6 - 10 hari."
+    },
+    {
+      "materi": "Teknis • Kinerja ASN",
+      "q": "Hasil kerja seorang pegawai Di Atas Ekspektasi, tetapi perilaku kerjanya Di Bawah Ekspektasi karena terdokumentasi sering berkonflik dengan rekan. Predikat kinerja tahunannya adalah ...",
+      "options": ["Kurang/Misconduct", "Baik", "Sangat Baik", "Butuh Perbaikan", "Sangat Kurang"],
+      "answer": "A",
+      "steps": [
+        "Predikat = kombinasi hasil kerja × perilaku kerja (PermenPANRB 6/2022)",
+        "Hasil di atas + perilaku di atas = Sangat Baik",
+        "Hasil di atas/sesuai + perilaku sesuai = Baik",
+        "Perilaku di bawah ekspektasi (hasil sesuai/di atas) = Kurang/Misconduct"
+      ],
+      "trap": "Memilih Baik karena hasil kerjanya tinggi. Perilaku di bawah ekspektasi tetap menjatuhkan predikat.",
+      "trick": "Perilaku buruk = Misconduct, sebagus apa pun hasil kerjanya."
+    },
+    {
+      "materi": "Teknis • Pengembangan Kompetensi",
+      "q": "Setiap PNS memiliki hak dan kesempatan untuk pengembangan kompetensi paling sedikit ... dalam satu tahun.",
+      "options": ["10 jam pelajaran", "40 jam pelajaran", "24 jam pelajaran", "20 jam pelajaran", "80 jam pelajaran"],
+      "answer": "D",
+      "steps": [
+        "Dasar: PP 11/2017 jo. PP 17/2020 tentang Manajemen PNS",
+        "Pengembangan kompetensi minimal 20 JP per tahun",
+        "Bentuknya pendidikan dan/atau pelatihan (klasikal & nonklasikal)",
+        "Analis kepegawaian ikut merencanakan & mengevaluasinya"
+      ],
+      "trap": "20 JP adalah batas minimal, bukan maksimal. Jangan terkecoh angka yang lebih besar.",
+      "trick": "Ingat 20-1: dua puluh JP, satu tahun."
+    },
+    {
+      "materi": "Manajerial • Integritas (SJT)",
+      "q": "Anda panitia seleksi jabatan. Seorang pejabat senior meminta Anda menaikkan nilai calon tertentu karena ia 'sudah lama mengabdi'. Sikap Anda ...",
+      "options": [
+        "Menuruti permintaan karena masa pengabdian juga layak dihargai",
+        "Menolak dengan santun, menilai sesuai instrumen, dan mendokumentasikan prosesnya",
+        "Menaikkan sedikit nilainya agar tidak terlalu mencolok",
+        "Menyerahkan penilaian calon tersebut kepada anggota panitia lain",
+        "Menunda penilaian sampai situasinya lebih kondusif"
+      ],
+      "answer": "B",
+      "steps": [
+        "Kompetensi yang diuji: integritas",
+        "B: tegas pada aturan, tetap santun, ada jejak dokumen",
+        "D & E menghindar: masalahnya tidak selesai",
+        "A & C melanggar sistem merit"
+      ],
+      "trap": "Opsi D terlihat aman, padahal hanya memindahkan tekanan ke orang lain.",
+      "trick": "Soal integritas: pilih yang tegas pada aturan, tapi tetap santun."
+    },
+    {
+      "materi": "Manajerial • Mengelola Perubahan (SJT)",
+      "q": "Unit Anda beralih ke sistem informasi kepegawaian digital. Beberapa pegawai senior kesulitan dan kembali memakai berkas manual. Tindakan Anda ...",
+      "options": [
+        "Membiarkan mereka memakai cara manual agar pekerjaan tetap jalan",
+        "Melaporkan mereka ke atasan karena tidak mengikuti kebijakan",
+        "Mengerjakan sendiri input data milik pegawai senior",
+        "Meminta atasan menunda penerapan sistem baru",
+        "Mendampingi mereka dengan panduan sederhana secara bertahap sampai mahir"
+      ],
+      "answer": "E",
+      "steps": [
+        "Kompetensi: mengelola perubahan + pengembangan orang lain",
+        "E: perubahan tetap jalan, pegawainya ikut berkembang",
+        "A & D mundur dari perubahan; C membuat mereka bergantung",
+        "B menghukum, bukan menyelesaikan akar masalah"
+      ],
+      "trap": "Opsi C terasa membantu, tapi pegawai senior tidak pernah belajar.",
+      "trick": "Pilih respons yang membuat perubahan jalan dan orangnya tumbuh."
+    },
+    {
+      "materi": "Manajerial • Pengambilan Keputusan (SJT)",
+      "q": "Banyak pegawai muda di instansi Anda mengundurkan diri setelah 3–4 tahun bekerja. Pimpinan meminta rekomendasi. Langkah awal yang paling tepat adalah ...",
+      "options": [
+        "Menganalisis data exit interview dan survei untuk menemukan penyebab utamanya",
+        "Langsung menaikkan tunjangan seluruh pegawai muda",
+        "Memperketat aturan pengunduran diri",
+        "Mengadakan acara kebersamaan rutin setiap bulan",
+        "Menambah formasi rekrutmen untuk menutup kekosongan"
+      ],
+      "answer": "A",
+      "steps": [
+        "Kompetensi: pengambilan keputusan berbasis data",
+        "A: cari akar masalah sebelum memilih solusi",
+        "B, D, E: solusi dipilih sebelum tahu penyebabnya",
+        "C: menekan gejala, bisa memperburuk iklim kerja"
+      ],
+      "trap": "Opsi B dan D terdengar peduli, tapi belum tentu menjawab penyebabnya.",
+      "trick": "Ada kata 'langkah awal'? Pilih yang mengumpulkan atau menganalisis data."
+    },
+    {
+      "materi": "Sosial Kultural • Perekat Bangsa (SJT)",
+      "q": "Di unit Anda, candaan bernada suku makin sering muncul dan seorang rekan dari daerah lain terlihat tidak nyaman. Sikap Anda ...",
+      "options": [
+        "Ikut tertawa agar suasana tetap cair",
+        "Menyarankan rekan tersebut agar tidak terlalu sensitif",
+        "Mengingatkan rekan yang bercanda secara empat mata dan menjaga suasana saling menghargai",
+        "Langsung melaporkan pelaku candaan ke bagian disiplin",
+        "Diam saja karena itu urusan pribadi masing-masing"
+      ],
+      "answer": "C",
+      "steps": [
+        "Kompetensi: perekat bangsa (sosial kultural)",
+        "C: menghentikan perilaku tanpa mempermalukan siapa pun",
+        "A, B, E: membiarkan sikap merendahkan berlanjut",
+        "D: eskalasi terlalu cepat sebelum teguran yang wajar"
+      ],
+      "trap": "Opsi D terlihat tegas, tapi dalam SJT eskalasi formal biasanya bukan respons awal.",
+      "trick": "Hentikan yang merendahkan, jaga hubungan, rangkul semua."
+    },
+    {
+      "materi": "Sosial Kultural • Pelayanan Beragam (SJT)",
+      "q": "Seorang pensiunan dari desa terpencil kesulitan memahami prosedur dan lebih lancar berbahasa daerah. Antrean di belakangnya panjang. Sikap Anda ...",
+      "options": [
+        "Memintanya pulang dan kembali bersama anggota keluarga",
+        "Memberinya brosur prosedur lalu melayani antrean berikutnya",
+        "Melayani cepat dengan bahasa teknis agar antrean tidak menumpuk",
+        "Menjelaskan dengan bahasa sederhana, dibantu rekan yang menguasai bahasanya",
+        "Mengarahkannya ke loket lain agar tidak menghambat antrean"
+      ],
+      "answer": "D",
+      "steps": [
+        "Kompetensi: sosial kultural + pelayanan publik",
+        "D: peka pada perbedaan bahasa dan usia, layanan tetap tuntas",
+        "A, B, E: memindahkan masalah, warga tidak terlayani",
+        "C: cepat, tapi warga tetap tidak paham"
+      ],
+      "trap": "Fokus ke antrean membuat Anda memilih B atau E. Yang dinilai: warga benar-benar terlayani.",
+      "trick": "Pilih respons yang adaptif pada perbedaan dan tetap menuntaskan layanan."
+    }
+  ],
+  "cta": "Latihan soal Ukom JF Kepegawaian lengkap dengan pembahasan di ujikom.id"
+}
