@@ -1,0 +1,129 @@
+{
+  "slug": "soal-akademik-akpol-2027",
+  "platform": "casis",
+  "cta_domain": "casis.or.id",
+  "brand": {"domain": "casis.or.id", "letter": "C"},
+  "chip": "Taruna Akpol 2027 • Tes Akademik",
+  "format": "youtube-16x9",
+  "title": "10 Soal Tes Akademik Akpol 2027 + Pembahasan: Persiapan Sebelum Pendaftaran Dibuka",
+  "hook": "Kapolri menegaskan lulusan Akpol akan ditempatkan di Polsek. Pendaftaran biasanya dibuka sekitar Februari–Maret.",
+  "sections": [
+    {"kind": "title", "tag": "KABAR 18 DESEMBER 2026",
+     "big": "Kapolri: lulusan Akpol akan ditempatkan di Polsek.",
+     "small": "Pendaftaran Taruna Akpol biasanya dibuka sekitar Februari–Maret. Saatnya mulai latihan sekarang."},
+    {"cue": "Halo", "kind": "title", "tag": "TES AKADEMIK AKPOL",
+     "big": "Soal Tes Akademik Akpol 2027 + Pembahasan",
+     "small": "Jadwal seleksi • Kisi-kisi • 10 soal + pembahasan • Contoh psikotes • Tips lolos"},
+    {"cue": "Pertama", "kind": "flow", "num": "01", "head": "Alur Seleksi Akpol (pola 2026)",
+     "items": ["Daftar online 9–30 Maret", "Administrasi & Kesehatan (April)", "CAT Psikologi (April)", "CAT Akademik (6–11 Mei)", "Jasmani s.d. Pantukhir"],
+     "notes": ["Pakta integritas ditandatangani 31 Maret, sehari setelah pendaftaran ditutup", "Daftar hanya di penerimaan.polri.go.id", "Jadwal 2027 menunggu pengumuman resmi, tanggal bisa berubah"]},
+    {"cue": "Kedua", "kind": "list", "num": "02", "head": "Kisi-kisi Tes Akademik (pola 2026)",
+     "items": ["Pengetahuan Umum & Wawasan Kebangsaan", "Bahasa Indonesia: ide pokok, ejaan, kalimat", "Bahasa Inggris: grammar, vocabulary, reading", "Matematika: hitungan, peluang, soal cerita", "Bobot pusat 2026: TPA 30%, Inggris 30%, Jasmani 30%, Penampilan 10%"]},
+    {"cue": "Sekarang kita masuk", "kind": "title", "tag": "SESI SOAL",
+     "big": "Saatnya Latihan!", "small": "10 soal, 2 per materi. Jawab dulu sebelum pembahasan muncul."}
+  ],
+  "sections_after": [
+    {"cue": "Itu tadi", "kind": "title", "tag": "CONTOH PSIKOTES",
+     "big": "3,  5,  9,  17,  33,  ... ?", "small": "Berapa angka berikutnya? Coba cari polanya dulu."},
+    {"cue": "Jawabannya enam puluh lima", "kind": "list", "num": "03", "head": "Jawaban Psikotes: 65",
+     "items": ["Cek selisihnya: +2, +4, +8, +16", "Selisih selalu berlipat dua, berikutnya +32", "33 + 32 = 65", "Cara lain: kali 2 kurang 1, jadi 33 x 2 - 1 = 65"]},
+    {"cue": "Terakhir", "kind": "list", "num": "04", "head": "Tips Lolos Seleksi Akpol",
+     "items": ["Sistem gugur: satu tahap gagal, seleksi berhenti", "Latih akademik dan jasmani bersamaan sejak sekarang", "Bahasa Inggris jangan ditinggal, bobotnya besar", "Waspada calo: tidak ada jalur khusus atau titipan", "Cek informasi hanya di penerimaan.polri.go.id"]},
+    {"cue": "Kalau Anda ingin latihan", "kind": "cta"}
+  ],
+  "cta_slide": {"head": "Latihan Soal Akpol Lengkap", "sub": "Soal akademik + pembahasan untuk calon Taruna Akpol",
+                "foot": "Mulai persiapan sebelum pendaftaran 2027 dibuka"},
+  "questions": [
+    {
+      "materi": "Pengetahuan Umum",
+      "q": "KUHP nasional, yaitu UU Nomor 1 Tahun 2023, mulai berlaku pada tanggal ...",
+      "options": ["6 Desember 2022", "2 Januari 2023", "1 Juli 2023", "2 Januari 2025", "2 Januari 2026"],
+      "answer": "E",
+      "steps": ["Disetujui DPR: 6 Desember 2022", "Diundangkan: 2 Januari 2023", "Pasal 624: berlaku 3 tahun sejak diundangkan", "2 Januari 2023 + 3 tahun = 2 Januari 2026"],
+      "trap": "Opsi A tanggal disetujui DPR, opsi B tanggal diundangkan. Yang ditanya tanggal mulai BERLAKU.",
+      "trick": "Bedakan tiga kata: disetujui, diundangkan, berlaku. KUHP: diundangkan 2023, tambah 3 = 2026."
+    },
+    {
+      "materi": "Pengetahuan Umum",
+      "q": "Urutan pangkat Perwira Pertama Polri dari yang terendah adalah ...",
+      "options": ["AKP, IPTU, IPDA", "IPDA, IPTU, AKP", "IPTU, IPDA, AKP", "AIPDA, AIPTU, IPDA", "IPDA, AKP, KOMPOL"],
+      "answer": "B",
+      "steps": ["Perwira Pertama (Pama) terdiri dari tiga pangkat", "IPDA: Inspektur Polisi Dua, pangkat lulusan Akpol", "IPTU: Inspektur Polisi Satu", "AKP: Ajun Komisaris Polisi"],
+      "trap": "AIPDA dan AIPTU mirip namanya, tetapi termasuk Bintara Tinggi. KOMPOL sudah masuk Perwira Menengah.",
+      "trick": "Dua lebih rendah dari Satu: IPDA (Dua), IPTU (Satu), baru AKP."
+    },
+    {
+      "materi": "Wawasan Kebangsaan",
+      "q": "Kedudukan Polri sebagai alat negara yang menjaga keamanan dan ketertiban masyarakat diatur dalam UUD 1945 ...",
+      "options": ["Pasal 30 ayat (4)", "Pasal 30 ayat (3)", "Pasal 30 ayat (2)", "Pasal 27 ayat (3)", "Pasal 10"],
+      "answer": "A",
+      "steps": ["Pasal 30 ayat (2): sistem pertahanan dan keamanan rakyat semesta", "Pasal 30 ayat (3): TNI, alat negara di bidang pertahanan", "Pasal 30 ayat (4): Polri, menjaga kamtibmas, melindungi, mengayomi, melayani, menegakkan hukum"],
+      "trap": "Ayat (3) juga memakai istilah alat negara, tetapi itu untuk TNI. Pasal 27 ayat (3) tentang bela negara.",
+      "trick": "Pasal 30 urut: 2 sistemnya, 3 TNI (tiga huruf), 4 Polri."
+    },
+    {
+      "materi": "Wawasan Kebangsaan",
+      "q": "Deklarasi Djuanda 13 Desember 1957 penting bagi Wawasan Nusantara karena ...",
+      "options": ["menetapkan laut teritorial 3 mil dari pantai tiap pulau", "mengesahkan Konvensi Hukum Laut PBB 1982", "mengembalikan Irian Barat ke wilayah Indonesia", "menyatakan laut di antara pulau-pulau sebagai bagian wilayah Indonesia", "membagi wilayah Indonesia menjadi provinsi-provinsi"],
+      "answer": "D",
+      "steps": ["Aturan kolonial 1939: laut teritorial 3 mil dari tiap pulau", "Akibatnya ada laut bebas di antara pulau-pulau Indonesia", "Deklarasi Djuanda: laut di antara pulau menyatu dengan wilayah RI", "Konsep negara kepulauan diakui dunia lewat UNCLOS 1982"],
+      "trap": "Opsi A justru aturan lama yang diganti. Opsi B adalah hasil perjuangan 25 tahun kemudian.",
+      "trick": "Djuanda = laut pemersatu, bukan pemisah."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Banyak warga ragu melapor karena kantor polisi jauh. Laporan yang masuk pun sering terlambat ditangani. Akibatnya, masalah kecil menjadi konflik besar. Oleh karena itu, kehadiran polisi di tingkat kecamatan perlu diperkuat.\nIde pokok paragraf tersebut adalah ...",
+      "options": ["jauhnya kantor polisi dari warga", "keterlambatan penanganan laporan", "perlunya penguatan kehadiran polisi di kecamatan", "berubahnya masalah kecil menjadi konflik", "keraguan warga untuk melapor"],
+      "answer": "C",
+      "steps": ["Kalimat 1 sampai 3 berisi alasan dan akibat", "Kalimat 4 diawali 'oleh karena itu': simpulan", "Ide pokok di akhir = paragraf induktif", "Jadi: perlunya penguatan kehadiran polisi di kecamatan"],
+      "trap": "Opsi A, B, D, E memang ada di teks, tetapi hanya kalimat penjelas.",
+      "trick": "Cari penanda simpulan: oleh karena itu, jadi, dengan demikian."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Penulisan kata 'di' yang tepat terdapat pada kalimat ...",
+      "options": ["Berkas peserta harus di verifikasi panitia.", "Peserta berkumpul dilapangan sejak pagi.", "Hasil ujian akan di umumkan sore ini.", "Nomor peserta ditempel didada kiri.", "Dokumen asli disimpan di ruang panitia."],
+      "answer": "E",
+      "steps": ["'di-' awalan kata kerja: ditulis serangkai", "Seharusnya: diverifikasi, diumumkan (A dan C salah)", "'di' kata depan tempat: ditulis terpisah", "Seharusnya: di lapangan, di dada (B dan D salah)"],
+      "trap": "Opsi D separuh benar: 'ditempel' tepat, tetapi 'didada' salah. Cek semua 'di' dalam kalimat.",
+      "trick": "Bisa diganti awalan me-? Sambung. Menjawab 'di mana'? Pisah."
+    },
+    {
+      "materi": "Bahasa Inggris",
+      "q": "Neither the instructor nor the cadets ... aware of the new schedule.",
+      "options": ["is", "was", "has been", "are", "be"],
+      "answer": "D",
+      "steps": ["Pola: neither ... nor ...", "Kata kerja mengikuti subjek yang paling dekat", "Subjek terdekat: the cadets (jamak)", "Jadi: the cadets are aware"],
+      "trap": "Terpaku pada 'the instructor' yang tunggal, lalu memilih 'is' atau 'was'.",
+      "trick": "Tutup semua kata sebelum 'nor'. Baca sisanya: the cadets are."
+    },
+    {
+      "materi": "Bahasa Inggris",
+      "q": "Not only ... the exam, but she also broke the school's running record.",
+      "options": ["she passed", "did she pass", "did she passed", "she did pass", "passed she"],
+      "answer": "B",
+      "steps": ["'Not only' di awal kalimat memicu inversi", "Pola: Not only + auxiliary + subjek + verb 1", "Kejadian lampau (broke), jadi pakai did", "Not only did she pass the exam"],
+      "trap": "'did she passed' salah karena setelah 'did' kata kerja kembali ke bentuk dasar.",
+      "trick": "Kata negatif di depan? Susun seperti kalimat tanya: did she pass."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Dari 6 taruna dan 4 taruni akan dipilih 3 orang secara acak. Peluang terpilih tepat 2 taruna dan 1 taruni adalah ...",
+      "options": ["1/2", "1/3", "3/10", "1/6", "2/5"],
+      "answer": "A",
+      "steps": ["Semua cara: 10C3 = 120", "Pilih 2 dari 6 taruna: 6C2 = 15", "Pilih 1 dari 4 taruni: 4C1 = 4", "Peluang = (15 x 4) : 120 = 60/120 = 1/2"],
+      "trap": "6/10 x 5/9 x 4/8 = 1/6 baru satu urutan. Ada 3 urutan yang mungkin, jadi harus dikali 3.",
+      "trick": "Kata 'dipilih' tanpa urutan = kombinasi. Kalikan pilihannya, bagi total."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Regu A membersihkan lapangan dalam 6 jam, regu B dalam 12 jam. Keduanya bekerja bersama 2 jam, lalu regu A pergi. Berapa jam lagi regu B menyelesaikan sisanya?",
+      "options": ["2 jam", "4 jam", "6 jam", "8 jam", "9 jam"],
+      "answer": "C",
+      "steps": ["Kerja per jam: A = 1/6, B = 1/12", "Bersama: 1/6 + 1/12 = 3/12 = 1/4 per jam", "Setelah 2 jam selesai 1/2, sisa 1/2", "Regu B sendiri: 1/2 : 1/12 = 6 jam"],
+      "trap": "8 jam adalah waktu total sejak awal (2 + 6). Yang ditanya berapa jam LAGI.",
+      "trick": "Anggap pekerjaan 12 unit: A 2 unit, B 1 unit per jam. 2 x 3 = 6, sisa 6, dibagi 1 = 6 jam."
+    }
+  ],
+  "cta": "Latihan soal lengkap di casis.or.id"
+}
