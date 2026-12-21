@@ -104,18 +104,25 @@ def q_slide(meta, i, q, stage, prog):
     d.rounded_rectangle((L, T, R, H - 50), 30, fill=CARD, outline=LINE, width=2)
     d.text((L + 44, T + 36), f"SOAL {i+1}", font=F("pb", 28), fill=PRI)
     y = para(d, (L + 44, T + 84), q["q"], F("ps", 33), INK, R - L - 88, 1.36) + 20
-    fo = F("im", 29); ans = "ABCDE".index(q["answer"])
+    if q.get("pattern"):  # deret gambar (figural): daftar simbol, digambar besar dalam kotak
+        n = len(q["pattern"]); bw = (R - L - 88 - (n - 1) * 14) // n
+        for k, s in enumerate(q["pattern"]):
+            bx = L + 44 + k * (bw + 14)
+            d.rounded_rectangle((bx, y, bx + bw, y + 130), 18, fill=(238, 244, 255), outline=PRI, width=3)
+            d.text((bx + bw // 2, y + 65), s, font=F("ib", 58), fill=PRI if s == "?" else INK, anchor="mm")
+        y += 154
+    fz = 42 if q.get("pattern") else 29; fo = F("im", fz); ans = "ABCDE".index(q["answer"])
     for k, o in enumerate(q["options"]):
-        lines = wrap(d, o, F("ib", 29) if k == ans else fo, R - L - 190)
+        lines = wrap(d, o, F("ib", fz) if k == ans else fo, R - L - 190)
         hgt = max(64, 22 + len(lines) * 38)
         good = stage >= 1 and k == ans
         d.rounded_rectangle((L + 44, y, R - 44, y + hgt), 18,
                             fill=OKBG if good else (248, 250, 253), outline=OK if good else LINE, width=3 if good else 2)
         d.ellipse((L + 62, y + hgt // 2 - 22, L + 106, y + hgt // 2 + 22), fill=OK if good else PRI)
         d.text((L + 84, y + hgt // 2), "ABCDE"[k], font=F("pb", 24), fill="white", anchor="mm")
-        ty = y + hgt // 2 - len(lines) * 19
+        ty = y + hgt // 2 - len(lines) * 19 - (8 if fz > 29 else 0)
         for l in lines:
-            d.text((L + 128, ty), l, font=F("ib", 29) if good else fo, fill=OK if good else INK); ty += 38
+            d.text((L + 128, ty), l, font=F("ib", fz) if good else fo, fill=OK if good else INK); ty += 38
         y += hgt + 12
     # panel kanan
     X0, X1 = R + 30, W - 80

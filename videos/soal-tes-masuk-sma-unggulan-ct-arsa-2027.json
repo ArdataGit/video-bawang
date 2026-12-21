@@ -1,0 +1,321 @@
+{
+  "slug": "soal-tes-masuk-sma-unggulan-ct-arsa-2027",
+  "platform": "utbk",
+  "cta_domain": "utbk.or.id",
+  "brand": {
+    "domain": "utbk.or.id",
+    "letter": "U"
+  },
+  "chip": "SMA Unggulan CT Arsa 2027/2028",
+  "format": "youtube-16x9",
+  "title": "10 Soal Tes Masuk SMA Unggulan CT Arsa Foundation 2027/2028 + Pembahasan (Tes Akademik, TPA & Psikotes)",
+  "hook": "Pendaftaran SPMB SMA Unggulan CT Arsa Foundation Sukoharjo 2027/2028 ditutup 3 Januari 2027, dan tes akademiknya menunggu setelah itu. Sudah siap?",
+  "sources": [
+    "https://spmb.smauctarsaskh.sch.id/ (syarat, wilayah, tahapan, SPMB gratis)",
+    "https://smauctarsaskh.sch.id/ berita tes luring SPMB 2026/2027 (14 Feb 2026; psikotes lalu Matematika, IPA, Bahasa Inggris; 595 peserta)",
+    "https://indbeasiswa.com/beasiswa-sma-unggulan/ (batas 3 Januari 2027, kuota)",
+    "Tanggal buka 14 September 2026: dari brief Ardi (brosur)"
+  ],
+  "sections": [
+    {
+      "kind": "title",
+      "tag": "SPMB 2027/2028",
+      "big": "Pendaftaran SMA Unggulan CT Arsa ditutup 3 Januari 2027.",
+      "small": "Tes akademiknya menunggu setelah itu. Sudah siap?"
+    },
+    {
+      "cue": "Halo",
+      "kind": "title",
+      "tag": "TES AKADEMIK • TPA • PSIKOTES",
+      "big": "Soal Tes Masuk SMA Unggulan CT Arsa Foundation + Pembahasan",
+      "small": "Jadwal & tahapan • Syarat inti • Kisi-kisi • 10 soal + cara cepat • Tips psikotes"
+    },
+    {
+      "cue": "Pertama",
+      "kind": "flow",
+      "num": "01",
+      "head": "Jadwal & Tahapan Seleksi",
+      "items": [
+        "Seleksi berkas",
+        "Tes akademik & prestasi",
+        "TPA & psikotes",
+        "Home visit",
+        "Tes kesehatan",
+        "Lulus!"
+      ],
+      "notes": [
+        "Pendaftaran online: 14 September 2026 – 3 Januari 2027",
+        "Gambaran tahun lalu: tes luring di sekolah pada 14 Februari 2026",
+        "Tanggal tes 2027: pantau spmb.smauctarsaskh.sch.id"
+      ]
+    },
+    {
+      "cue": "Kedua",
+      "kind": "list",
+      "num": "02",
+      "head": "Syarat Inti",
+      "items": [
+        "Lulus SMP/MTs/sederajat tahun 2027, beragama Islam",
+        "Dari keluarga kurang mampu: KIP, KKS, PKH, atau SKTM",
+        "Punya prestasi akademik atau nonakademik",
+        "Asal Jawa Tengah, DI Yogyakarta, dan 8 kabupaten/kota tertentu di Jawa Timur",
+        "Sehat, siap tinggal di asrama. Sekolah dan asrama gratis (beasiswa penuh)"
+      ]
+    },
+    {
+      "cue": "Ketiga",
+      "kind": "list",
+      "num": "03",
+      "head": "Kisi-kisi Tes",
+      "items": [
+        "Matematika: numerasi, penalaran, pemecahan masalah",
+        "IPA: konsep dasar sains dan analisis",
+        "Bahasa Inggris: memahami bacaan dan struktur bahasa",
+        "Bahasa Indonesia: tetap dilatih sebagai bekal",
+        "TPA & psikotes: verbal, numerik, figural, konsentrasi, kepribadian"
+      ]
+    },
+    {
+      "cue": "Sekarang kita masuk",
+      "kind": "title",
+      "tag": "SESI SOAL",
+      "big": "Saatnya Latihan!",
+      "small": "10 soal prediksi: 7 akademik, 3 TPA. Jawab dulu sebelum pembahasan muncul."
+    }
+  ],
+  "sections_after": [
+    {
+      "cue": "Itu tadi",
+      "kind": "list",
+      "num": "04",
+      "head": "Tips Menjelang Tes",
+      "items": [
+        "Latih TPA pakai timer: mulai 1 menit per soal",
+        "Macet? Tandai, lewati, kembali di akhir",
+        "Psikotes: jawab jujur dan konsisten, tidur cukup",
+        "Tahun lalu psikotes dulu, baru akademik: jaga stamina sampai sore",
+        "SPMB ini gratis. Waspadai pihak yang menjanjikan kelulusan"
+      ]
+    },
+    {
+      "cue": "Kalau Anda ingin latihan",
+      "kind": "cta"
+    }
+  ],
+  "cta_slide": {
+    "head": "Latihan Soal Masuk SMA Unggulan",
+    "sub": "Akademik + TPA, lengkap dengan pembahasan",
+    "foot": "Daftar sebelum 3 Januari 2027, lalu mulai latihan"
+  },
+  "questions": [
+    {
+      "materi": "Matematika",
+      "q": "Harga sepasang sepatu dinaikkan 20%, lalu didiskon 20%. Harga akhirnya Rp288.000. Harga sepatu sebelum dinaikkan adalah ...",
+      "options": [
+        "Rp288.000",
+        "Rp300.000",
+        "Rp345.600",
+        "Rp360.000",
+        "Rp320.000"
+      ],
+      "answer": "B",
+      "steps": [
+        "Naik 20%: harga menjadi 1,2 kali semula",
+        "Diskon 20%: tinggal 0,8 kali",
+        "Gabungan: 1,2 × 0,8 = 0,96",
+        "Harga awal: 288.000 : 0,96 = Rp300.000"
+      ],
+      "trap": "Mengira naik 20% lalu turun 20% kembali ke harga semula (opsi A). Dasar persennya berbeda.",
+      "trick": "Ubah persen jadi pengali, kalikan semua, baru bagi. Uji: 96% × 300.000 = 288.000."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Sebuah persegi panjang memiliki keliling 46 cm dan panjang diagonal 17 cm. Luasnya adalah ...",
+      "options": [
+        "60 cm²",
+        "90 cm²",
+        "136 cm²",
+        "120 cm²",
+        "240 cm²"
+      ],
+      "answer": "D",
+      "steps": [
+        "Keliling 46, jadi p + l = 23",
+        "Diagonal 17, jadi p² + l² = 289",
+        "(p + l)² = p² + l² + 2pl: 529 = 289 + 2pl",
+        "2pl = 240, jadi luas pl = 120 cm²"
+      ],
+      "trap": "Berhenti di 240. Itu masih 2pl, belum luasnya (opsi E).",
+      "trick": "Hafal tripel 8 - 15 - 17. Cek: 8 + 15 = 23, cocok. Luas 8 × 15 = 120."
+    },
+    {
+      "materi": "IPA • Fisika",
+      "q": "Sebuah batu beratnya 10 N di udara dan 8 N saat tercelup seluruhnya di dalam air. Jika massa jenis air 1.000 kg/m³ dan g = 10 m/s², volume batu adalah ...",
+      "options": [
+        "200 cm³",
+        "800 cm³",
+        "1.000 cm³",
+        "20 cm³",
+        "2.000 cm³"
+      ],
+      "answer": "A",
+      "steps": [
+        "Gaya apung = 10 − 8 = 2 N",
+        "Rumus: Fa = ρ × g × V",
+        "2 = 1.000 × 10 × V",
+        "V = 0,0002 m³ = 200 cm³"
+      ],
+      "trap": "Memakai 8 N sebagai gaya apung, hasilnya 800 cm³ (opsi B). Yang dipakai selisihnya.",
+      "trick": "Di air, tiap 1 N gaya apung = 100 cm³. Jadi 2 N = 200 cm³."
+    },
+    {
+      "materi": "IPA • Biologi",
+      "q": "Tanaman ercis tinggi heterozigot (Tt) disilangkan dengan sesamanya (Tt) dan menghasilkan 160 tanaman. Perkiraan jumlah tanaman tinggi yang heterozigot adalah ...",
+      "options": [
+        "40",
+        "120",
+        "80",
+        "160",
+        "60"
+      ],
+      "answer": "C",
+      "steps": [
+        "Tt × Tt menghasilkan TT : Tt : tt = 1 : 2 : 1",
+        "Tinggi heterozigot = Tt",
+        "Peluang Tt = 2/4 = 1/2",
+        "1/2 × 160 = 80 tanaman"
+      ],
+      "trap": "Menjawab 120. Itu semua tanaman tinggi, termasuk TT (opsi B).",
+      "trick": "Garis bawahi kata heterozigot. Tt × Tt: hetero selalu setengahnya."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Kalimat berikut yang merupakan kalimat efektif adalah ...",
+      "options": [
+        "Bagi para siswa-siswa diharap segera berkumpul di aula.",
+        "Karena hujan turun deras, maka pertandingan ditunda.",
+        "Dalam rapat itu membahas jadwal ujian sekolah.",
+        "Para warga saling bantu-membantu membersihkan sungai.",
+        "Panitia mengumumkan hasil seleksi melalui laman resmi."
+      ],
+      "answer": "E",
+      "steps": [
+        "E: subjek, predikat, objek jelas, tanpa kata mubazir",
+        "A: 'para' + 'siswa-siswa' jamak ganda, subjek kabur",
+        "B: 'karena' + 'maka' konjungsi ganda",
+        "C: subjek hilang; D: 'saling' + 'bantu-membantu' ganda"
+      ],
+      "trap": "Opsi B terasa benar karena sering terdengar sehari-hari. Lazim belum tentu efektif.",
+      "trick": "Dua langkah: cari subjeknya, lalu coret yang memuat kata ganda."
+    },
+    {
+      "materi": "Bahasa Inggris • Structure",
+      "q": "Neither the teacher nor the students ... in the classroom when the fire alarm rang yesterday.",
+      "options": [
+        "was",
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "answer": "D",
+      "steps": [
+        "Neither ... nor: kata kerja ikut subjek terdekat",
+        "Subjek terdekat: the students (jamak)",
+        "Yesterday dan rang: waktu lampau",
+        "Jamak + lampau = were"
+      ],
+      "trap": "Memilih was karena melihat the teacher lebih dulu (opsi A). Yang dihitung subjek terdekat.",
+      "trick": "Lihat kata tepat sebelum titik-titik, lalu cari penanda waktu."
+    },
+    {
+      "materi": "Bahasa Inggris • Reading",
+      "q": "Rina used to walk three kilometers to school and often missed the first lesson. Since her uncle gave her a bicycle, she has always arrived before the bell. What can be inferred from the text?",
+      "options": [
+        "Rina bought the bicycle herself.",
+        "The bicycle helps Rina arrive on time.",
+        "Rina still walks to school every day.",
+        "Her uncle takes Rina to school.",
+        "The school has moved closer to her house."
+      ],
+      "answer": "B",
+      "steps": [
+        "Dulu: jalan kaki, sering tertinggal pelajaran awal",
+        "Sejak punya sepeda: selalu tiba sebelum bel",
+        "Hubungannya: sepeda membantunya tepat waktu",
+        "Opsi lain bertentangan atau tidak ada di teks"
+      ],
+      "trap": "Opsi D memakai kata uncle dari teks, padahal pamannya memberi sepeda, bukan mengantar.",
+      "trick": "Used to = dulu, sekarang tidak lagi. Bandingkan keadaan dulu dan sekarang."
+    },
+    {
+      "materi": "TPA • Verbal (Logika)",
+      "q": "Semua siswa asrama bangun sebelum subuh. Sebagian siswa yang bangun sebelum subuh gemar membaca. Kesimpulan yang tepat adalah ...",
+      "options": [
+        "Semua siswa asrama gemar membaca",
+        "Sebagian siswa asrama gemar membaca",
+        "Semua yang gemar membaca adalah siswa asrama",
+        "Tidak ada siswa asrama yang gemar membaca",
+        "Tidak dapat dipastikan ada siswa asrama yang gemar membaca"
+      ],
+      "answer": "E",
+      "steps": [
+        "Siswa asrama = bagian dari kelompok bangun sebelum subuh",
+        "Yang gemar membaca hanya sebagian kelompok itu",
+        "Sebagian itu bisa saja bukan siswa asrama",
+        "Jadi hubungannya tidak dapat dipastikan"
+      ],
+      "trap": "Opsi B terdengar masuk akal, tetapi mungkin benar tidak sama dengan pasti benar.",
+      "trick": "Penghubungnya hanya kena kata 'sebagian'? Tidak ada kesimpulan pasti."
+    },
+    {
+      "materi": "TPA • Numerik (Deret)",
+      "q": "2, 3, 5, 9, 17, 33, ...  Bilangan berikutnya adalah ...",
+      "options": [
+        "49",
+        "57",
+        "65",
+        "66",
+        "64"
+      ],
+      "answer": "C",
+      "steps": [
+        "Cari selisihnya: 1, 2, 4, 8, 16",
+        "Selisih selalu dikali dua",
+        "Selisih berikutnya: 32",
+        "33 + 32 = 65"
+      ],
+      "trap": "Langsung mengalikan dua: 33 × 2 = 66 (opsi D). Lupa dikurangi satu.",
+      "trick": "Pola singkat: kali 2 kurang 1. 33 × 2 − 1 = 65."
+    },
+    {
+      "materi": "TPA • Figural",
+      "q": "Perhatikan pola gambar berikut. Gambar yang tepat untuk mengisi tanda tanya adalah ...",
+      "options": [
+        "↖ ○",
+        "↖ ●",
+        "↗ ○",
+        "→ ○",
+        "← ●"
+      ],
+      "answer": "A",
+      "steps": [
+        "Pisahkan dua unsur: panah dan lingkaran",
+        "Panah berputar 135° searah jarum jam",
+        "Dari bawah, putar 135°: menjadi kiri atas",
+        "Lingkaran hitam - putih bergantian: giliran putih"
+      ],
+      "trap": "Opsi B arah panahnya sudah benar, tetapi warna lingkarannya salah.",
+      "trick": "Periksa satu unsur, coret opsi, baru periksa unsur berikutnya.",
+      "pattern": [
+        "↑●",
+        "↘○",
+        "←●",
+        "↗○",
+        "↓●",
+        "?"
+      ]
+    }
+  ],
+  "cta": "Latihan soal lengkap di utbk.or.id"
+}
