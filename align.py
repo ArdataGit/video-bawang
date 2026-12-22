@@ -7,6 +7,16 @@ def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower()).replace("ck", "k")
 txt = open(sys.argv[1]).read().split("\n", 2)[2]  # lewati baris instruksi gaya
 S = txt.split(); sn = [norm(w) for w in S]
 Wd = json.load(open(sys.argv[2])); wn = [norm(w[2]) for w in Wd]
+# whisper base sering salah dengar kata cue -> samakan dulu dengan ejaan naskah
+ORD = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh", "kedelapan", "kesembilan", "kesepuluh"]
+for i, n in enumerate(wn):
+    nx = wn[i + 1] if i + 1 < len(wn) else ""
+    if n == "soal" and nx == "ke" and wn[i + 2:i + 3] and wn[i + 2].isdigit() and int(wn[i + 2]) <= 10: wn[i + 1] = ORD[int(wn[i + 2])]; wn[i + 2] = ""
+    elif n == "jawa" and nx == "banyak": wn[i] = "jawabannya"
+    elif n in ("coba", "cuba") and nx.startswith("kan"): wn[i] = "jebakannya"
+    elif re.fullmatch(r"(j[eou]|c[ou])bak+an+ya", n): wn[i] = "jebakannya"
+    elif re.fullmatch(r"t[e]?rik+nya", n): wn[i] = "triknya"
+    elif n.startswith("kedalap") or n.startswith("kedulap"): wn[i] = "kedelapan"
 T = [None] * len(S)
 sm = difflib.SequenceMatcher(None, sn, wn, autojunk=False)
 for a, b, n in sm.get_matching_blocks():
