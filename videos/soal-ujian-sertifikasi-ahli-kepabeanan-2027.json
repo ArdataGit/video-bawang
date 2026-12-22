@@ -1,0 +1,324 @@
+{
+ "slug": "soal-ujian-sertifikasi-ahli-kepabeanan-2027",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Sertifikasi Ahli Kepabeanan 2027",
+ "format": "youtube-16x9",
+ "title": "Soal Ujian Sertifikasi Ahli Kepabeanan (SAK) BPPK 2027 + Pembahasan Hitungan Bea Masuk",
+ "hook": "Ujian SAK BPPK digelar Februari, Juni, dan Oktober. Latihan untuk yang menargetkan lulus di periode awal 2027.",
+ "sources": [
+  "klc2.kemenkeu.go.id PENG-2/PP.7/2026 (ujian 5 Februari 2026, 150 menit, CAT, kalkulator dagang, e-BTKI)",
+  "klc2.kemenkeu.go.id pengumuman pendaftaran Juni 2026 + kerangka acuan (materi, nilai min 60/40, biaya, syarat)",
+  "PER-5/PP/2021 s.t.d.d. PER-4/PP/2025 (3 periode per tahun)",
+  "PMK 144/PMK.04/2022 (nilai pabean, norma freight Pasal 8)",
+  "PMK 131/2024 (PPN 11/12)",
+  "PMK 51/2025 (PPh 22 impor)",
+  "UU 10/1995 jo. UU 17/2006 Pasal 93 & 95; PMK 51/PMK.04/2017 (keberatan)",
+  "PP 55/2008 (bea keluar)",
+  "https://ujikom.id/soal-ujian-sertifikasi-ahli-kepabeanan-bea-cukai-hitungan-bea-masuk/ (artikel terkait)"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "TARGET PERIODE AWAL 2027",
+   "big": "Satu komponen terlewat, hitungan bea masuk salah semua.",
+   "small": "Latihan soal Ujian SAK BPPK Kemenkeu, dihitung langkah demi langkah."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "SAK BPPK KEMENKEU",
+   "big": "Soal Ujian Sertifikasi Ahli Kepabeanan 2027 + Pembahasan",
+   "small": "Jadwal & pola ujian • Format & nilai lulus • Kisi-kisi • 10 soal + pembahasan • Tips"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Jadwal & Pola Ujian",
+   "items": [
+    "Pendaftaran",
+    "Verifikasi dokumen",
+    "Bayar biaya ujian",
+    "Peserta sah & lokasi",
+    "Ujian"
+   ],
+   "notes": [
+    "Tiga periode setahun: Februari, Juni, Oktober",
+    "Periode Februari 2026: hasil verifikasi akhir Desember 2025, ujian 5 Februari 2026",
+    "Jadwal 2027: pantau pengumuman resmi BPPK di KLC Kemenkeu"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Format & Nilai Lulus",
+   "items": [
+    "Ujian komprehensif dan esai berbasis CAT, 150 menit",
+    "Nilai rata-rata minimal 60, tiap bentuk ujian minimal 40",
+    "Boleh bawa kalkulator dagang biasa, bukan scientific",
+    "e-BTKI disediakan di aplikasi ujian",
+    "Mengacu ketentuan periode 2026, cek lagi pengumuman periode Anda"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Kisi-kisi Materi",
+   "items": [
+    "Undang-Undang Kepabeanan, keberatan, dan banding",
+    "Tarif & klasifikasi barang (BTKI/HS)",
+    "Nilai pabean",
+    "Perhitungan bea masuk, PDRI, dan bea keluar",
+    "Tata laksana ekspor-impor, fasilitas, dan pengisian dokumen pabean"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal prediksi: 7 hitungan, 3 konsep. Siapkan kalkulator, jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Nilai Pabean",
+   "q": "PT Samudra mengimpor mesin jahit dengan harga FOB USD20.000, freight USD1.900, dan asuransi USD100. NDPBM Rp16.000 per USD. Berapa nilai pabeannya?",
+   "options": [
+    "Rp320.000.000",
+    "Rp350.400.000",
+    "Rp352.000.000",
+    "Rp321.600.000",
+    "Rp288.000.000"
+   ],
+   "answer": "C",
+   "steps": [
+    "Nilai pabean impor = CIF dalam rupiah",
+    "CIF = FOB + freight + asuransi",
+    "CIF = 20.000 + 1.900 + 100 = USD22.000",
+    "22.000 x Rp16.000 = Rp352.000.000"
+   ],
+   "trap": "Berhenti di FOB (Rp320 juta) atau lupa asuransi (Rp350,4 juta).",
+   "trick": "Cek 3 komponen: harga, freight, asuransi. Lengkap dulu, baru kali kurs."
+  },
+  {
+   "materi": "Bea Masuk",
+   "q": "Nilai CIF barang USD20.000. Kurs di kontrak dagang Rp16.000, sedangkan NDPBM yang berlaku Rp16.250. Tarif bea masuk 7,5%. Berapa bea masuknya?",
+   "options": [
+    "Rp24.375.000",
+    "Rp24.000.000",
+    "Rp32.500.000",
+    "Rp2.437.500",
+    "Rp243.750.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "Kurs yang dipakai adalah NDPBM, bukan kurs kontrak",
+    "Nilai pabean = 20.000 x Rp16.250 = Rp325.000.000",
+    "Bea masuk = 7,5% x Rp325.000.000",
+    "Hasil: Rp24.375.000"
+   ],
+   "trap": "Memakai kurs kontrak menghasilkan Rp24 juta. Selisihnya tipis, jadi terlihat benar.",
+   "trick": "Ada dua kurs di soal? Cari kata NDPBM."
+  },
+  {
+   "materi": "PPN Impor",
+   "q": "Nilai pabean Rp400.000.000, tarif bea masuk 10%. Barang tidak tergolong mewah dan tidak kena cukai. Berapa PPN impornya?",
+   "options": [
+    "Rp52.800.000",
+    "Rp44.000.000",
+    "Rp48.000.000",
+    "Rp44.366.667",
+    "Rp48.400.000"
+   ],
+   "answer": "E",
+   "steps": [
+    "Bea masuk = 10% x 400 juta = Rp40.000.000",
+    "Nilai impor = 400 juta + 40 juta = Rp440.000.000",
+    "DPP nilai lain = 11/12 x nilai impor (PMK 131/2024)",
+    "PPN = 12% x 11/12 x 440 juta = Rp48.400.000"
+   ],
+   "trap": "12% langsung dari nilai impor (Rp52,8 juta), atau 11% dari nilai pabean saja (Rp44 juta).",
+   "trick": "Barang non-mewah: 11% x (nilai pabean + bea masuk)."
+  },
+  {
+   "materi": "PPh Pasal 22 Impor",
+   "q": "Importir tanpa API mengimpor barang umum (di luar lampiran barang tertentu PMK 51/2025). Nilai pabean Rp300.000.000, bea masuk 5%. Berapa PPh Pasal 22 impornya?",
+   "options": [
+    "Rp7.875.000",
+    "Rp23.625.000",
+    "Rp22.500.000",
+    "Rp7.500.000",
+    "Rp31.500.000"
+   ],
+   "answer": "B",
+   "steps": [
+    "Bea masuk = 5% x 300 juta = Rp15.000.000",
+    "Nilai impor = Rp315.000.000",
+    "Tarif barang umum: dengan API 2,5%, tanpa API 7,5%",
+    "7,5% x 315 juta = Rp23.625.000"
+   ],
+   "trap": "Memakai tarif ber-API 2,5% (Rp7,875 juta), atau dasar hitungnya hanya nilai pabean (Rp22,5 juta).",
+   "trick": "Tanpa API = 3 x lipat tarif ber-API."
+  },
+  {
+   "materi": "Total BM + PDRI",
+   "q": "FOB USD10.000, freight USD900, asuransi USD100. NDPBM Rp16.000, bea masuk 10%. Barang umum non-mewah, importir punya API. Berapa total bea masuk dan PDRI?",
+   "options": [
+    "Rp26.136.000",
+    "Rp45.672.000",
+    "Rp41.360.000",
+    "Rp43.736.000",
+    "Rp53.416.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "Nilai pabean = 11.000 x 16.000 = Rp176.000.000",
+    "Bea masuk 10% = Rp17.600.000",
+    "Nilai impor = Rp193.600.000",
+    "PPN 11% efektif = Rp21.296.000",
+    "PPh 2,5% = Rp4.840.000",
+    "Total = Rp43.736.000"
+   ],
+   "trap": "Rp26.136.000 baru PDRI saja. Bea masuk belum dijumlahkan.",
+   "trick": "Urutan: nilai pabean, bea masuk, nilai impor, PPN, PPh."
+  },
+  {
+   "materi": "Norma Freight",
+   "q": "Barang dari Jepang diangkut lewat laut. FOB USD40.000, asuransi USD220. Freight belum termasuk harga dan tidak ada bukti nyata besarannya. Berapa CIF-nya?",
+   "options": [
+    "USD42.220",
+    "USD46.220",
+    "USD44.220",
+    "USD40.220",
+    "USD44.000"
+   ],
+   "answer": "C",
+   "steps": [
+    "Tidak ada bukti freight: pakai norma Pasal 8 PMK 144/2022",
+    "ASEAN 5%, Asia non-ASEAN & Australia 10%, lainnya 15% dari FOB",
+    "Jepang: 10% x 40.000 = USD4.000",
+    "CIF = 40.000 + 4.000 + 220 = USD44.220"
+   ],
+   "trap": "Mengira semua negara Asia 5%. Yang 5% hanya ASEAN.",
+   "trick": "Makin jauh makin besar: 5 - 10 - 15."
+  },
+  {
+   "materi": "Konsep Nilai Pabean",
+   "q": "Biaya berikut yang TIDAK perlu ditambahkan pada nilai transaksi saat menentukan nilai pabean adalah ...",
+   "options": [
+    "Royalti yang wajib dibayar pembeli sebagai syarat penjualan",
+    "Komisi pembelian",
+    "Biaya pengemasan",
+    "Cetakan yang dipasok pembeli secara cuma-cuma untuk produksi",
+    "Biaya transportasi ke pelabuhan tujuan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Komisi dan jasa ditambahkan, kecuali komisi pembelian",
+    "Royalti ditambahkan bila jadi syarat penjualan",
+    "Cetakan gratis dari pembeli disebut assist: ditambahkan",
+    "Pengemasan, freight, asuransi juga ditambahkan"
+   ],
+   "trap": "Semua komisi dianggap ditambahkan. Komisi penjualan ya, komisi pembelian tidak.",
+   "trick": "Komisi pembelian = upah agen pembeli, bukan bagian harga barang."
+  },
+  {
+   "materi": "Klasifikasi HS",
+   "q": "Sepeda diimpor dalam keadaan terurai dan belum ada sadelnya, tetapi sudah memiliki karakter utama sepeda. Bagaimana klasifikasinya?",
+   "options": [
+    "Sebagai sepeda lengkap, KUMHS 2(a)",
+    "Tiap komponen di pos masing-masing, KUMHS 1",
+    "Menurut bahan rangkanya, KUMHS 3(b)",
+    "Di pos barang yang paling mirip, KUMHS 4",
+    "Mengikuti kemasannya, KUMHS 5(b)"
+   ],
+   "answer": "A",
+   "steps": [
+    "KUMHS 2(a) mencakup barang belum lengkap atau belum rampung",
+    "Syarat: sudah punya karakter utama barang jadinya",
+    "Berlaku juga untuk barang yang diimpor terurai",
+    "Jadi diklasifikasikan sebagai sepeda lengkap"
+   ],
+   "trap": "Dikirim terurai, lalu dianggap suku cadang dan dipecah per komponen.",
+   "trick": "Tanya: barang ini sudah terlihat sebagai apa?"
+  },
+  {
+   "materi": "Keberatan",
+   "q": "SPTNP ditetapkan tanggal 5 Maret 2027. Paling lambat kapan importir mengajukan keberatan atas penetapan tarif dan nilai pabean?",
+   "options": [
+    "4 April 2027",
+    "19 April 2027",
+    "5 Juni 2027",
+    "3 Juni 2027",
+    "4 Mei 2027"
+   ],
+   "answer": "E",
+   "steps": [
+    "Keberatan paling lama 60 hari sejak tanggal penetapan",
+    "Sisa Maret: 26 hari",
+    "April: 30 hari, jumlah 56 hari",
+    "Kurang 4 hari: jatuh pada 4 Mei 2027"
+   ],
+   "trap": "Tertukar dengan keberatan pajak yang 3 bulan (5 Juni).",
+   "trick": "Pabean dihitung hari: keberatan 60, banding juga 60."
+  },
+  {
+   "materi": "Ekspor: Bea Keluar",
+   "q": "Ekspor 100 ton komoditas. Harga Ekspor ketetapan Menteri USD800/ton, harga di kontrak USD850/ton. Tarif bea keluar 7,5%, kurs Rp16.000. Berapa bea keluarnya?",
+   "options": [
+    "Rp102.000.000",
+    "Rp236.800.000",
+    "Rp128.000.000",
+    "Rp96.000.000",
+    "Rp9.600.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "Rumus: tarif x jumlah x Harga Ekspor x nilai tukar",
+    "Harga Ekspor = harga yang ditetapkan Menteri",
+    "100 x 800 x 16.000 = Rp1.280.000.000",
+    "7,5% x 1,28 miliar = Rp96.000.000"
+   ],
+   "trap": "Memakai harga kontrak USD850 menghasilkan Rp102 juta.",
+   "trick": "Impor pakai nilai transaksi. Bea keluar pakai Harga Ekspor ketetapan."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "flow",
+   "num": "04",
+   "head": "Hafalkan Urutannya",
+   "items": [
+    "Nilai pabean (CIF)",
+    "Bea masuk",
+    "Nilai impor",
+    "PPN & PPh impor"
+   ],
+   "notes": [
+    "Tulis empat angka ini berurutan di setiap soal kasus",
+    "Cek kurs (NDPBM), status API, dan jenis barang sebelum menghitung",
+    "Latihan pakai kalkulator dagang dan timer",
+    "Jaga nilai esai: tiap bentuk ujian ada batas minimalnya"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Ahli Kepabeanan",
+  "sub": "Soal hitungan & konsep + pembahasan lengkap",
+  "foot": "Mulai latihan sebelum periode awal 2027 tiba"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
