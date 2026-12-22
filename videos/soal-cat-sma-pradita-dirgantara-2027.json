@@ -1,0 +1,310 @@
+{
+  "slug": "soal-cat-sma-pradita-dirgantara-2027",
+  "platform": "utbk",
+  "cta_domain": "utbk.or.id",
+  "brand": {
+    "domain": "utbk.or.id",
+    "letter": "U"
+  },
+  "chip": "SMA Pradita Dirgantara 2027/2028",
+  "format": "youtube-16x9",
+  "title": "10 Soal CAT SMA Pradita Dirgantara 2027/2028 + Pembahasan (Matematika, IPA, Bahasa Inggris)",
+  "hook": "Seleksi daerah SMA Pradita Dirgantara sudah digelar 8-11 Desember 2026, tapi tes akademik diuji lagi di seleksi pusat Januari & Februari 2027.",
+  "sources": [
+    "https://praditadirgantara.sch.id/ (jadwal, CAT, gelombang seleksi pusat, IQ 115)",
+    "https://praditadirgantara.sch.id/id/ppdb-sma-pradita-dirgantara/ (isi seleksi daerah & pusat, rapor 90)",
+    "https://www.detik.com/edu/beasiswa/d-5894339/ dan timesindonesia.co.id 407067 (tes akademik berbahasa Inggris, tahun 2022)",
+    "https://utbk.or.id/soal-tes-masuk-sma-pradita-dirgantara/ (artikel terkait)"
+  ],
+  "sections": [
+    {
+      "kind": "title",
+      "tag": "SELEKSI PUSAT 2027",
+      "big": "Seleksi daerah sudah lewat. Tes akademiknya belum selesai.",
+      "small": "Matematika, IPA, dan Bahasa Inggris diuji lagi di seleksi pusat, Januari dan Februari 2027."
+    },
+    {
+      "cue": "Halo",
+      "kind": "title",
+      "tag": "MATEMATIKA • IPA • BAHASA INGGRIS",
+      "big": "Soal CAT SMA Pradita Dirgantara 2027/2028 + Pembahasan",
+      "small": "Jadwal & tahapan • Syarat khusus • Kisi-kisi • 10 soal + cara cepat • Tips"
+    },
+    {
+      "cue": "Pertama",
+      "kind": "flow",
+      "num": "01",
+      "head": "Jadwal & Tahapan Seleksi",
+      "items": [
+        "Administrasi",
+        "Seleksi daerah",
+        "Seleksi pusat",
+        "Hasil akhir"
+      ],
+      "notes": [
+        "Seleksi daerah di Lanud, 8–11 Desember 2026: CAT akademik, kesehatan, litpers, English speaking test",
+        "Seleksi pusat di sekolah, Boyolali: gelombang 1 Januari 2027, gelombang 2 Februari 2027",
+        "Isi seleksi pusat: akademik lanjutan, kesehatan, litpers, psikologi, FGD, wawancara",
+        "Hasil akhir: akhir Februari 2027"
+      ]
+    },
+    {
+      "cue": "Kedua",
+      "kind": "list",
+      "num": "02",
+      "head": "Syarat Khusus",
+      "items": [
+        "IQ minimal 115 lewat tes psikologi Dinas Psikologi TNI AU",
+        "Rata-rata rapor semester 1–4 minimal 90: Matematika, IPA, Bahasa Inggris",
+        "Pendaftaran 2027/2028 sudah ditutup 25 November 2026",
+        "Masih kelas 8? Jaga rapor dan mulai latihan dari sekarang"
+      ]
+    },
+    {
+      "cue": "Ketiga",
+      "kind": "list",
+      "num": "03",
+      "head": "Kisi-kisi Tes Akademik",
+      "items": [
+        "Matematika SMP: bilangan, aljabar, geometri, data & peluang",
+        "IPA terpadu: fisika, kimia dasar, biologi",
+        "Bahasa Inggris: reading, grammar, kosakata",
+        "Pola seleksi sebelumnya: soal Matematika dan IPA juga berbahasa Inggris"
+      ]
+    },
+    {
+      "cue": "Sekarang kita masuk",
+      "kind": "title",
+      "tag": "SESI SOAL",
+      "big": "Saatnya Latihan!",
+      "small": "10 soal prediksi: 4 Matematika, 3 IPA, 3 Bahasa Inggris. Jawab dulu sebelum pembahasan muncul."
+    }
+  ],
+  "sections_after": [
+    {
+      "cue": "Itu tadi",
+      "kind": "list",
+      "num": "04",
+      "head": "Tips Menghadapi Tes",
+      "items": [
+        "Biasakan membaca soal Matematika dan IPA dalam bahasa Inggris",
+        "Buat kamus kecil istilah: average, friction, without replacement",
+        "Latihan pakai timer: mulai 90 detik per soal",
+        "Macet? Lewati dulu, kembali di akhir",
+        "Latih speaking 5 menit sehari untuk persiapan wawancara"
+      ]
+    },
+    {
+      "cue": "Kalau Anda ingin latihan",
+      "kind": "cta"
+    }
+  ],
+  "cta_slide": {
+    "head": "Latihan Soal Masuk SMA Unggulan",
+    "sub": "Matematika, IPA, Bahasa Inggris + pembahasan",
+    "foot": "Mulai latihan sebelum seleksi pusat tiba"
+  },
+  "questions": [
+    {
+      "materi": "Matematika",
+      "q": "The average score of 20 students is 75. After 5 new students join the class, the average becomes 77. What is the average score of the 5 new students?",
+      "options": [
+        "79",
+        "80",
+        "85",
+        "83",
+        "87"
+      ],
+      "answer": "C",
+      "steps": [
+        "Total awal: 20 × 75 = 1.500",
+        "Total baru: 25 × 77 = 1.925",
+        "Nilai 5 siswa baru: 1.925 − 1.500 = 425",
+        "Rata-ratanya: 425 : 5 = 85"
+      ],
+      "trap": "Mengira 77 tepat di tengah 75 dan nilai baru, lalu menjawab 79 (opsi A). Jumlah siswanya tidak sama.",
+      "trick": "20 siswa butuh tambahan 2 poin = 40. Dibagi 5 siswa = 8. Jadi 77 + 8 = 85."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Pipe A fills an empty tank in 4 hours and pipe B fills it in 6 hours. A leak can empty the full tank in 12 hours. If both pipes are open and the tank leaks, how long does it take to fill the tank?",
+      "options": [
+        "2.4 hours",
+        "2 hours",
+        "10 hours",
+        "5 hours",
+        "3 hours"
+      ],
+      "answer": "E",
+      "steps": [
+        "Kecepatan per jam: A = 1/4, B = 1/6",
+        "Bocor mengurangi 1/12 per jam",
+        "1/4 + 1/6 − 1/12 = 4/12 = 1/3",
+        "Waktu = 1 : 1/3 = 3 jam"
+      ],
+      "trap": "Lupa menghitung kebocoran, hasilnya 2,4 jam (opsi A).",
+      "trick": "Misalkan isi tangki 12 liter. Per jam: +3, +2, −1 = 4 liter. 12 : 4 = 3 jam."
+    },
+    {
+      "materi": "Matematika",
+      "q": "A straight line passes through the points (2, 5) and (6, 13). Which of the following points also lies on the line?",
+      "options": [
+        "(3, 8)",
+        "(10, 21)",
+        "(8, 15)",
+        "(4, 10)",
+        "(0, 2)"
+      ],
+      "answer": "B",
+      "steps": [
+        "Gradien: (13 − 5) : (6 − 2) = 2",
+        "Persamaan: y = 2x + 1",
+        "Uji x = 10: y = 2 × 10 + 1 = 21",
+        "Titik (10, 21) ada pada garis"
+      ],
+      "trap": "Menambah x dan y sama besar dari (6, 13) menjadi (8, 15), opsi C. Padahal tiap x naik 1, y naik 2.",
+      "trick": "Ulangi lompatannya: x + 4, y + 8. Dari (6, 13) langsung ke (10, 21)."
+    },
+    {
+      "materi": "Matematika",
+      "q": "A box contains 5 red balls and 3 blue balls. Two balls are drawn at random without replacement. What is the probability that both balls are red?",
+      "options": [
+        "25/64",
+        "5/8",
+        "5/16",
+        "5/14",
+        "1/4"
+      ],
+      "answer": "D",
+      "steps": [
+        "Pengambilan awal: merah 5 dari 8",
+        "Tanpa pengembalian: sisa merah 4 dari 7",
+        "Kalikan: 5/8 × 4/7 = 20/56",
+        "Sederhanakan: 5/14"
+      ],
+      "trap": "Melewatkan frasa without replacement lalu menghitung 5/8 × 5/8 = 25/64 (opsi A).",
+      "trick": "Without replacement: pembilang dan penyebut sama-sama turun satu."
+    },
+    {
+      "materi": "IPA • Fisika",
+      "q": "A 1,000 kg car accelerates from rest to 20 m/s in 10 seconds. The friction force on the car is 500 N. What is the force produced by the engine?",
+      "options": [
+        "2,500 N",
+        "2,000 N",
+        "1,500 N",
+        "20,500 N",
+        "500 N"
+      ],
+      "answer": "A",
+      "steps": [
+        "Percepatan: 20 : 10 = 2 m/s²",
+        "Resultan gaya: 1.000 × 2 = 2.000 N",
+        "Resultan = gaya mesin − gaya gesek",
+        "Gaya mesin: 2.000 + 500 = 2.500 N"
+      ],
+      "trap": "Berhenti di 2.000 N (opsi B). Itu resultan gaya, belum gaya mesinnya.",
+      "trick": "Mesin punya dua tugas: mempercepat mobil dan melawan gesekan. Jumlahkan."
+    },
+    {
+      "materi": "IPA • Kimia",
+      "q": "Hydrogen reacts with oxygen to form water in a mass ratio of 1 : 8. If 4 g of hydrogen is mixed with 40 g of oxygen, what is the maximum mass of water formed?",
+      "options": [
+        "32 g",
+        "40 g",
+        "44 g",
+        "8 g",
+        "36 g"
+      ],
+      "answer": "E",
+      "steps": [
+        "Rasio 1 : 8, jadi 4 g hidrogen butuh 32 g oksigen",
+        "Oksigen tersedia 40 g: berlebih",
+        "Hidrogen habis lebih dulu",
+        "Massa air: 4 + 32 = 36 g, sisa oksigen 8 g"
+      ],
+      "trap": "Langsung menjumlahkan 4 + 40 = 44 g (opsi C). Tidak semua oksigen ikut bereaksi.",
+      "trick": "Rasio 1 : 8 berarti air = 9 bagian. Hidrogen habis: 9 × 4 = 36 g."
+    },
+    {
+      "materi": "IPA • Biologi",
+      "q": "In a food chain, grass is eaten by grasshoppers, grasshoppers by frogs, and frogs by snakes. A disease suddenly kills most of the frogs. What will most likely happen first?",
+      "options": [
+        "Grasshoppers and snakes both increase",
+        "Grass and snakes both increase",
+        "Grasshoppers increase, snakes decrease",
+        "Grasshoppers decrease, snakes increase",
+        "Grasshoppers and snakes both decrease"
+      ],
+      "answer": "C",
+      "steps": [
+        "Katak memakan belalang",
+        "Katak berkurang: belalang bertambah",
+        "Ular memakan katak",
+        "Makanan ular berkurang: ular menurun"
+      ],
+      "trap": "Mengira semua ikut turun (opsi E). Yang kehilangan pemangsa justru bertambah.",
+      "trick": "Satu hilang: yang dimakan naik, yang memakan turun."
+    },
+    {
+      "materi": "Bahasa Inggris • Grammar",
+      "q": "If the team ... harder last month, they would have won the competition.",
+      "options": [
+        "practiced",
+        "had practiced",
+        "would practice",
+        "has practiced",
+        "practices"
+      ],
+      "answer": "B",
+      "steps": [
+        "Lihat akhir kalimat: would have won",
+        "Itu ciri conditional type 3",
+        "Polanya: If + had + V3, would have + V3",
+        "Jadi: had practiced"
+      ],
+      "trap": "Melihat last month lalu memilih practiced (opsi A). Itu pola simple past biasa.",
+      "trick": "Ada would have + V3? Bagian if pasti had + V3."
+    },
+    {
+      "materi": "Bahasa Inggris • Reading",
+      "q": "Many students believe that studying for hours without a break is the best way to learn. However, short breaks help the brain store new information. Students who rest for a few minutes often remember more than those who study nonstop.\nWhat is the main idea of the text?",
+      "options": [
+        "Short breaks can make studying more effective.",
+        "Studying for hours nonstop is the best way to learn.",
+        "The brain cannot work for more than an hour.",
+        "Most students never take a break.",
+        "Resting is more important than studying."
+      ],
+      "answer": "A",
+      "steps": [
+        "Kalimat awal: anggapan banyak siswa",
+        "However: penulis membantah anggapan itu",
+        "Isi setelahnya: istirahat singkat membantu ingatan",
+        "Gagasan utama: opsi A"
+      ],
+      "trap": "Opsi B memakai kalimat awal teks, padahal itu pendapat yang dibantah penulis.",
+      "trick": "Cari kata however atau but. Gagasan penulis biasanya ada setelahnya."
+    },
+    {
+      "materi": "Bahasa Inggris • Vocabulary",
+      "q": "The instructions were so ambiguous that Dito had to ask his teacher to clarify them. The word “ambiguous” is closest in meaning to ...",
+      "options": [
+        "detailed",
+        "difficult",
+        "short",
+        "unclear",
+        "important"
+      ],
+      "answer": "D",
+      "steps": [
+        "Dito meminta guru untuk clarify",
+        "Clarify = memperjelas",
+        "Berarti instruksinya tidak jelas",
+        "Ambiguous = unclear"
+      ],
+      "trap": "Memilih difficult (opsi B). Sulit belum tentu tidak jelas.",
+      "trick": "Cari petunjuk di sekitarnya: clarify = make clear. Lawannya: unclear."
+    }
+  ],
+  "cta": "Latihan soal lengkap di utbk.or.id"
+}
