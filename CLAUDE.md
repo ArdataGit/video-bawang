@@ -18,6 +18,7 @@ Video YouTube 16:9 pembahasan soal per instansi untuk utbk.or.id, casis.or.id, u
    → `python3 align.py videos/<slug>_studio.txt words.json al.json`
    → `python3 render.py videos/<slug>.json vo.wav al.json out.mp4 --stills` (cek build/frames)
    → render penuh tanpa `--stills` (±3 menit untuk 15 menit video).
+   Sebelum align: bandingkan words.json dengan naskah (difflib). AI Studio kadang membaca satu paragraf dua kali; potong pengulangannya di jeda hening dan geser waktu words.json.
 4. Cek sinkron: bandingkan awal tiap state (build/list.txt) dengan words.json.
 5. Commit naskah/data/perbaikan mesin. Jangan commit build/, audio, .env.
 
