@@ -1,0 +1,251 @@
+{
+  "slug": "soal-ukmppg-ppg-daljab-kemenag-2027",
+  "platform": "ujikom",
+  "cta_domain": "ujikom.id",
+  "brand": {"domain": "ujikom.id", "letter": "U"},
+  "chip": "UKMPPG PPG Daljab Kemenag 2027 • UP",
+  "format": "youtube-16x9",
+  "title": "10 Soal UKMPPG PPG Daljab Kemenag 2027 + Pembahasan: Uji Pengetahuan (UP) PCK & Moderasi Beragama",
+  "hook": "Uji Pengetahuan PPG Daljab Kemenag dijadwalkan 16–17 Januari 2027. Tinggal hitungan minggu, Bapak/Ibu guru madrasah sudah latihan soal kasusnya?",
+  "sources": [
+    "https://ujikom.id/soal-ukmppg-ppg-daljab-kemenag-2027-dan-kunci-jawaban/",
+    "Jadwal penyesuaian (B-831/Dt.I.III/HM.00/10/2026), dicek silang: ppg.unesa.ac.id/post/informasi-lapor-diri-peserta-ppg-guru-dalam-jabatan-kemenag-tahun-2026",
+    "Pedoman Akademik PPG Kemenag 2025 hal. 33-34 (format UP, passing grade 75)"
+  ],
+  "sections": [
+    {"kind": "title", "tag": "UJI PENGETAHUAN 16–17 JANUARI 2027",
+     "big": "Tinggal hitungan minggu, Bapak/Ibu guru madrasah.",
+     "small": "Sudah latihan soal kasusnya?"},
+    {"cue": "Halo", "kind": "title", "tag": "UKMPPG PPG DALJAB KEMENAG",
+     "big": "10 Soal Uji Pengetahuan 2027 + Pembahasan",
+     "small": "Jadwal terbaru • Format UP • 8 soal PCK + 2 soal moderasi beragama • Strategi menjawab"},
+    {"cue": "Pertama", "kind": "flow", "num": "01", "head": "Jadwal UKMPPG Terbaru",
+     "items": ["Registrasi 23 Des–3 Jan", "Unggah UKin 7–18 Jan", "UP 16–17 Jan", "Penilaian UKin 28 Jan–5 Feb", "Kelulusan Feb 2027"],
+     "notes": ["Jadwal setelah penyesuaian (B-831/Dt.I.III/HM.00/10/2026). Tanggal UP 9–10 Januari sudah tidak berlaku",
+               "Pendampingan dan tryout: 7–10 Januari 2027",
+               "Cek ulang jadwal di LPTK masing-masing"]},
+    {"cue": "Kedua", "kind": "list", "num": "02", "head": "Format Uji Pengetahuan (UP)",
+     "items": ["Berbasis komputer (CBT) dan daring",
+               "Tes objektif: 50 soal PCK, 120 menit",
+               "Moderasi beragama: 4 soal",
+               "Tes subjektif: 1 uraian refleksi studi kasus, 30 menit",
+               "Acuan: Pedoman Akademik PPG Kemenag 2025. Tunggu juknis terbaru untuk periode ini"]},
+    {"cue": "Sekarang kita masuk", "kind": "title", "tag": "SESI SOAL",
+     "big": "Baca kasusnya dulu, baru pilihannya.",
+     "small": "10 soal latihan: 8 PCK, 2 moderasi beragama. Jawab dulu sebelum pembahasan muncul."}
+  ],
+  "sections_after": [
+    {"cue": "Itu tadi", "kind": "list", "num": "03", "head": "Strategi Menjawab Soal Kasus",
+     "items": ["Baca kasusnya dulu: cari masalah utama murid",
+               "Coret opsi yang menghukum, membiarkan, atau menyamaratakan",
+               "Pilih tindakan yang paling berpihak pada kebutuhan murid",
+               "Uraian refleksi: masalah → tindakan → hasil → rencana perbaikan",
+               "Nilai kelulusan UP di pedoman 2025: 75"]},
+    {"cue": "Kalau Anda ingin latihan", "kind": "cta"}
+  ],
+  "cta_slide": {"head": "Latihan Soal UKMPPG Kemenag", "sub": "40 soal UP + kunci jawaban dan pembahasan",
+                "foot": "UP 16–17 Januari 2027. Mulai latihan dari sekarang"},
+  "questions": [
+    {
+      "materi": "PCK • Asesmen Awal",
+      "q": "Guru Fikih MTs akan mengajarkan perhitungan zakat mal. Dari obrolan singkat, ia menduga sebagian murid belum lancar menghitung persen. Langkah awal yang paling tepat adalah ...",
+      "options": [
+        "Langsung mengajarkan rumus zakat agar materi selesai tepat waktu",
+        "Mengganti materi zakat mal dengan zakat fitrah",
+        "Memberi tugas rumah persen untuk seluruh murid",
+        "Memberi asesmen awal singkat untuk memetakan kesiapan murid",
+        "Meminta murid yang sudah bisa mengajari temannya"
+      ],
+      "answer": "D",
+      "steps": [
+        "Masalahnya baru dugaan: belum ada data",
+        "Asesmen awal memetakan siapa yang siap dan siapa yang belum",
+        "Hasilnya jadi dasar merancang bantuan",
+        "C & E menyamaratakan tanpa tahu kebutuhan murid"
+      ],
+      "trap": "Opsi E terdengar kolaboratif, tetapi guru belum tahu siapa yang sudah bisa.",
+      "trick": "Ada kata 'langkah awal'? Cari opsi yang mengumpulkan data tentang murid."
+    },
+    {
+      "materi": "PCK • Teknologi Pembelajaran",
+      "q": "Guru IPA MTs ingin menjelaskan peredaran darah. Murid sulit membayangkan aliran darah dari gambar di buku. Pemilihan media yang paling tepat adalah ...",
+      "options": [
+        "Aplikasi terbaru yang sedang populer di kalangan murid",
+        "Animasi alur darah yang dijeda untuk diskusi dan menggambar ulang",
+        "Video dokumenter panjang tentang kesehatan jantung",
+        "Salindia berisi teks lengkap dari buku paket",
+        "Kuis daring berhadiah agar kelas lebih ramai"
+      ],
+      "answer": "B",
+      "steps": [
+        "Kesulitan murid: konsep yang bergerak, gambarnya diam",
+        "Animasi menampilkan proses alirannya",
+        "Jeda diskusi membuat murid aktif mengolah konsep",
+        "Ini inti TPACK: teknologi, pedagogi, dan materi menyatu"
+      ],
+      "trap": "Opsi A dan E menarik perhatian, tetapi tidak menjawab kesulitan konsepnya.",
+      "trick": "Tanya: media ini mengatasi kesulitan murid yang mana?"
+    },
+    {
+      "materi": "PCK • Tindak Lanjut Hasil Belajar",
+      "q": "Hasil ulangan tajwid menunjukkan banyak murid tertukar antara iqlab dan ikhfa. Tindak lanjut guru yang paling tepat adalah ...",
+      "options": [
+        "Membahas pola kekeliruannya, latihan terarah, lalu mengecek ulang",
+        "Mengulang ulangan dengan soal yang sama persis",
+        "Menambah nilai semua murid agar mencapai ketuntasan",
+        "Mengulang seluruh materi tajwid dari awal",
+        "Melanjutkan materi karena waktu terbatas"
+      ],
+      "answer": "A",
+      "steps": [
+        "Kekeliruannya spesifik: iqlab tertukar dengan ikhfa",
+        "Iqlab: nun sukun/tanwin bertemu ba. Ikhfa: bertemu 15 huruf ikhfa",
+        "Bantuan harus tepat di titik keliru itu",
+        "Cek ulang memastikan murid benar-benar paham"
+      ],
+      "trap": "Opsi D terlihat sungguh-sungguh, padahal boros waktu dan tidak menyasar titik keliru.",
+      "trick": "Remedial yang baik: temukan pola, perbaiki, cek lagi."
+    },
+    {
+      "materi": "PCK • Pembelajaran Berdiferensiasi",
+      "q": "Dalam pelajaran Bahasa Indonesia di kelas V MI, kemampuan membaca murid sangat beragam. Tujuan belajarnya sama: menemukan gagasan utama. Strategi guru yang paling tepat adalah ...",
+      "options": [
+        "Memberi teks termudah untuk semua murid",
+        "Membebaskan murid yang belum lancar dari tugas",
+        "Memberi teks bertopik sama dengan bantuan kosakata sesuai kesiapan murid",
+        "Memisahkan murid yang belum lancar ke kelas lain",
+        "Memberi teks sulit agar semua murid terpacu"
+      ],
+      "answer": "C",
+      "steps": [
+        "Tujuan tetap sama, jalannya yang disesuaikan",
+        "C: topik setara, bantuannya berbeda",
+        "A & E menyamaratakan murid yang beragam",
+        "B & D menurunkan kesempatan belajar murid"
+      ],
+      "trap": "Opsi A terasa adil, tetapi murid yang sudah siap jadi tidak berkembang.",
+      "trick": "Diferensiasi = tujuan sama, dukungan berbeda."
+    },
+    {
+      "materi": "PCK • Penguasaan Materi Zakat",
+      "q": "Soal latihan: aset dagang Rp400 juta, utang jatuh tempo Rp80 juta, sudah mencapai nisab dan haul. Seorang murid menulis zakatnya Rp10 juta. Respons guru yang paling tepat adalah ...",
+      "options": [
+        "Membenarkan, karena 2,5% × Rp400 juta = Rp10 juta",
+        "Menyalahkan dan menulis jawaban Rp12 juta di papan tulis",
+        "Menyatakan pedagang itu tidak wajib zakat karena berutang",
+        "Meminta murid menghafal rumusnya lalu mengerjakan soal lain",
+        "Mengajak murid mengecek unsur utang hingga menemukan Rp8 juta"
+      ],
+      "answer": "E",
+      "steps": [
+        "Aset dikurangi utang jatuh tempo: 400 − 80 = Rp320 juta",
+        "Zakat: 2,5% × Rp320 juta = Rp8 juta",
+        "Murid keliru karena utang belum dikurangkan",
+        "Guru menuntun ke titik keliru, bukan sekadar memberi jawaban"
+      ],
+      "trap": "Hitungan opsi A rapi, tetapi utang jatuh temponya terlewat.",
+      "trick": "2,5% = dibagi 40. Jadi 320 : 40 = 8."
+    },
+    {
+      "materi": "PCK • Asesmen Proyek",
+      "q": "Murid MA membuat proyek kampanye hemat air secara berkelompok. Guru ingin menilai dengan adil, termasuk kontribusi tiap murid. Cara yang paling tepat adalah ...",
+      "options": [
+        "Menilai kerapian poster akhirnya saja",
+        "Memberi nilai yang sama untuk semua anggota",
+        "Menyerahkan penilaian kepada ketua kelompok",
+        "Memakai rubrik proses dan produk, serta catatan kontribusi individu",
+        "Mengganti nilai proyek dengan tes pilihan ganda"
+      ],
+      "answer": "D",
+      "steps": [
+        "Yang dinilai: proses, produk, dan kontribusi",
+        "Rubrik membuat kriterianya jelas sejak awal",
+        "Catatan individu membuat nilainya adil",
+        "E tidak mengukur keterampilan proyek"
+      ],
+      "trap": "Opsi B terasa menjaga kekompakan, tetapi kontribusi murid tidak terlihat.",
+      "trick": "Penilaian proyek: proses, produk, dan peran individu."
+    },
+    {
+      "materi": "PCK • Penelitian Tindakan Kelas",
+      "q": "Pada siklus I PTK, diskusi kelompok meningkatkan ketuntasan dari 50% ke 65%. Targetnya 80%. Catatan observasi: beberapa murid pasif. Langkah guru berikutnya adalah ...",
+      "options": [
+        "Menghentikan penelitian karena target tidak tercapai",
+        "Merefleksi hasil observasi lalu memperbaiki tindakan di siklus II",
+        "Mengulang siklus I tanpa perubahan apa pun",
+        "Menurunkan target menjadi 65% agar dinyatakan berhasil",
+        "Mengganti kelas penelitian dengan kelas unggulan"
+      ],
+      "answer": "B",
+      "steps": [
+        "Alur PTK: rencana, tindakan, observasi, refleksi",
+        "Ada kenaikan, tetapi target belum tercapai",
+        "Petunjuk perbaikan: beberapa murid pasif",
+        "Contoh siklus II: beri peran bergilir di kelompok"
+      ],
+      "trap": "Opsi C terdengar gigih, tetapi tanpa perubahan penyebabnya tetap sama.",
+      "trick": "PTK: hasil siklus ini jadi bahan perbaikan siklus berikutnya."
+    },
+    {
+      "materi": "PCK • Etika Penggunaan AI",
+      "q": "Guru memakai aplikasi kecerdasan buatan untuk menyusun soal Sejarah Kebudayaan Islam. Tindakan yang paling bertanggung jawab adalah ...",
+      "options": [
+        "Langsung memakai soalnya karena dibuat teknologi canggih",
+        "Mengunggah nama dan nilai murid agar soalnya lebih personal",
+        "Memeriksa fakta, kesesuaian, dan bias soal tanpa memasukkan data pribadi murid",
+        "Menolak semua teknologi karena berisiko keliru",
+        "Meminta murid mencari sendiri kesalahan soalnya saat ujian"
+      ],
+      "answer": "C",
+      "steps": [
+        "AI bisa keliru: tahun, tokoh, atau peristiwa",
+        "Guru tetap penanggung jawab isi soal",
+        "Data pribadi murid wajib dijaga",
+        "D menutup manfaat yang sebenarnya bisa dikelola"
+      ],
+      "trap": "Opsi B terlihat berpihak pada murid, tetapi membuka data pribadinya.",
+      "trick": "Boleh pakai AI, asal diperiksa dan data murid aman."
+    },
+    {
+      "materi": "Moderasi Beragama • Perbedaan Fikih",
+      "q": "Di kelas, dua murid saling mengejek karena keluarganya berbeda dalam hal qunut Subuh. Sikap guru yang paling tepat adalah ...",
+      "options": [
+        "Menjelaskan bahwa ulama berbeda pendapat, lalu memandu diskusi yang santun",
+        "Menetapkan satu pendapat yang wajib diikuti seluruh kelas",
+        "Melarang murid membicarakan perbedaan ibadah di madrasah",
+        "Membiarkan mereka agar terbiasa berdebat",
+        "Menghukum kedua murid di depan kelas"
+      ],
+      "answer": "A",
+      "steps": [
+        "Qunut Subuh termasuk perbedaan pendapat antarmazhab",
+        "Murid perlu ilmu dan adab dalam berbeda",
+        "Nilai moderasi yang dilatih: toleransi",
+        "B memaksakan, C & D menghindar, E mempermalukan"
+      ],
+      "trap": "Opsi C terlihat menenangkan, tetapi murid tidak belajar menyikapi perbedaan.",
+      "trick": "Moderasi: jelaskan dasarnya, jaga adabnya."
+    },
+    {
+      "materi": "Moderasi Beragama • Kerja Sama Sosial",
+      "q": "Madrasah diajak sekolah berbeda agama untuk bakti sosial korban banjir. Beberapa orang tua khawatir akidah anaknya terganggu. Sikap guru yang paling tepat adalah ...",
+      "options": [
+        "Membatalkan kegiatan agar tidak ada keluhan",
+        "Tetap berangkat tanpa menanggapi orang tua",
+        "Mengikuti semua acara, termasuk ibadah bersama, demi toleransi",
+        "Meminta sekolah lain menyumbang uang saja",
+        "Berdialog dengan orang tua dan menegaskan kegiatannya murni kemanusiaan"
+      ],
+      "answer": "E",
+      "steps": [
+        "Kekhawatiran orang tua didengar, bukan diabaikan",
+        "Kerja sama kemanusiaan boleh lintas agama",
+        "Ibadah tetap dijalankan sesuai keyakinan masing-masing",
+        "A & D menutup ruang kerja sama"
+      ],
+      "trap": "Opsi C terdengar paling toleran. Padahal toleransi bukan mencampur ibadah.",
+      "trick": "Bekerja sama dalam urusan sosial, saling menghormati dalam ibadah."
+    }
+  ],
+  "cta": "Latihan soal lengkap di ujikom.id"
+}
