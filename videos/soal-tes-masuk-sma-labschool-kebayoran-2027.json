@@ -1,0 +1,292 @@
+{
+  "slug": "soal-tes-masuk-sma-labschool-kebayoran-2027",
+  "platform": "utbk",
+  "cta_domain": "utbk.or.id",
+  "brand": {
+    "domain": "utbk.or.id",
+    "letter": "U"
+  },
+  "chip": "SMA Labschool Kebayoran 2027/2028",
+  "format": "youtube-16x9",
+  "title": "10 Soal Tes Masuk SMA Labschool Kebayoran 2027/2028 + Pembahasan (Persiapan PSB Jalur Tes)",
+  "hook": "PSB Jalur Tes SMA Labschool Kebayoran dibuka sampai 13 Januari 2027 dan tesnya 24 Januari. Libur sekolah ini waktu terbaik buat latihan soal!",
+  "sources": [
+    "https://psb.labschool-unj.sch.id/info-psb-jalur-tes-sma-2027-2028 (jadwal, biaya, materi tes, simulasi wajib, laptop; berlaku semua SMA Labschool)",
+    "https://psb.labschool-unj.sch.id/ (beranda: jalur tes SMA dibuka 8 Des 2026; halaman info menulis 9 Des, jadi tanggal buka tidak disebut di video)"
+  ],
+  "sections": [
+    {
+      "kind": "title",
+      "tag": "PSB JALUR TES 2027/2028",
+      "big": "Tes masuk SMA Labschool Kebayoran: 24 Januari 2027.",
+      "small": "Pendaftaran ditutup 13 Januari. Libur sekolah ini waktu terbaik untuk latihan."
+    },
+    {
+      "cue": "Halo",
+      "kind": "title",
+      "tag": "KUANTITATIF • BACAAN • VERBAL • IPA • IPS",
+      "big": "Soal Tes Masuk SMA Labschool Kebayoran + Pembahasan",
+      "small": "Jadwal resmi • Materi tes • 10 soal + cara cepat • Strategi minggu terakhir"
+    },
+    {
+      "cue": "Pertama",
+      "kind": "flow",
+      "num": "01",
+      "head": "Jadwal Resmi Jalur Tes",
+      "items": [
+        "Daftar online s.d. 13 Januari",
+        "Simulasi daring 16 Januari",
+        "Tes seleksi 24 Januari",
+        "Hasil di laman PSB"
+      ],
+      "notes": [
+        "Simulasi wajib: Sabtu, pukul 08.00–20.00 WIB, dari rumah",
+        "Tes: Minggu, pukul 08.00–12.00 WIB, di sekolah pilihan, bawa laptop",
+        "Daftar di psb.labschool-unj.sch.id, biaya Rp600.000"
+      ]
+    },
+    {
+      "cue": "Kedua",
+      "kind": "list",
+      "num": "02",
+      "head": "Materi yang Diujikan",
+      "items": [
+        "Kuantitatif: aljabar, geometri, statistika, peluang, logika",
+        "Pemahaman bacaan",
+        "Kemampuan verbal: sinonim, analogi, kosakata, melengkapi kata",
+        "Akademik: IPA dan IPS",
+        "Survei karakter: toleransi, gotong royong, nilai kebangsaan"
+      ]
+    },
+    {
+      "cue": "Sekarang kita masuk",
+      "kind": "title",
+      "tag": "SESI SOAL",
+      "big": "Saatnya Latihan!",
+      "small": "10 soal prediksi: 4 kuantitatif, 1 bacaan, 2 verbal, 3 akademik. Jawab dulu sebelum pembahasan muncul."
+    }
+  ],
+  "sections_after": [
+    {
+      "cue": "Itu tadi",
+      "kind": "list",
+      "num": "03",
+      "head": "Strategi Sampai Hari Tes",
+      "items": [
+        "Selama libur: latihan campuran setiap hari, catat soal yang salah",
+        "16 Januari: ikuti simulasi dengan laptop yang akan dibawa saat tes",
+        "17–23 Januari: ulang dua materi terlemah, bukan semuanya",
+        "Survei karakter: jawab jujur dan konsisten",
+        "Malam sebelum tes: siapkan laptop dan charger, lalu tidur cukup"
+      ]
+    },
+    {
+      "cue": "Kalau Anda ingin latihan",
+      "kind": "cta"
+    }
+  ],
+  "cta_slide": {
+    "head": "Latihan Soal Masuk SMA Labschool",
+    "sub": "Soal lengkap dengan pembahasan",
+    "foot": "Daftar sebelum 13 Januari 2027, lalu mulai latihan"
+  },
+  "questions": [
+    {
+      "materi": "Kuantitatif • Aljabar",
+      "q": "Harga 3 buku dan 2 pena adalah Rp31.000, sedangkan harga 2 buku dan 3 pena adalah Rp24.000. Harga 4 buku dan 4 pena adalah ...",
+      "options": [
+        "Rp40.000",
+        "Rp55.000",
+        "Rp44.000",
+        "Rp11.000",
+        "Rp48.000"
+      ],
+      "answer": "C",
+      "steps": [
+        "Jumlahkan kedua persamaan: 5 buku + 5 pena = Rp55.000",
+        "Bagi 5: 1 buku + 1 pena = Rp11.000",
+        "Kali 4: 4 × 11.000 = Rp44.000"
+      ],
+      "trap": "Berhenti di Rp55.000 (opsi B). Itu harga 5 buku dan 5 pena, bukan 4.",
+      "trick": "Angka 3-2 dan 2-3 bertukar tempat? Jumlahkan saja. Tidak perlu mencari harga satuan."
+    },
+    {
+      "materi": "Kuantitatif • Geometri",
+      "q": "Panjang setiap rusuk sebuah kubus ditambah 50%. Luas permukaan kubus itu bertambah sebesar ...",
+      "options": [
+        "125%",
+        "50%",
+        "100%",
+        "150%",
+        "225%"
+      ],
+      "answer": "A",
+      "steps": [
+        "Rusuk baru = 1,5 kali rusuk lama",
+        "Luas berbanding dengan kuadrat rusuk: 1,5² = 2,25",
+        "Luas baru = 225% dari luas lama",
+        "Pertambahannya: 225% − 100% = 125%"
+      ],
+      "trap": "Memilih 225% (opsi E). Itu luas barunya, bukan pertambahannya.",
+      "trick": "Misalkan rusuk 2 jadi 3. Satu sisi: 4 jadi 9. Naik 5 dari 4 = 125%."
+    },
+    {
+      "materi": "Kuantitatif • Peluang",
+      "q": "Dua dadu dilempar bersama satu kali. Peluang jumlah kedua mata dadu merupakan bilangan prima adalah ...",
+      "options": [
+        "1/2",
+        "7/18",
+        "4/9",
+        "5/36",
+        "5/12"
+      ],
+      "answer": "E",
+      "steps": [
+        "Jumlah prima yang mungkin: 2, 3, 5, 7, 11",
+        "Banyak cara: 1 + 2 + 4 + 6 + 2 = 15",
+        "Seluruh kemungkinan: 6 × 6 = 36",
+        "Peluang = 15/36 = 5/12"
+      ],
+      "trap": "Lupa bahwa 2 bilangan prima. Hasilnya 14/36 = 7/18 (opsi B).",
+      "trick": "Banyak cara: jumlah sampai 7, kurangi 1. Lebih dari 7, hitung 13 dikurangi jumlahnya."
+    },
+    {
+      "materi": "Kuantitatif • Logika",
+      "q": "Jika hujan turun, lomba ditunda. Jika lomba ditunda, panitia membagikan jadwal baru. Ternyata panitia tidak membagikan jadwal baru. Kesimpulan yang tepat adalah ...",
+      "options": [
+        "Hujan turun dan lomba ditunda",
+        "Lomba ditunda karena alasan lain",
+        "Hujan turun, tetapi lomba tetap berjalan",
+        "Hujan tidak turun dan lomba tidak ditunda",
+        "Tidak dapat disimpulkan"
+      ],
+      "answer": "D",
+      "steps": [
+        "Rantai: hujan → ditunda → jadwal baru",
+        "Jadwal baru tidak ada, berarti lomba tidak ditunda",
+        "Lomba tidak ditunda, berarti hujan tidak turun"
+      ],
+      "trap": "Ragu lalu memilih opsi E. Padahal akibat yang tidak terjadi memberi kesimpulan pasti.",
+      "trick": "Ujung rantai diingkari? Tarik mundur: semua di belakangnya ikut diingkari."
+    },
+    {
+      "materi": "Pemahaman Bacaan",
+      "q": "Sebuah sekolah mengganti gelas plastik di kantin dengan gelas pakai ulang. Dalam tiga bulan, sampah plastik kantin berkurang separuh. Namun, sampah plastik seluruh sekolah hampir tidak berubah karena siswa mulai membawa minuman kemasan dari luar.\nSimpulan yang tepat adalah ...",
+      "options": [
+        "Gelas pakai ulang gagal mengurangi sampah kantin",
+        "Perubahan di kantin saja belum cukup menekan sampah plastik sekolah",
+        "Siswa menolak memakai gelas pakai ulang",
+        "Sekolah harus melarang minuman kemasan",
+        "Sampah plastik sekolah berkurang separuh"
+      ],
+      "answer": "B",
+      "steps": [
+        "Sampah kantin turun separuh: usaha di kantin berhasil",
+        "Sampah seluruh sekolah hampir tetap",
+        "Penyebab: minuman kemasan dari luar",
+        "Simpulan: perubahan di kantin saja belum cukup"
+      ],
+      "trap": "Opsi E memakai kata 'separuh' dari teks, padahal itu sampah kantin, bukan seluruh sekolah.",
+      "trick": "Cari kata 'namun'. Gagasan pentingnya biasanya ada sesudahnya."
+    },
+    {
+      "materi": "Verbal • Sinonim",
+      "q": "Tim peneliti menyusun laporan yang komprehensif tentang kualitas air sungai.\nKata 'komprehensif' bersinonim dengan ...",
+      "options": [
+        "rumit",
+        "mudah dipahami",
+        "ringkas",
+        "menyeluruh",
+        "berurutan"
+      ],
+      "answer": "D",
+      "steps": [
+        "Komprehensif: luas dan lengkap cakupannya",
+        "Padanan terdekat: menyeluruh",
+        "Uji di kalimat: 'laporan yang menyeluruh' tetap pas"
+      ],
+      "trap": "Opsi B, karena teringat kata Inggris comprehend (memahami). Mirip bunyi, beda makna.",
+      "trick": "Ganti kata di kalimat dengan tiap opsi. Pilih yang maknanya tidak bergeser."
+    },
+    {
+      "materi": "Verbal • Analogi",
+      "q": "TERMOMETER : SUHU = ... : ...",
+      "options": [
+        "Barometer : Tekanan udara",
+        "Penggaris : Sentimeter",
+        "Timbangan : Kilogram",
+        "Kompas : Jarum",
+        "Jam : Dinding"
+      ],
+      "answer": "A",
+      "steps": [
+        "Hubungan: alat ukur dan besaran yang diukur",
+        "Barometer mengukur tekanan udara: cocok",
+        "Sentimeter dan kilogram adalah satuan",
+        "Jarum adalah bagian; dinding adalah tempat"
+      ],
+      "trap": "Opsi B dan C sama-sama alat ukur, tetapi pasangannya satuan, bukan besaran.",
+      "trick": "Buat kalimat: 'X dipakai untuk mengukur Y'. Masukkan tiap opsi."
+    },
+    {
+      "materi": "Akademik • IPA Fisika",
+      "q": "Sebanyak 200 gram air bersuhu 80°C dicampur dengan 300 gram air bersuhu 30°C. Jika tidak ada kalor yang hilang, suhu akhir campuran adalah ...",
+      "options": [
+        "45°C",
+        "50°C",
+        "55°C",
+        "60°C",
+        "110°C"
+      ],
+      "answer": "B",
+      "steps": [
+        "Kalor lepas = kalor terima, kalor jenis sama",
+        "200 × (80 − T) = 300 × (T − 30)",
+        "16.000 − 200T = 300T − 9.000",
+        "500T = 25.000, jadi T = 50°C"
+      ],
+      "trap": "Merata-ratakan 80 dan 30 menjadi 55 (opsi C). Massanya berbeda, jadi tidak boleh.",
+      "trick": "Massa 2 : 3, selisih suhu 50. Dari 30, naik 2/5 × 50 = 20. Hasilnya 50."
+    },
+    {
+      "materi": "Akademik • IPA Biologi",
+      "q": "Siswa menghitung gelembung oksigen dari tanaman Hydrilla yang disinari lampu. Pada jarak lampu 10, 20, dan 40 cm, hasilnya berturut-turut 40, 22, dan 8 gelembung per menit. Kesimpulan yang tepat adalah ...",
+      "options": [
+        "Makin jauh lampu, makin banyak oksigen",
+        "Jarak lampu tidak memengaruhi fotosintesis",
+        "Gelembung itu berisi karbon dioksida",
+        "Fotosintesis berhenti pada jarak 40 cm",
+        "Makin kuat cahaya, makin cepat fotosintesis"
+      ],
+      "answer": "E",
+      "steps": [
+        "Gelembung oksigen = ukuran laju fotosintesis",
+        "Lampu makin dekat, cahaya makin kuat",
+        "Jarak 40 → 10 cm: gelembung 8 → 40",
+        "Jadi cahaya lebih kuat, fotosintesis lebih cepat"
+      ],
+      "trap": "Opsi D: pada 40 cm masih ada 8 gelembung. Melambat, bukan berhenti.",
+      "trick": "Baca data dari dua ujung: terdekat dan terjauh. Polanya langsung terlihat."
+    },
+    {
+      "materi": "Akademik • IPS Geografi",
+      "q": "Pesawat berangkat dari Jakarta pukul 22.30 WIB menuju Jayapura. Lama penerbangan 5 jam 15 menit. Pesawat tiba di Jayapura pada pukul ...",
+      "options": [
+        "03.45 WIT",
+        "04.45 WIT",
+        "05.45 WIT",
+        "01.45 WIT",
+        "06.45 WIT"
+      ],
+      "answer": "C",
+      "steps": [
+        "22.30 + 5 jam 15 menit = 03.45 WIB",
+        "Jayapura memakai WIT, lebih cepat 2 jam dari WIB",
+        "03.45 + 2 jam = 05.45 WIT"
+      ],
+      "trap": "Berhenti di 03.45 (opsi A). Itu masih WIB, bukan waktu Jayapura.",
+      "trick": "Ubah jam berangkat dulu: 22.30 WIB = 00.30 WIT. Tambah 5.15 jadi 05.45."
+    }
+  ],
+  "cta": "Latihan soal lengkap di utbk.or.id"
+}
