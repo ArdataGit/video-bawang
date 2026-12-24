@@ -1,0 +1,317 @@
+{
+  "slug": "soal-tes-akademik-sma-taruna-nusantara-2027",
+  "platform": "utbk",
+  "cta_domain": "utbk.or.id",
+  "brand": {
+    "domain": "utbk.or.id",
+    "letter": "U"
+  },
+  "chip": "SMA Taruna Nusantara 2027/2028",
+  "format": "youtube-16x9",
+  "title": "10 Soal Tes Akademik SMA Taruna Nusantara 2027/2028 + Pembahasan (Pensisru Angkatan 38)",
+  "hook": "Tes akademik tahap 1 online sudah digelar 7-8 November 2026, tapi akademik diuji lagi di tahap 2 offline (pola tahun lalu: Februari).",
+  "sources": [
+    "https://www.medcom.id/pendidikan/news-pendidikan/Gbm0zM4N-seleksi-online-sma-taruna-nusantara-2027-ini-tahapan-dan-jadwalnya (tahap 1 online 7-8 Nov 2026, urutan tahapan)",
+    "https://www.popmama.com/big-kid/10-12-years-old/sma-taruna-nusantara-2026-gratis-ini-jalur-dan-seleksinya-00-twm5z-51wfr1 (jadwal tahun lalu, 6 kampus)",
+    "https://www.detik.com/edu/sekolah/d-8657779/daftar-sma-taruna-nusantara-jangan-coba-coba-mundur-bisa-kena-penalti (gratis, penalti mundur)",
+    "https://pojoksatu.id/edugov/pensisru-sma-taruna-nusantara-2027-2028-ada-penalti-kalau-mundur-siapkan-14-dokumen-wajib-ini (sekitar 24.000 pendaftar angkatan 37)",
+    "https://bimbel-tarnus.com/2026/10/16/seleksi-akademik-sma-taruna-nusantara/ (materi tahap 1 dan 2)",
+    "https://utbk.or.id/soal-tes-masuk-sma-taruna-nusantara-magelang/ (artikel terkait)"
+  ],
+  "sections": [
+    {
+      "kind": "title",
+      "tag": "PENSISRU ANGKATAN 38",
+      "big": "Tes online sudah lewat. Tes akademiknya belum selesai.",
+      "small": "Akademik diuji lagi di tahap 2, tatap muka. Pola tahun lalu: bulan Februari."
+    },
+    {
+      "cue": "Halo",
+      "kind": "title",
+      "tag": "MATEMATIKA • IPA • B. INDONESIA • B. INGGRIS",
+      "big": "Soal Tes Akademik SMA Taruna Nusantara 2027/2028 + Pembahasan",
+      "small": "Kampus & tahapan • Kisi-kisi • 10 soal + cara cepat • Tips"
+    },
+    {
+      "cue": "Pertama",
+      "kind": "list",
+      "num": "01",
+      "head": "6 Kampus, Seleksi Gratis",
+      "items": [
+        "Magelang, Malang, Cimahi, Pagar Alam, IKN, dan Langowan",
+        "Pendaftaran angkatan 38 sudah ditutup 23 September 2026",
+        "Seleksi tidak dipungut biaya, tetapi ada penalti bagi yang lolos lalu mundur",
+        "Angkatan 37: pendaftarnya disebut sekitar 24.000 orang"
+      ]
+    },
+    {
+      "cue": "Kedua",
+      "kind": "flow",
+      "num": "02",
+      "head": "Tahapan Seleksi (Sistem Gugur)",
+      "items": [
+        "Administrasi",
+        "Akademik online",
+        "Kesehatan & wawancara",
+        "Tahap 2 offline",
+        "Pantukhir"
+      ],
+      "notes": [
+        "Tahap 1 akademik online: sudah digelar 7–8 November 2026",
+        "Tahap 2 offline: akademik, psikologi, dan jasmani",
+        "Tahun lalu tahap 2 digelar 7–9 dan 14–16 Februari 2026",
+        "Jadwal 2027: pantau akun Anda di pensisru.tarunanusantara.id"
+      ]
+    },
+    {
+      "cue": "Ketiga",
+      "kind": "list",
+      "num": "03",
+      "head": "Kisi-kisi Tes Akademik",
+      "items": [
+        "Matematika: bilangan, aljabar, geometri, kombinatorika",
+        "IPA: fisika, kimia, biologi",
+        "Bahasa Indonesia: membaca, menyunting, kosakata, struktur kalimat",
+        "Bahasa Inggris: reading, grammar, vocabulary",
+        "Tingkat SMP, mengacu pada pola seleksi sebelumnya"
+      ]
+    },
+    {
+      "cue": "Sekarang kita masuk",
+      "kind": "title",
+      "tag": "SESI SOAL",
+      "big": "Saatnya Latihan!",
+      "small": "10 soal prediksi. Tiga di antaranya bertanda Paling Menjebak. Jawab dulu sebelum pembahasan muncul."
+    }
+  ],
+  "sections_after": [
+    {
+      "cue": "Itu tadi",
+      "kind": "list",
+      "num": "04",
+      "head": "Tips Menghadapi Tahap 2",
+      "items": [
+        "Kejar nilai tinggi di Matematika dan IPA",
+        "Latihan pakai timer: mulai 90 detik per soal",
+        "Macet? Lewati dulu, kembali di akhir",
+        "Catat jenis kesalahan: salah hitung atau salah baca",
+        "Jaga fisik, karena tahap 2 juga menguji jasmani"
+      ]
+    },
+    {
+      "cue": "Kalau Anda ingin latihan",
+      "kind": "cta"
+    }
+  ],
+  "cta_slide": {
+    "head": "Latihan Soal Masuk SMA Taruna",
+    "sub": "Matematika, IPA, B. Indonesia, B. Inggris + pembahasan",
+    "foot": "Mulai latihan sebelum tahap 2 tiba"
+  },
+  "questions": [
+    {
+      "materi": "Matematika • Paling Menjebak",
+      "q": "Tiga lampu berkedip setiap 12 detik, 18 detik, dan 30 detik. Pukul 19.00 ketiganya berkedip bersamaan. Berapa kali ketiganya berkedip bersamaan dari pukul 19.00 sampai 19.15, termasuk pukul 19.00 dan 19.15?",
+      "options": [
+        "4 kali",
+        "5 kali",
+        "7 kali",
+        "6 kali",
+        "3 kali"
+      ],
+      "answer": "D",
+      "steps": [
+        "KPK dari 12, 18, 30 = 180 detik",
+        "180 detik = 3 menit",
+        "15 menit : 3 menit = 5 selang",
+        "Kedipan pukul 19.00 ikut dihitung: 5 + 1 = 6"
+      ],
+      "trap": "Berhenti di 15 : 3 = 5 (opsi B). Itu jumlah selang, bukan jumlah kedipan.",
+      "trick": "Ingat tiang pagar: jumlah tiang = jumlah jarak + 1."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Harga sebuah jaket dinaikkan 20%, lalu didiskon 20%. Harga akhirnya Rp240.000. Berapa harga jaket sebelum dinaikkan?",
+      "options": [
+        "Rp250.000",
+        "Rp240.000",
+        "Rp230.400",
+        "Rp288.000",
+        "Rp260.000"
+      ],
+      "answer": "A",
+      "steps": [
+        "Misalkan harga awal = x",
+        "Naik 20%: 1,2x",
+        "Diskon 20%: 0,8 × 1,2x = 0,96x",
+        "x = 240.000 : 0,96 = 250.000"
+      ],
+      "trap": "Mengira naik 20% dan turun 20% saling menghapus, lalu memilih Rp240.000 (opsi B).",
+      "trick": "Naik lalu turun 20%: sisanya 100% − 4% = 96%. Angka 4 dari 20 × 20 : 100."
+    },
+    {
+      "materi": "Matematika",
+      "q": "Sebuah tabung diubah ukurannya. Jari-jari alasnya diperbesar menjadi 2 kali semula, dan tingginya dijadikan setengah dari semula. Volume tabung sekarang menjadi ... volume semula.",
+      "options": [
+        "sama dengan",
+        "4 kali",
+        "setengah kali",
+        "8 kali",
+        "2 kali"
+      ],
+      "answer": "E",
+      "steps": [
+        "Volume tabung = π × r × r × t",
+        "Jari-jari 2 kali: faktor 2 × 2 = 4",
+        "Tinggi setengah: faktor 1/2",
+        "Volume: 4 × 1/2 = 2 kali semula"
+      ],
+      "trap": "Mengira 2 kali dan setengah saling menghapus (opsi A). Jari-jari dihitung kuadrat.",
+      "trick": "Pakai angka mudah: r = 1, t = 2, nilainya 2. Lalu r = 2, t = 1, nilainya 4. Jadi 2 kali."
+    },
+    {
+      "materi": "IPA Fisika • Paling Menjebak",
+      "q": "Seorang pengendara berangkat dari kota A ke kota B dengan kelajuan 60 km/jam. Ia pulang lewat jalan yang sama dengan kelajuan 40 km/jam. Kelajuan rata-rata untuk seluruh perjalanan adalah ...",
+      "options": [
+        "50 km/jam",
+        "52 km/jam",
+        "48 km/jam",
+        "45 km/jam",
+        "100 km/jam"
+      ],
+      "answer": "C",
+      "steps": [
+        "Misalkan jarak A ke B = 120 km",
+        "Waktu pergi: 120 : 60 = 2 jam",
+        "Waktu pulang: 120 : 40 = 3 jam",
+        "Rata-rata: 240 km : 5 jam = 48 km/jam"
+      ],
+      "trap": "Merata-ratakan 60 dan 40 menjadi 50 (opsi A). Waktu pergi dan pulang tidak sama.",
+      "trick": "Jarak sama? Pakai 2ab : (a + b). 2 × 60 × 40 : 100 = 48."
+    },
+    {
+      "materi": "IPA Kimia",
+      "q": "Perhatikan rumus aluminium sulfat berikut. Berapa jumlah atom oksigen seluruhnya?",
+      "options": [
+        "12",
+        "24",
+        "8",
+        "14",
+        "34"
+      ],
+      "answer": "B",
+      "steps": [
+        "Setiap SO₄ punya 4 atom oksigen",
+        "Angka 3 di luar kurung: 4 × 3 = 12",
+        "Ada 2 satuan rumus: 12 × 2 = 24",
+        "Jadi ada 24 atom oksigen"
+      ],
+      "trap": "Lupa mengalikan angka 2 di depan rumus, lalu menjawab 12 (opsi A).",
+      "trick": "Kalikan semua angka yang mengenai O: depan 2, dalam 4, luar 3. Hasilnya 24.",
+      "pattern": [
+        "2 Al₂(SO₄)₃"
+      ]
+    },
+    {
+      "materi": "IPA Biologi • Paling Menjebak",
+      "q": "Pada kacang ercis, sifat tinggi (T) dominan terhadap pendek (t). Tanaman Tt disilangkan dengan Tt dan menghasilkan 80 keturunan. Secara teori, berapa keturunan yang tinggi tetapi masih membawa sifat pendek?",
+      "options": [
+        "20",
+        "60",
+        "80",
+        "40",
+        "10"
+      ],
+      "answer": "D",
+      "steps": [
+        "Tt × Tt menghasilkan 1 TT : 2 Tt : 1 tt",
+        "Tinggi dan membawa sifat pendek = Tt",
+        "Peluang Tt = 2/4 = 1/2",
+        "1/2 × 80 = 40 keturunan"
+      ],
+      "trap": "Menjawab 60 (opsi B). Itu semua tanaman tinggi, termasuk TT.",
+      "trick": "Garis bawahi “masih membawa”. Itu tanda heterozigot, jumlahnya setengah."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Kalimat berikut yang efektif adalah ...",
+      "options": [
+        "Bagi peserta yang lolos diharapkan membawa kartu tes.",
+        "Para siswa-siswa wajib hadir tepat waktu.",
+        "Karena hujan deras, sehingga upacara ditunda.",
+        "Dalam rapat itu membahas jadwal latihan.",
+        "Panitia mengumumkan hasil seleksi melalui laman resmi."
+      ],
+      "answer": "E",
+      "steps": [
+        "A dan D: kata depan di awal membuat subjek hilang",
+        "B: para dan siswa-siswa sama-sama jamak",
+        "C: karena dan sehingga dipakai sekaligus",
+        "E: subjek, predikat, dan objeknya jelas"
+      ],
+      "trap": "Opsi A terdengar resmi karena sering dipakai di pengumuman, padahal tidak bersubjek.",
+      "trick": "Tanya “siapa yang melakukan?”. Tidak ketemu? Kalimatnya tidak efektif."
+    },
+    {
+      "materi": "Bahasa Indonesia",
+      "q": "Sebagian siswa menyalin catatan berkali-kali. Ada pula yang membaca buku yang sama sampai larut malam. Sayangnya, isi pelajaran sering cepat terlupa. Oleh karena itu, siswa perlu berlatih mengerjakan soal agar benar-benar menguasai materi.\nIde pokok paragraf tersebut adalah ...",
+      "options": [
+        "Siswa menyalin catatan berkali-kali.",
+        "Siswa perlu latihan soal untuk menguasai materi.",
+        "Membaca sampai larut malam merusak ingatan.",
+        "Catatan pelajaran tidak berguna bagi siswa.",
+        "Siswa malas mengerjakan latihan soal."
+      ],
+      "answer": "B",
+      "steps": [
+        "Dua kalimat awal: contoh cara belajar",
+        "Kalimat berikutnya: masalahnya",
+        "Oleh karena itu: tanda simpulan",
+        "Ide pokok ada di kalimat terakhir"
+      ],
+      "trap": "Memilih opsi A karena muncul di awal. Kalimat awal di sini hanya contoh.",
+      "trick": "Cari “oleh karena itu” atau “jadi”. Ide pokok biasanya tepat setelahnya."
+    },
+    {
+      "materi": "Bahasa Inggris • Grammar",
+      "q": "Each of the students ... required to bring an identity card to the test.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have",
+        "be"
+      ],
+      "answer": "C",
+      "steps": [
+        "Subjeknya each, bukan students",
+        "Each berarti setiap satu: tunggal",
+        "Subjek tunggal memakai is",
+        "Each of the students is required ..."
+      ],
+      "trap": "Melihat kata students lalu memilih are (opsi A).",
+      "trick": "Coret bagian “of the students”. Sisanya: Each ... is required."
+    },
+    {
+      "materi": "Bahasa Inggris • Reading",
+      "q": "NOTICE: The library is open from 8 a.m. to 4 p.m. on weekdays. On Saturdays, it closes two hours earlier. The library is closed on Sundays.\nSinta arrives at the library at 3 p.m. on Saturday. What will she find?",
+      "options": [
+        "The library is already closed.",
+        "The library will close in one hour.",
+        "The library has just opened.",
+        "The library will close in two hours.",
+        "The library is open until 4 p.m."
+      ],
+      "answer": "A",
+      "steps": [
+        "Hari biasa tutup pukul 4 sore",
+        "Sabtu: two hours earlier",
+        "4 p.m. − 2 jam = 2 p.m.",
+        "Sinta datang pukul 3: sudah tutup"
+      ],
+      "trap": "Memakai jam tutup hari biasa, lalu memilih opsi B: tutup satu jam lagi.",
+      "trick": "Baca pertanyaannya dulu. Ada kata Saturday? Langsung cari aturan Sabtu."
+    }
+  ],
+  "cta": "Latihan soal lengkap di utbk.or.id"
+}
