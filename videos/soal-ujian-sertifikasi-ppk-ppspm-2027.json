@@ -1,0 +1,312 @@
+{
+ "slug": "soal-ujian-sertifikasi-ppk-ppspm-2027",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Sertifikasi PPK & PPSPM 2027",
+ "format": "youtube-16x9",
+ "title": "Soal Ujian Sertifikasi PPK & PPSPM (PNT/SNT) DJPb 2027 + Pembahasan Studi Kasus",
+ "hook": "Sertifikat PPK/PPSPM sudah wajib. Hasil Triwulan IV 2026 diumumkan minggu ke-1 Januari 2027.",
+ "sources": [
+  "PENG-7/PB.7/2026 (hai.kemenkeu.go.id): jalur, jadwal triwulan, Selasa, ketidakhadiran, syarat, hasil TW IV diumumkan minggu ke-1 Januari 2027",
+  "PMK 211/PMK.05/2019; S-4/PB/2026 (wajib sertifikat mulai 1 Januari 2026)",
+  "PMK 41/2026 Pasal 187 & 214, berlaku 22 Juni 2026 (larangan rangkap PPK; batas UP per penerima Rp200 juta menjadi Rp50 juta)",
+  "PMK 62/2023 (UP 60/40, GUP minimal 50%, TUP 1 bulan, sisa disetor 2 hari kerja)",
+  "Bahan sosialisasi LLAT 2025 KPPN Jember (data kontrak 5 hari kerja setelah ditandatangani)",
+  "Contoh kontrak Kemenkeu 2026 (denda 1/1000 dari total nilai kontrak sebelum PPN)",
+  "Ringkasan pajak instansi pemerintah UKPBJ KKP 2025 (PPh 22 1,5%); PMK 131/2024 (PPN efektif 11%)"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "SERTIFIKAT PNT & SNT",
+   "big": "PPK dan PPSPM kini wajib bersertifikat. Sudah siap ujian?",
+   "small": "Hasil Triwulan IV 2026 diumumkan minggu ke-1 Januari 2027. Saatnya latihan soal."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "SERTIFIKASI DJPb KEMENKEU",
+   "big": "Soal Ujian Sertifikasi PPK & PPSPM 2027 + Pembahasan",
+   "small": "Jalur & syarat • Jadwal & aturan hadir • Materi • 10 soal studi kasus • Tips"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Jalur & Syarat",
+   "items": [
+    "Belum pernah lulus pelatihan: pelatihan teknis + uji kompetensi",
+    "Sudah lulus pelatihan, belum dikonversi s.d. 31 Desember 2025: uji kompetensi saja",
+    "Konversi: khusus PPK bersertifikat PBJ yang sudah lulus pelatihan teknis atau e-learning Penyelesaian Tagihan",
+    "Syarat: minimal golongan III/a dan pendidikan D-III",
+    "Daftar lewat SIMASPATEN, gratis (mengacu PENG-7/PB.7/2026)"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Jadwal & Aturan Hadir",
+   "items": [
+    "Jalur ujian saja: setiap Selasa selama periode sertifikasi",
+    "Jalur pelatihan: ujian menyatu dengan jadwal pelatihan",
+    "Berhalangan? Ajukan jadwal ulang paling lambat 1 bulan sebelumnya",
+    "Tidak hadir tanpa permohonan = dianggap mengundurkan diri, tidak lulus",
+    "Hasil dan jadwal 2027: pantau djpb.kemenkeu.go.id"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Materi yang Perlu Dikuasai",
+   "items": [
+    "Pengelolaan APBN & tugas pejabat perbendaharaan",
+    "Pengujian dan penyelesaian tagihan",
+    "Penerbitan SPP dan SPM",
+    "Uang persediaan (UP) dan tambahan uang persediaan (TUP)",
+    "Kontrak, denda, dan potongan pajak",
+    "Perubahan terbaru: PMK 41 Tahun 2026"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal prediksi berbasis studi kasus. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Alur Pembayaran",
+   "q": "Pengadaan kursi rapat selesai, BAST lengkap, dan penyedia mengajukan tagihan. PPK sudah menguji tagihan dan hasilnya benar. Dokumen apa yang diterbitkan PPK?",
+   "options": [
+    "Surat Perintah Membayar (SPM)",
+    "Surat Perintah Pencairan Dana (SP2D)",
+    "Surat Permintaan Pembayaran (SPP)",
+    "Daftar Isian Pelaksanaan Anggaran (DIPA)",
+    "Surat Perintah Bendahara (SPBy)"
+   ],
+   "answer": "C",
+   "steps": [
+    "Tagihan masuk dan diuji PPK",
+    "PPK menerbitkan SPP",
+    "PPSPM menguji SPP, lalu menerbitkan SPM",
+    "KPPN menerbitkan SP2D"
+   ],
+   "trap": "SPM namanya mirip, tetapi itu wewenang PPSPM.",
+   "trick": "Meminta (SPP), memerintahkan (SPM), mencairkan (SP2D)."
+  },
+  {
+   "materi": "Tanggung Jawab",
+   "q": "BAST mencatat 20 laptop diterima, padahal yang datang hanya 18 unit. Tagihan telanjur dibayar penuh. Siapa yang bertanggung jawab atas kebenaran materiil bukti tagihan?",
+   "options": [
+    "PPSPM",
+    "PPK",
+    "KPPN",
+    "Bendahara Pengeluaran",
+    "Bendahara Penerimaan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Materiil = kenyataan: barang ada, jumlah sesuai, pekerjaan selesai",
+    "PPK berkontrak dan menguji bukti hak tagih",
+    "PPSPM menguji dokumen, hitungan, pagu, dan akun"
+   ],
+   "trap": "PPSPM menandatangani SPM, lalu dikira menanggung semuanya.",
+   "trick": "Soal barangnya? PPK. Soal dokumennya? PPSPM."
+  },
+  {
+   "materi": "Rangkap Jabatan",
+   "q": "Pegawai satker terbatas. Kepala satker yang juga KPA ingin merangkap sebagai PPK. Bagaimana menurut PMK 41 Tahun 2026?",
+   "options": [
+    "Boleh, karena KPA atasan PPK",
+    "Boleh, asalkan nilai kontraknya kecil",
+    "Boleh, asalkan punya sertifikat PNT",
+    "Boleh, asalkan memberi tahu KPPN",
+    "Tidak boleh, PPK tidak dapat dirangkap KPA maupun PPSPM"
+   ],
+   "answer": "E",
+   "steps": [
+    "PMK 41/2026 berlaku sejak 22 Juni 2026",
+    "PPK tidak boleh dirangkap KPA",
+    "PPK juga tidak boleh dirangkap PPSPM",
+    "Tujuannya menjaga fungsi saling uji"
+   ],
+   "trap": "Alasan pegawai terbatas. Aturan lama pernah memberi ruang, dan masih tertulis di materi lama.",
+   "trick": "PPK berdiri sendiri. Ada kata merangkap PPK? Curigai."
+  },
+  {
+   "materi": "Uang Persediaan",
+   "q": "Penyedia menagih Rp75 juta untuk perbaikan AC. Saldo UP di bendahara masih Rp100 juta. Bagaimana cara membayar yang tepat?",
+   "options": [
+    "Pakai UP, karena saldonya cukup",
+    "Pakai UP, karena di bawah Rp200 juta",
+    "Dipecah menjadi dua kuitansi, dibayar UP",
+    "Pembayaran langsung (LS) ke penyedia",
+    "Menunggu TUP dari KPPN"
+   ],
+   "answer": "D",
+   "steps": [
+    "Batas UP per penerima: Rp50 juta (PMK 41/2026)",
+    "Tagihan Rp75 juta melewati batas",
+    "Memecah kuitansi = menghindari ketentuan",
+    "Jalurnya: SPM-LS ke rekening penyedia"
+   ],
+   "trap": "Rp200 juta adalah batas lama. Materi sebelum Juni 2026 masih memakainya.",
+   "trick": "Cek nilai tagihan per penerima, bukan saldo bendahara."
+  },
+  {
+   "materi": "Hitungan UP",
+   "q": "Satker mendapat UP Rp300 juta dengan proporsi standar 60% tunai dan 40% KKP. Berapa minimal UP tunai yang harus terpakai sebelum diajukan penggantian (GUP)?",
+   "options": [
+    "Rp90.000.000",
+    "Rp150.000.000",
+    "Rp180.000.000",
+    "Rp120.000.000",
+    "Rp60.000.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "UP tunai = 60% x 300 juta = Rp180 juta",
+    "GUP tunai: terpakai paling sedikit 50%",
+    "50% x 180 juta = Rp90 juta"
+   ],
+   "trap": "Rp150 juta adalah 50% dari total UP, bukan dari bagian tunainya.",
+   "trick": "Proporsi standar: langsung 30% dari total UP."
+  },
+  {
+   "materi": "Tambahan UP",
+   "q": "Satker menerima TUP Rp80 juta. Setelah satu bulan sejak SP2D terbit, terpakai Rp72 juta. Apa yang dilakukan dengan sisa Rp8 juta?",
+   "options": [
+    "Disimpan di brankas untuk bulan depan",
+    "Digabung ke UP rutin",
+    "Disetor ke kas negara paling lama 2 hari kerja setelah batas satu bulan",
+    "Disetor ke kas negara pada akhir tahun anggaran",
+    "Dibelanjakan dulu sampai habis"
+   ],
+   "answer": "C",
+   "steps": [
+    "TUP untuk kebutuhan mendesak",
+    "Dipertanggungjawabkan paling lama 1 bulan sejak SP2D",
+    "Boleh bertahap selama masih dalam batas",
+    "Sisa disetor paling lama 2 hari kerja"
+   ],
+   "trap": "Sama-sama uang di bendahara, lalu digabung ke UP. Padahal aturannya terpisah.",
+   "trick": "Satu bulan memakai, dua hari kerja menyetor."
+  },
+  {
+   "materi": "Data Kontrak",
+   "q": "PPK menandatangani kontrak LS pada hari Senin. Tanpa libur nasional dan hari kerja Senin–Jumat, paling lambat kapan data kontrak disampaikan ke KPPN?",
+   "options": [
+    "Jumat pekan yang sama",
+    "Senin pekan berikutnya",
+    "Selasa pekan berikutnya",
+    "Rabu pekan berikutnya",
+    "Jumat pekan berikutnya"
+   ],
+   "answer": "B",
+   "steps": [
+    "Batas: 5 hari kerja setelah kontrak ditandatangani",
+    "Hari tanda tangan tidak dihitung",
+    "Selasa 1, Rabu 2, Kamis 3, Jumat 4",
+    "Lewati akhir pekan: Senin = hari ke-5"
+   ],
+   "trap": "Hari penandatanganan ikut dihitung, sehingga berhenti di Jumat.",
+   "trick": "5 hari kerja tanpa libur = hari yang sama, pekan berikutnya."
+  },
+  {
+   "materi": "Denda Keterlambatan",
+   "q": "Nilai kontrak Rp555 juta termasuk PPN (efektif 11%). Penyedia terlambat 12 hari. Denda di kontrak: 1/1000 per hari dari total nilai kontrak sebelum PPN. Berapa dendanya?",
+   "options": [
+    "Rp6.660.000",
+    "Rp500.000",
+    "Rp60.000.000",
+    "Rp6.000.000",
+    "Rp600.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "Sebelum PPN = 555 juta : 1,11 = Rp500 juta",
+    "Denda per hari = 500 juta : 1.000 = Rp500 ribu",
+    "12 hari x Rp500 ribu = Rp6 juta"
+   ],
+   "trap": "Rp6,66 juta muncul bila dihitung dari nilai yang masih termasuk PPN.",
+   "trick": "Buang tiga nol, kali jumlah hari. Cek dasarnya: total kontrak atau bagian kontrak."
+  },
+  {
+   "materi": "Potongan Pajak",
+   "q": "Tagihan komputer Rp111 juta termasuk PPN (efektif 11%). Penyedia badan usaha tanpa fasilitas pajak. PPN dan PPh 22 (1,5%) dipotong di SPM. Berapa yang diterima penyedia?",
+   "options": [
+    "Rp98.500.000",
+    "Rp100.000.000",
+    "Rp109.500.000",
+    "Rp98.335.000",
+    "Rp111.000.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "Harga sebelum PPN = 111 juta : 1,11 = Rp100 juta",
+    "PPN = Rp11 juta",
+    "PPh 22 = 1,5% x 100 juta = Rp1,5 juta",
+    "111 - 11 - 1,5 = Rp98,5 juta"
+   ],
+   "trap": "Rp98.335.000: PPh dihitung dari Rp111 juta, PPN ikut kena pajak.",
+   "trick": "Mulai dari harga sebelum PPN. Semua potongan dihitung dari sana."
+  },
+  {
+   "materi": "Pengujian SPP",
+   "q": "PPSPM menerima SPP. Pagu cukup dan akun tepat, tetapi nomor rekening penerima berbeda dengan di kontrak. Apa tindakan yang tepat?",
+   "options": [
+    "Menerbitkan SPM dulu, koreksi menyusul",
+    "Mengganti sendiri nomor rekeningnya",
+    "Meneruskan agar KPPN yang memeriksa",
+    "Meminta bendahara membayar dengan UP",
+    "Mengembalikan SPP kepada PPK untuk diperbaiki"
+   ],
+   "answer": "E",
+   "steps": [
+    "PPSPM menguji data penerima terhadap perikatan",
+    "Tidak cocok: SPP dikembalikan beserta alasan",
+    "PPK memperbaiki, karena ia penerbit SPP"
+   ],
+   "trap": "Memperbaiki sendiri terlihat cepat, tetapi fungsi saling uji jadi hilang.",
+   "trick": "Penguji hanya punya dua pilihan: setujui atau kembalikan."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "flow",
+   "num": "04",
+   "head": "Hafalkan Alurnya",
+   "items": [
+    "Tagihan",
+    "PPK: SPP",
+    "PPSPM: SPM",
+    "KPPN: SP2D"
+   ],
+   "notes": [
+    "Tempatkan setiap soal kasus di salah satu titik ini",
+    "Hafalkan batasnya: UP Rp50 juta, GUP 50%, TUP 1 bulan, kontrak 5 hari kerja",
+    "Pastikan materi sudah memakai PMK 41/2026",
+    "Jangan lewatkan jadwal: tidak hadir = dianggap mengundurkan diri"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal PPK & PPSPM",
+  "sub": "Soal konsep & studi kasus + pembahasan lengkap",
+  "foot": "Mulai latihan sebelum jadwal ujian Anda tiba"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
