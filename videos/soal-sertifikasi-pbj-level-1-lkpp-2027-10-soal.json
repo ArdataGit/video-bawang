@@ -1,0 +1,302 @@
+{
+ "slug": "soal-sertifikasi-pbj-level-1-lkpp-2027-10-soal",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Sertifikasi PBJ Level-1 LKPP 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Ujian Sertifikasi Kompetensi PBJ Level-1 LKPP 2027 + Pembahasan",
+ "sources": [
+  "Perpres 46/2025 (jdih.lkpp.go.id): Pasal 1, 9, 10, 11, 20, 21, 26-30, 33, 38, 39, 41, 50, 54, 74B, 78",
+  "Perpres 16/2018 jo. 12/2021: prinsip, etika, tipe swakelola, denda 1/1000 tanpa PPN",
+  "SE Deputi PPSDM LKPP 2/2026 (20 Oktober 2026): integrasi uji Level-1 dengan PPK Tipe C / Pejabat Pengadaan",
+  "FAQ ppsdm.lkpp.go.id: jadwal Labkom Senin-Jumat, luar Labkom Kamis-Sabtu"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "TAHUN ANGGARAN 2027",
+   "big": "PPK & Pejabat Pengadaan harus bersertifikat. Sudah siap?",
+   "small": "Perhatikan: sejak 20 Oktober 2026 tata cara uji kompetensi Level-1 berubah."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "SERTIFIKASI PBJ LKPP",
+   "big": "10 Soal PBJ Level-1 LKPP 2027 + Pembahasan",
+   "small": "Siklus pengadaan • Perencanaan • Pemilihan penyedia • Kontrak"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Siapa yang Wajib?",
+   "items": [
+    "PPK: Sertifikat Kompetensi PPK sesuai tipologi",
+    "Sertifikat Level-1 saja belum tentu cukup untuk PPK",
+    "Tugas Pejabat Pengadaan di luar Pengelola PBJ: ASN bersertifikat kompetensi dan/atau Level-1",
+    "Dasar: Perpres 46/2025"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Aturan Ujian Berubah",
+   "items": [
+    "Uji Level-1 digabung dengan uji PPK Tipe C atau Pejabat Pengadaan",
+    "Syarat: lulus pelatihan Level-1 + pelatihan PPK Tipe C / PP",
+    "Lulus: dapat dua sertifikat sekaligus",
+    "Ujian Level-1 terpisah masih ada untuk kondisi tertentu (peserta lama: s.d. 2027)",
+    "Dasar: SE Deputi LKPP Nomor 2 Tahun 2026"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Jadwal Ujian Level-1",
+   "items": [
+    "Di Labkom LKPP: Senin–Jumat",
+    "Di luar Labkom LKPP: Kamis–Sabtu",
+    "Sumber: FAQ Direktorat Sertifikasi LKPP",
+    "Cek tanggal pasti di ppsdm.lkpp.go.id"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal latihan berbasis Perpres PBJ. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Siklus Pengadaan",
+   "q": "Menurut Perpres PBJ, proses Pengadaan Barang/Jasa Pemerintah dimulai dan berakhir pada tahap apa?",
+   "options": [
+    "Pengumuman tender sampai penandatanganan kontrak",
+    "Penyusunan HPS sampai pembayaran",
+    "Pengumuman RUP sampai penetapan pemenang",
+    "Identifikasi kebutuhan sampai serah terima hasil pekerjaan",
+    "Pemilihan penyedia sampai masa pemeliharaan"
+   ],
+   "answer": "D",
+   "steps": [
+    "Mulai: identifikasi kebutuhan",
+    "Rencanakan, siapkan, lalu pilih pelaksana",
+    "Kontrak dan kendalikan pekerjaan",
+    "Selesai: serah terima hasil pekerjaan"
+   ],
+   "trap": "Banyak yang mengira pengadaan sama dengan tender.",
+   "trick": "Awalnya kebutuhan, ujungnya barang diterima."
+  },
+  {
+   "materi": "Prinsip PBJ",
+   "q": "Manakah yang BUKAN termasuk prinsip Pengadaan Barang/Jasa Pemerintah?",
+   "options": [
+    "Kekeluargaan",
+    "Efisien",
+    "Terbuka",
+    "Bersaing",
+    "Akuntabel"
+   ],
+   "answer": "A",
+   "steps": [
+    "Tujuh prinsip: efisien, efektif, transparan",
+    "terbuka, bersaing, adil, akuntabel",
+    "Kekeluargaan tidak ada di daftar"
+   ],
+   "trap": "Terbuka dan transparan terasa sama, padahal dua prinsip berbeda.",
+   "trick": "Hafalkan tujuh: dua E, TT, lalu BAA."
+  },
+  {
+   "materi": "Cara Pengadaan",
+   "q": "Kebutuhan barang/jasa pemerintah dapat diperoleh melalui cara apa?",
+   "options": [
+    "Tender dan/atau Seleksi",
+    "E-purchasing dan/atau Tender cepat",
+    "Hibah dan/atau pinjaman",
+    "Penunjukan Langsung dan/atau Sayembara",
+    "Swakelola dan/atau Penyedia"
+   ],
+   "answer": "E",
+   "steps": [
+    "Tentukan dulu cara pengadaannya",
+    "Swakelola: dikerjakan sendiri atau bersama pelaksana swakelola",
+    "Penyedia: disediakan pelaku usaha"
+   ],
+   "trap": "Tender itu metode pemilihan, bukan cara pengadaan.",
+   "trick": "Cara ada dua, metode baru banyak."
+  },
+  {
+   "materi": "Swakelola",
+   "q": "Instansi penanggung jawab anggaran bekerja sama dengan organisasi kemasyarakatan sebagai pelaksana. Ini Swakelola tipe berapa?",
+   "options": [
+    "Tipe III",
+    "Tipe I",
+    "Tipe II",
+    "Tipe IV",
+    "Tipe V"
+   ],
+   "answer": "A",
+   "steps": [
+    "Tipe I: instansi sendiri",
+    "Tipe II: instansi pemerintah lain",
+    "Tipe III: organisasi kemasyarakatan",
+    "Tipe IV: kelompok masyarakat"
+   ],
+   "trap": "Ormas dan kelompok masyarakat sering tertukar.",
+   "trick": "Sendiri, instansi lain, ormas, masyarakat: I, II, III, IV."
+  },
+  {
+   "materi": "Etika Pengadaan",
+   "q": "PPK memproses paket, sementara salah satu penyedia yang dinilai adalah perusahaan yang dikendalikan keluarganya. Apa persoalan etika utamanya?",
+   "options": [
+    "Keterlambatan pekerjaan",
+    "Pertentangan kepentingan",
+    "Pemecahan paket",
+    "Kegagalan kualifikasi",
+    "Konsolidasi pengadaan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Etika PBJ melarang pertentangan kepentingan",
+    "Berlaku untuk pihak terkait, langsung atau tidak",
+    "Hindari sejak awal, bukan setelah ada masalah"
+   ],
+   "trap": "Harga termurah tidak menghapus konflik kepentingan.",
+   "trick": "Ada hubungan pribadi dengan penyedia? Alarm."
+  },
+  {
+   "materi": "Pelaku Pengadaan",
+   "q": "Siapa yang bertugas menetapkan Harga Perkiraan Sendiri (HPS) pada suatu paket?",
+   "options": [
+    "Pengguna Anggaran (PA)",
+    "Pokja Pemilihan",
+    "Penyedia",
+    "Aparat pengawas intern (APIP)",
+    "Pejabat Pembuat Komitmen (PPK)"
+   ],
+   "answer": "E",
+   "steps": [
+    "PPK menetapkan spesifikasi atau KAK",
+    "PPK menetapkan rancangan kontrak",
+    "PPK menetapkan HPS"
+   ],
+   "trap": "Pokja memakai HPS, bukan menetapkannya.",
+   "trick": "Spek, rancangan kontrak, HPS: paket kerja PPK."
+  },
+  {
+   "materi": "Perencanaan",
+   "q": "Siapa yang berwenang menetapkan dan mengumumkan Rencana Umum Pengadaan (RUP)?",
+   "options": [
+    "Pejabat Pengadaan",
+    "Pokja Pemilihan",
+    "Kepala UKPBJ",
+    "PA, atau KPA sesuai pelimpahan",
+    "Bendahara Pengeluaran"
+   ],
+   "answer": "D",
+   "steps": [
+    "PPK membantu menyusun perencanaan",
+    "PA menetapkan dan mengumumkan RUP",
+    "KPA melaksanakan sesuai pelimpahan PA"
+   ],
+   "trap": "Menyusun perencanaan beda dengan menetapkan RUP.",
+   "trick": "PPK menyusun, PA/KPA mengumumkan."
+  },
+  {
+   "materi": "Perencanaan",
+   "q": "Kontrak layanan harus ditandatangani pada awal tahun 2027. Kapan pemilihan penyedia sudah boleh dilaksanakan?",
+   "options": [
+    "Setelah DIPA/DPA berlaku pada 1 Januari",
+    "Setelah pagu atau persetujuan RKA ada dan RUP diumumkan",
+    "Setelah uang muka dibayarkan",
+    "Setelah kontrak lama diaudit",
+    "Setelah triwulan pertama berjalan"
+   ],
+   "answer": "B",
+   "steps": [
+    "K/L: setelah penetapan pagu anggaran",
+    "Daerah: setelah persetujuan RKA",
+    "RUP diumumkan lebih dulu",
+    "Disebut pemilihan dini"
+   ],
+   "trap": "Tidak harus menunggu 1 Januari.",
+   "trick": "Pagu atau RKA oke, RUP tayang, pemilihan jalan."
+  },
+  {
+   "materi": "Pemaketan",
+   "q": "Kebutuhan komputer Rp360 juta dipecah menjadi empat paket Rp90 juta agar tidak perlu tender. Bagaimana menurut aturan?",
+   "options": [
+    "Boleh, karena tiap paket di bawah Rp200 juta",
+    "Boleh, asalkan penyedianya berbeda",
+    "Boleh, asalkan disetujui Pejabat Pengadaan",
+    "Boleh, asalkan dibeli pada bulan berbeda",
+    "Dilarang, karena memecah paket untuk menghindari tender"
+   ],
+   "answer": "E",
+   "steps": [
+    "Kebutuhan sejenis Rp360 juta",
+    "Sengaja dipecah menghindari tender",
+    "Dilarang dalam ketentuan pemaketan"
+   ],
+   "trap": "Melihat nilai per paket, lupa niat pemecahannya.",
+   "trick": "Dipecah demi menghindari tender? Pasti dilarang."
+  },
+  {
+   "materi": "Produk UMK",
+   "q": "Anggaran belanja barang/jasa suatu instansi Rp2 miliar. Berapa minimal yang wajib dialokasikan untuk produk usaha mikro, kecil, dan koperasi dalam negeri?",
+   "options": [
+    "Rp200 juta",
+    "Rp800 juta",
+    "Rp400 juta",
+    "Rp500 juta",
+    "Rp1 miliar"
+   ],
+   "answer": "B",
+   "steps": [
+    "Minimal 40% nilai anggaran barang/jasa",
+    "40% x Rp2 miliar",
+    "Hasil: Rp800 juta"
+   ],
+   "trap": "Angka 20% atau 25% dari materi lain.",
+   "trick": "Kali empat, geser satu nol."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "flow",
+   "num": "04",
+   "head": "Hafalkan Siklusnya",
+   "items": [
+    "Perencanaan",
+    "Persiapan",
+    "Pemilihan",
+    "Kontrak",
+    "Serah Terima"
+   ],
+   "notes": [
+    "Pengadaan Langsung: barang 200 juta, konstruksi 400 juta, konsultansi 100 juta",
+    "Uang muka non-UMK maksimal 20%, tahun jamak 15%",
+    "Denda 1/1000 per hari, dihitung tanpa PPN"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal PBJ Level-1",
+  "sub": "Latihan soal lengkap + pembahasan",
+  "foot": "Mulai latihan sebelum jadwal ujian Anda tiba"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
