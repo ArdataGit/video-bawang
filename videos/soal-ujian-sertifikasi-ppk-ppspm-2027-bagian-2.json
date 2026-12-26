@@ -1,0 +1,278 @@
+{
+ "slug": "soal-ujian-sertifikasi-ppk-ppspm-2027-bagian-2",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Sertifikasi PPK & PPSPM 2027",
+ "format": "youtube-16x9",
+ "title": "Soal Ujian Sertifikasi PPK & PPSPM DJPb 2027 Bagian 2 + Pembahasan",
+ "hook": "Tagihan, honorarium, perjalanan dinas, dan termin: studi kasus lanjutan.",
+ "sources": [
+  "PMK 62/2023 s.t.d.t.d PMK 41/2026 (batas waktu tagihan, SPP-LS 5 hari kerja, SPM-LS 5 hari kerja)",
+  "PP 80/2010 (PPh 21 final honorarium: 0%, 5%, 15%); penjelasan DJP: PPPK tidak memakai tarif final",
+  "PMK 113/PMK.05/2012 s.t.d.d PMK 119/2023 (perjalanan dinas, pertanggungjawaban 5 hari kerja)",
+  "UU 1/2004 Pasal 21 (bendahara wajib menolak perintah bayar yang tidak memenuhi syarat)",
+  "Perpres 16/2018 jo. 46/2025 (retensi 5%, pengembalian uang muka per termin)"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "BAGIAN 2",
+   "big": "Tagihan sudah masuk. Berapa hari batas Anda memprosesnya?",
+   "small": "10 studi kasus baru untuk calon PPK dan PPSPM."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "SERTIFIKASI DJPb KEMENKEU",
+   "big": "Soal Sertifikasi PPK & PPSPM 2027 Bagian 2",
+   "small": "Batas waktu • Honorarium • Perjalanan dinas • Bendahara • Pembayaran kontrak"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Peta Materi Bagian 2",
+   "items": [
+    "Batas waktu penyelesaian tagihan",
+    "PPh 21 atas honorarium",
+    "Uang muka dan pertanggungjawaban perjalanan dinas",
+    "Sikap Bendahara Pengeluaran terhadap SPBy",
+    "Retensi dan pengembalian uang muka kontrak"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Batas Tagihan",
+   "q": "Pekerjaan pengadaan selesai dan hak tagih penyedia sudah timbul. Paling lambat berapa hari kerja penyedia mengajukan tagihan kepada PPK?",
+   "options": [
+    "2 hari kerja",
+    "5 hari kerja",
+    "7 hari kerja",
+    "10 hari kerja",
+    "17 hari kerja"
+   ],
+   "answer": "B",
+   "steps": [
+    "Hak tagih timbul setelah prestasi diterima",
+    "Penyedia mengajukan tagihan paling lambat 5 hari kerja",
+    "PPK menguji tagihan dan bukti pendukung"
+   ],
+   "trap": "17 hari kerja adalah angka rangkaian proses sampai ke KPPN, bukan batas penyedia menagih.",
+   "trick": "Penyedia punya satu pekan kerja: 5 hari."
+  },
+  {
+   "materi": "Norma Waktu",
+   "q": "PPK menerima tagihan penyedia yang lengkap dan benar. Berapa total paling lama sampai SPM-LS terbit, bila PPK dan PPSPM sama-sama memakai batas maksimal dan dokumen tidak dikembalikan?",
+   "options": [
+    "5 hari kerja",
+    "7 hari kerja",
+    "8 hari kerja",
+    "10 hari kerja",
+    "17 hari kerja"
+   ],
+   "answer": "D",
+   "steps": [
+    "PPK: SPP-LS paling lama 5 hari kerja",
+    "PPSPM: SPM-LS paling lama 5 hari kerja",
+    "Total: 5 + 5 = 10 hari kerja"
+   ],
+   "trap": "Berhenti di 5 hari, padahal itu baru jatah PPK.",
+   "trick": "Lima untuk meminta, lima untuk memerintahkan."
+  },
+  {
+   "materi": "Honorarium",
+   "q": "Seorang PNS golongan III menerima honorarium narasumber Rp2.000.000 dari APBN. Berapa yang diterima setelah dipotong PPh Pasal 21?",
+   "options": [
+    "Rp1.900.000",
+    "Rp2.000.000",
+    "Rp1.700.000",
+    "Rp1.950.000",
+    "Rp1.800.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "PNS golongan III: tarif final 5%",
+    "5% x 2.000.000 = 100.000",
+    "Diterima: Rp1.900.000"
+   ],
+   "trap": "Memakai tarif 15% (milik golongan IV) sehingga hasilnya Rp1.700.000.",
+   "trick": "Golongan I-II nol, III lima, IV lima belas."
+  },
+  {
+   "materi": "Honorarium",
+   "q": "Satu kegiatan membayar honor Rp3.000.000 kepada PNS golongan IV dan Rp1.000.000 kepada PNS golongan II. Berapa total PPh Pasal 21 yang dipotong?",
+   "options": [
+    "Rp200.000",
+    "Rp600.000",
+    "Rp150.000",
+    "Rp500.000",
+    "Rp450.000"
+   ],
+   "answer": "E",
+   "steps": [
+    "Golongan IV: 15% x 3 juta = 450.000",
+    "Golongan II: 0% x 1 juta = 0",
+    "Total: Rp450.000"
+   ],
+   "trap": "Memakai satu tarif untuk seluruh jumlah honor.",
+   "trick": "Hitung per orang, sesuai golongan masing-masing."
+  },
+  {
+   "materi": "Honorarium PPPK",
+   "q": "Seorang PPPK menerima honorarium kegiatan dari APBN. Bagaimana perlakuan PPh Pasal 21-nya?",
+   "options": [
+    "Final 0%",
+    "Final 5%",
+    "Tidak final, dihitung dengan tarif umum PPh 21",
+    "Bebas pajak",
+    "Final 15%"
+   ],
+   "answer": "C",
+   "steps": [
+    "Tarif final PP 80/2010 untuk PNS, TNI, Polri, pejabat negara, pensiunan",
+    "PPPK tidak termasuk kelompok itu",
+    "Gunakan ketentuan umum PPh Pasal 21"
+   ],
+   "trap": "Menganggap semua ASN sama, lalu PPPK diberi tarif final.",
+   "trick": "Lihat status penerimanya dulu, baru tarifnya."
+  },
+  {
+   "materi": "Perjalanan Dinas",
+   "q": "Pegawai menerima uang muka uang harian 4 hari x Rp430.000. Tugas ternyata selesai dalam 3 hari. Berapa uang harian yang harus dikembalikan?",
+   "options": [
+    "Rp430.000",
+    "Tidak perlu dikembalikan",
+    "Rp1.290.000",
+    "Rp860.000",
+    "Rp1.720.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "Uang muka: 4 x 430.000 = 1.720.000",
+    "Hak riil: 3 x 430.000 = 1.290.000",
+    "Kelebihan: Rp430.000 disetor kembali"
+   ],
+   "trap": "Lumpsum dianggap tidak perlu dikembalikan walau harinya berkurang.",
+   "trick": "Lumpsum mengikuti jumlah hari yang benar-benar dijalani."
+  },
+  {
+   "materi": "Pertanggungjawaban",
+   "q": "Perjalanan dinas berakhir hari Jumat. Tanpa libur nasional, paling lambat kapan perjalanan itu dipertanggungjawabkan?",
+   "options": [
+    "Senin pekan berikutnya",
+    "Selasa pekan berikutnya",
+    "Rabu pekan berikutnya",
+    "Kamis pekan berikutnya",
+    "Jumat pekan berikutnya"
+   ],
+   "answer": "E",
+   "steps": [
+    "Batas: 5 hari kerja setelah perjalanan dilaksanakan",
+    "Senin 1, Selasa 2, Rabu 3, Kamis 4",
+    "Jumat = hari kerja ke-5"
+   ],
+   "trap": "Sabtu dan Minggu ikut dihitung sehingga berhenti di Rabu.",
+   "trick": "Lima hari kerja tanpa libur = hari yang sama, pekan depan."
+  },
+  {
+   "materi": "Bendahara",
+   "q": "Bendahara Pengeluaran menerima SPBy dari PPK. Setelah diuji, jumlah pada kuitansi ternyata berbeda dengan jumlah yang diminta dibayar. Apa sikap yang tepat?",
+   "options": [
+    "Membayar dulu, kuitansi diperbaiki kemudian",
+    "Mengubah sendiri angka pada kuitansi",
+    "Menolak perintah bayar sampai persyaratan dipenuhi",
+    "Meneruskan ke KPPN",
+    "Membayar separuh dari jumlahnya"
+   ],
+   "answer": "C",
+   "steps": [
+    "Bendahara menguji kelengkapan perintah bayar",
+    "Menguji kebenaran perhitungan tagihan",
+    "Syarat tidak terpenuhi: wajib menolak"
+   ],
+   "trap": "Membayar dulu karena sudah ada tanda tangan PPK.",
+   "trick": "Bendahara bertanggung jawab pribadi atas pembayarannya."
+  },
+  {
+   "materi": "Retensi",
+   "q": "Kontrak konstruksi Rp800 juta selesai 100% dan diserahterimakan, dengan masa pemeliharaan. Penyedia tidak menyerahkan jaminan pemeliharaan, retensi 5%. Berapa paling banyak yang sudah boleh dibayarkan?",
+   "options": [
+    "Rp800.000.000",
+    "Rp760.000.000",
+    "Rp720.000.000",
+    "Rp780.000.000",
+    "Rp750.000.000"
+   ],
+   "answer": "B",
+   "steps": [
+    "Retensi 5% x 800 juta = 40 juta",
+    "Dibayar: 800 - 40 = Rp760 juta",
+    "Sisa dibayar setelah masa pemeliharaan selesai"
+   ],
+   "trap": "Membayar 100% karena fisik sudah selesai, tanpa jaminan pemeliharaan.",
+   "trick": "Tanpa jaminan, tahan lima persen."
+  },
+  {
+   "materi": "Uang Muka",
+   "q": "Kontrak Rp1 miliar dengan uang muka 20%. Termin atas progres 30% diajukan, uang muka dikembalikan proporsional, tanpa retensi. Berapa nilai termin sebelum pajak setelah dipotong?",
+   "options": [
+    "Rp300.000.000",
+    "Rp200.000.000",
+    "Rp100.000.000",
+    "Rp240.000.000",
+    "Rp270.000.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "Uang muka: 20% x 1 miliar = 200 juta",
+    "Prestasi: 30% x 1 miliar = 300 juta",
+    "Potongan uang muka: 30% x 200 juta = 60 juta",
+    "Dibayar: 300 - 60 = Rp240 juta"
+   ],
+   "trap": "Memotong seluruh uang muka sekaligus sehingga tinggal Rp100 juta.",
+   "trick": "Progres 30%, uang muka juga kembali 30%."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "flow",
+   "num": "02",
+   "head": "Angka yang Wajib Diingat",
+   "items": [
+    "Tagihan: 5 hari",
+    "SPP: 5 hari",
+    "SPM: 5 hari",
+    "SPJ dinas: 5 hari"
+   ],
+   "notes": [
+    "Semua dihitung dalam hari kerja",
+    "Honorarium PNS: 0%, 5%, 15% final",
+    "Retensi 5% bila tanpa jaminan pemeliharaan",
+    "Uang muka dikembalikan seiring progres"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal PPK & PPSPM",
+  "sub": "Soal konsep & studi kasus + pembahasan lengkap",
+  "foot": "Mulai latihan sebelum jadwal ujian Anda tiba"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
