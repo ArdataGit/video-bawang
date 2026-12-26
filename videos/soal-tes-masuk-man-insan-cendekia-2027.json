@@ -1,0 +1,309 @@
+{
+ "slug": "soal-tes-masuk-man-insan-cendekia-2027",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "SNMB MAN Insan Cendekia 2027/2028",
+ "format": "youtube-16x9",
+ "title": "10 Soal CBT SNMB MAN Insan Cendekia 2027/2028 Jalur Tes + Pembahasan",
+ "sources": [
+  "https://utbk.or.id/soal-tes-masuk-man-insan-cendekia/",
+  "https://manicoki.sch.id/2026/11/17/snmb-man-ic-oki-2027-sudah-dibuka-ini-persyaratan-dan-alur-pendaftarannya/",
+  "https://snmb-madrasah.kemenag.go.id"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "SNMB 2027/2028 • JALUR TES",
+   "big": "Pendaftaran MAN Insan Cendekia jalur tes ditutup 11 Januari 2027.",
+   "small": "Tesnya berbasis CBT. Siapkan dari sekarang!"
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "CBT • SNMB MADRASAH",
+   "big": "10 Soal CBT MAN Insan Cendekia + Pembahasan",
+   "small": "Jadwal • Syarat • Materi tes • 10 soal + cara cepat • Tips CBT"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Jadwal Jalur Tes",
+   "items": [
+    "Daftar online",
+    "Seleksi berkas",
+    "Uji coba CBT",
+    "Tes CBT",
+    "Pengumuman"
+   ],
+   "notes": [
+    "Daftar: 19 November 2026 – 11 Januari 2027",
+    "Uji coba CBT: 27–28 Januari • Tes CBT: 30–31 Januari 2027",
+    "Pengumuman jalur tes: 15 Februari 2027"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Jalur & Syarat",
+   "items": [
+    "Dua jalur: Prestasi (tutup 3 Januari 2027) dan Tes",
+    "Usia maksimal 17 tahun pada 1 Juli 2027",
+    "Rapor Mat, IPA, B. Inggris semester 1–4 rata-rata 85; di bawah itu perlu rekomendasi",
+    "Pilih maksimal dua madrasah dan lokasi tes",
+    "Portal: snmb-madrasah.kemenag.go.id"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Materi CBT",
+   "items": [
+    "Asesmen potensi: inteligensia, kepribadian, karakter",
+    "Penalaran Matematika dan IPA",
+    "Literasi membaca: Bahasa Indonesia dan Inggris",
+    "Literasi keislaman"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal latihan pola CBT. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Tips Sebelum CBT",
+   "items": [
+    "Jangan tunggu hari terakhir untuk unggah berkas",
+    "Pilih lokasi tes yang mudah dijangkau",
+    "Latihan pakai timer",
+    "Soal sulit: tandai, lewati, kembali lagi",
+    "Ikuti uji coba CBT 27–28 Januari"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal MAN Insan Cendekia",
+  "sub": "Potensi, akademik, dan keislaman + pembahasan",
+  "foot": "Daftar jalur tes sebelum 11 Januari 2027"
+ },
+ "questions": [
+  {
+   "materi": "TPA • Verbal (Analogi)",
+   "q": "SEISMOGRAF : GEMPA = ... : ...",
+   "options": [
+    "Termometer : Demam",
+    "Dokter : Stetoskop",
+    "Barometer : Tekanan udara",
+    "Penggaris : Garis",
+    "Kompas : Peta"
+   ],
+   "answer": "C",
+   "steps": [
+    "Seismograf adalah alat ukur",
+    "Yang diukur alat itu adalah gempa",
+    "Pola: alat ukur : besaran yang diukur",
+    "Barometer mengukur tekanan udara"
+   ],
+   "trap": "Termometer : Demam terasa cocok (opsi A), padahal yang diukur termometer adalah suhu.",
+   "trick": "Ubah jadi kalimat: seismograf alat untuk mengukur gempa. Uji tiap opsi dengan kalimat yang sama."
+  },
+  {
+   "materi": "TPA • Numerik (Deret)",
+   "q": "3, 6, 11, 18, 27, ...  Bilangan berikutnya adalah ...",
+   "options": [
+    "38",
+    "36",
+    "37",
+    "39",
+    "40"
+   ],
+   "answer": "A",
+   "steps": [
+    "Selisih: 3, 5, 7, 9",
+    "Selisihnya bilangan ganjil berurutan",
+    "Selisih berikutnya: 11",
+    "27 + 11 = 38"
+   ],
+   "trap": "Menambah 9 sekali lagi menghasilkan 36 (opsi B). Selisihnya terus naik.",
+   "trick": "Tiap suku = n² + 2. Suku keenam: 36 + 2 = 38."
+  },
+  {
+   "materi": "Matematika • Aljabar",
+   "q": "Harga 3 buku dan 2 pulpen Rp19.000. Harga 2 buku dan 3 pulpen Rp16.000. Harga 1 buku dan 1 pulpen adalah ...",
+   "options": [
+    "Rp5.000",
+    "Rp6.000",
+    "Rp8.000",
+    "Rp7.000",
+    "Rp9.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "3b + 2p = 19.000",
+    "2b + 3p = 16.000",
+    "Jumlahkan: 5b + 5p = 35.000",
+    "Bagi 5: b + p = 7.000"
+   ],
+   "trap": "Berhenti di harga satu buku, Rp5.000 (opsi A). Yang ditanya buku dan pulpen.",
+   "trick": "Koefisiennya bertukar (3-2 dan 2-3)? Langsung jumlahkan, lalu bagi 5."
+  },
+  {
+   "materi": "Bahasa Indonesia • Literasi",
+   "q": "Banyak siswa menunda belajar hingga menjelang ujian. Padahal, materi yang dicicil dengan jeda teratur diingat lebih lama daripada materi yang dipelajari sekaligus dalam semalam. Gagasan pokok teks tersebut adalah ...",
+   "options": [
+    "Siswa gemar menunda pekerjaan",
+    "Belajar dicicil lebih efektif daripada belajar semalam",
+    "Ujian membuat siswa belajar hingga malam",
+    "Semua materi mudah diingat",
+    "Jadwal ujian perlu diberi jeda"
+   ],
+   "answer": "B",
+   "steps": [
+    "Kalimat awal: kebiasaan menunda (latar)",
+    "'Padahal' menandai inti gagasan",
+    "Intinya: dicicil lebih lama diingat",
+    "Pilih opsi yang merangkum perbandingan itu"
+   ],
+   "trap": "Opsi A hanya latar kalimat awal, bukan gagasan pokok.",
+   "trick": "Cari kata penanda: padahal, namun, karena itu. Inti teks biasanya ada di sana."
+  },
+  {
+   "materi": "Matematika • Statistika",
+   "q": "Rata-rata nilai 5 ulangan Aisyah adalah 82. Setelah ulangan keenam, rata-ratanya menjadi 84. Nilai ulangan keenam adalah ...",
+   "options": [
+    "84",
+    "86",
+    "88",
+    "92",
+    "94"
+   ],
+   "answer": "E",
+   "steps": [
+    "Total 5 ulangan: 5 × 82 = 410",
+    "Total 6 ulangan: 6 × 84 = 504",
+    "Nilai keenam: 504 − 410",
+    "Hasilnya 94"
+   ],
+   "trap": "Menjawab 86 karena 84 + 2 (opsi B). Kenaikan 2 poin berlaku untuk semua nilai.",
+   "trick": "Rata-rata baru + (kenaikan × jumlah data lama): 84 + 2 × 5 = 94."
+  },
+  {
+   "materi": "IPA • Fisika",
+   "q": "Hambatan 6 Ω dan 3 Ω dirangkai paralel lalu dihubungkan ke sumber 12 V. Kuat arus total rangkaian adalah ...",
+   "options": [
+    "1,3 A",
+    "2 A",
+    "6 A",
+    "4 A",
+    "18 A"
+   ],
+   "answer": "C",
+   "steps": [
+    "1/Rp = 1/6 + 1/3 = 1/2",
+    "Hambatan pengganti Rp = 2 Ω",
+    "I = V : Rp",
+    "I = 12 : 2 = 6 A"
+   ],
+   "trap": "Menjumlahkan 6 + 3 seperti rangkaian seri, hasilnya sekitar 1,3 A (opsi A).",
+   "trick": "Paralel: arus tiap cabang dijumlah. 12/6 = 2 A, 12/3 = 4 A, total 6 A."
+  },
+  {
+   "materi": "IPA • Biologi",
+   "q": "Siswa mengubah jarak lampu ke tanaman Hydrilla, lalu menghitung gelembung oksigen per menit. Variabel bebas percobaan ini adalah ...",
+   "options": [
+    "Intensitas cahaya",
+    "Jumlah gelembung",
+    "Jenis tanaman",
+    "Volume air",
+    "Suhu air"
+   ],
+   "answer": "A",
+   "steps": [
+    "Variabel bebas: yang sengaja diubah",
+    "Yang diubah: jarak lampu",
+    "Jarak lampu menentukan intensitas cahaya",
+    "Jadi variabel bebas: intensitas cahaya"
+   ],
+   "trap": "Jumlah gelembung adalah hasil yang diamati, yaitu variabel terikat (opsi B).",
+   "trick": "Bebas = diubah, terikat = diukur, kontrol = dijaga sama."
+  },
+  {
+   "materi": "Bahasa Inggris • Structure",
+   "q": "If I ... harder last month, I would have passed the selection test.",
+   "options": [
+    "study",
+    "studied",
+    "have studied",
+    "would study",
+    "had studied"
+   ],
+   "answer": "E",
+   "steps": [
+    "Would have passed: conditional tipe 3",
+    "Membayangkan hal yang tak terjadi di masa lalu",
+    "Rumus: If + had + V3",
+    "Jawaban: had studied"
+   ],
+   "trap": "Memilih studied karena ada 'last month' (opsi B). Itu pola tipe 2.",
+   "trick": "Lihat induk kalimat dulu: would have + V3, pasangannya had + V3."
+  },
+  {
+   "materi": "Keislaman • Tajwid",
+   "q": "Hukum bacaan ketika nun sukun atau tanwin bertemu huruf ba, seperti pada 'min ba'di', adalah ...",
+   "options": [
+    "Izhar",
+    "Iqlab",
+    "Ikhfa",
+    "Idgham bigunnah",
+    "Idgham bilagunnah"
+   ],
+   "answer": "B",
+   "steps": [
+    "Perhatikan: nun sukun bertemu ba",
+    "Bunyi nun berubah menjadi mim",
+    "Disertai dengung dan bibir merapat",
+    "Namanya iqlab"
+   ],
+   "trap": "Memilih ikhfa (opsi C). Ikhfa syafawi itu mim sukun bertemu ba, bukan nun.",
+   "trick": "Iqlab artinya membalik. Hurufnya hanya satu: ba."
+  },
+  {
+   "materi": "Keislaman • Sejarah",
+   "q": "Penyalinan Al-Qur'an menjadi beberapa mushaf standar yang dikirim ke berbagai wilayah dilakukan pada masa ...",
+   "options": [
+    "Abu Bakar Ash-Shiddiq",
+    "Umar bin Khattab",
+    "Ali bin Abi Thalib",
+    "Utsman bin Affan",
+    "Muawiyah bin Abu Sufyan"
+   ],
+   "answer": "D",
+   "steps": [
+    "Abu Bakar: menghimpun lembaran (suhuf)",
+    "Wilayah Islam meluas, muncul beda bacaan",
+    "Utsman membentuk tim dipimpin Zaid bin Tsabit",
+    "Mushaf disalin dan dikirim ke daerah"
+   ],
+   "trap": "Abu Bakar menghimpun, tetapi belum menggandakan untuk dikirim (opsi A).",
+   "trick": "Himpun = Abu Bakar. Gandakan = Utsman (mushaf Utsmani)."
+  }
+ ],
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}
