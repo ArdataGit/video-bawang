@@ -195,6 +195,8 @@ def main():
                                capture_output=True, text=True).stdout)
     qs = meta["questions"]; meta["nq"] = len(qs); meta["chip"] = meta.get("chip", "UKP BPPK 2027 • Tingkat A")
     ords = ["pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh", "kedelapan", "kesembilan", "kesepuluh"]
+    ords += ["kesebelas", "kedua belas", "ketiga belas", "keempat belas", "kelima belas", "keenam belas", "ketujuh belas", "kedelapan belas", "kesembilan belas", "kedua puluh"]
+    ords += [f"kedua puluh {s}" for s in "satu dua tiga empat lima enam tujuh delapan sembilan".split()] + ["ketiga puluh"]
     secs = meta.get("sections") or legacy_sections(meta)
     after = meta.get("sections_after") or [{"cue": "Itu tadi", "kind": "list", "head": "Strategi Waktu", "items": meta.get("strategi", [])},
                                            {"cue": "Kalau Anda ingin latihan", "kind": "cta"}]

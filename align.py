@@ -9,9 +9,11 @@ S = txt.split(); sn = [norm(w) for w in S]
 Wd = json.load(open(sys.argv[2])); wn = [norm(w[2]) for w in Wd]
 # whisper base sering salah dengar kata cue -> samakan dulu dengan ejaan naskah
 ORD = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh", "kedelapan", "kesembilan", "kesepuluh"]
+ORD += "kesebelas,kedua belas,ketiga belas,keempat belas,kelima belas,keenam belas,ketujuh belas,kedelapan belas,kesembilan belas,kedua puluh".split(",")
+ORD += ["kedua puluh " + s for s in "satu dua tiga empat lima enam tujuh delapan sembilan".split()] + ["ketiga puluh"]
 for i, n in enumerate(wn):
     nx = wn[i + 1] if i + 1 < len(wn) else ""
-    if n == "soal" and nx == "ke" and wn[i + 2:i + 3] and wn[i + 2].isdigit() and int(wn[i + 2]) <= 10: wn[i + 1] = ORD[int(wn[i + 2])]; wn[i + 2] = ""
+    if n == "soal" and nx == "ke" and wn[i + 2:i + 3] and wn[i + 2].isdigit() and int(wn[i + 2]) < len(ORD): wn[i + 1] = ORD[int(wn[i + 2])]; wn[i + 2] = ""
     elif n == "jawa" and nx == "banyak": wn[i] = "jawabannya"
     elif n in ("coba", "cuba") and nx.startswith("kan"): wn[i] = "jebakannya"
     elif re.fullmatch(r"(j[eou]|c[ou])bak+an+ya", n): wn[i] = "jebakannya"
