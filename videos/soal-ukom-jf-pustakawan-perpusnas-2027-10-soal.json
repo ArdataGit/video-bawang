@@ -1,0 +1,279 @@
+{
+ "slug": "soal-ukom-jf-pustakawan-perpusnas-2027-10-soal",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Ukom JF Pustakawan 2027 • Kenaikan Jenjang",
+ "format": "youtube-16x9",
+ "title": "10 Soal Uji Kompetensi JF Pustakawan Perpusnas 2027 + Pembahasan (Kenaikan Jenjang)",
+ "sources": [
+  "ANTARA/Industry.co.id 23-24 Okt 2026: jadwal, jumlah soal, nilai lulus",
+  "PermenPANRB 20/2026",
+  "UU 43/2007",
+  "UU 13/2018"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "UKOM JF PUSTAKAWAN",
+   "big": "Ukom Pustakawan digelar 3 periode di akhir 2026.",
+   "small": "Jadwal 2027 belum diumumkan. Siapkan diri dari sekarang."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "KENAIKAN JENJANG",
+   "big": "10 Soal Ukom JF Pustakawan 2027 + Pembahasan",
+   "small": "Regulasi • Jenjang • Serah Simpan • Pengembangan & Pengolahan Koleksi"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Jadwal Ukom 2026",
+   "items": [
+    "Periode I: 27–29 Oktober 2026",
+    "Periode II: 17–19 November 2026",
+    "Periode III: 15–17 Desember 2026",
+    "Jadwal 2027 belum diumumkan: ujikom.perpusnas.go.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Materi & Kelulusan",
+   "items": [
+    "Kompetensi teknis, manajerial, sosial kultural",
+    "Sampai Ahli Madya: 150 soal, nilai lulus 65",
+    "Ahli Utama: 200 soal, nilai lulus 70",
+    "Fokus ke butir kegiatan sesuai jenjang tujuan"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal latihan (bukan soal resmi). Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Regulasi • Jenjang",
+   "q": "Menurut PermenPANRB 20/2026, jenjang Pustakawan kategori keterampilan terdiri atas ...",
+   "options": [
+    "Pemula, Terampil, dan Mahir",
+    "Ahli Pertama, Ahli Muda, dan Ahli Madya",
+    "Terampil, Mahir, dan Penyelia",
+    "Terampil, Penyelia, dan Ahli Pertama",
+    "Mahir, Penyelia, dan Ahli Utama"
+   ],
+   "answer": "C",
+   "steps": [
+    "Kategori keterampilan: Terampil, Mahir, Penyelia",
+    "Kategori keahlian: Ahli Pertama sampai Ahli Utama",
+    "Total ada tujuh jenjang"
+   ],
+   "trap": "Mencampur jenjang keterampilan dengan jenjang keahlian.",
+   "trick": "Kalau ada kata Ahli, itu sudah kategori keahlian."
+  },
+  {
+   "materi": "Regulasi • Nomenklatur",
+   "q": "Dalam PermenPANRB 20/2026, jabatan Asisten Perpustakaan disesuaikan menjadi ...",
+   "options": [
+    "Pustakawan kategori keterampilan",
+    "Pustakawan Ahli Pertama",
+    "Arsiparis kategori keterampilan",
+    "Pelaksana layanan perpustakaan",
+    "Pranata Komputer Terampil"
+   ],
+   "answer": "A",
+   "steps": [
+    "Nama Asisten Perpustakaan disesuaikan",
+    "Menjadi Pustakawan Terampil, Mahir, atau Penyelia",
+    "Angka kredit yang sudah diperoleh tetap diperhitungkan"
+   ],
+   "trap": "Mengira penyesuaian nama berarti langsung naik ke kategori keahlian.",
+   "trick": "Ganti nama, bukan naik kategori."
+  },
+  {
+   "materi": "Regulasi • Kenaikan Jenjang",
+   "q": "Manakah yang menjadi syarat kenaikan jenjang Pustakawan?",
+   "options": [
+    "Masa kerja sepuluh tahun tanpa uji kompetensi",
+    "Cukup rekomendasi atasan langsung",
+    "Cukup memiliki sertifikat seminar",
+    "Menunggu jabatan di atasnya pensiun",
+    "Angka kredit kumulatif terpenuhi dan lulus uji kompetensi"
+   ],
+   "answer": "E",
+   "steps": [
+    "Penuhi angka kredit kumulatif",
+    "Lulus uji kompetensi",
+    "Predikat kinerja minimal baik dalam satu tahun terakhir"
+   ],
+   "trap": "Merasa cukup dengan masa kerja atau sertifikat kegiatan.",
+   "trick": "Ingat tiga hal: kredit, kompetensi, kinerja."
+  },
+  {
+   "materi": "UU 43/2007",
+   "q": "Berikut yang termasuk jenis perpustakaan menurut UU 43/2007 adalah ...",
+   "options": [
+    "Perpustakaan komersial",
+    "Perpustakaan khusus",
+    "Perpustakaan virtual asing",
+    "Perpustakaan pribadi artis",
+    "Perpustakaan toko buku"
+   ],
+   "answer": "B",
+   "steps": [
+    "Ada lima jenis",
+    "Nasional, umum, sekolah/madrasah",
+    "Perguruan tinggi, dan khusus"
+   ],
+   "trap": "Memilih istilah yang populer, padahal tidak disebut dalam undang-undang.",
+   "trick": "Hafalkan lima: nasional, umum, sekolah, kampus, khusus."
+  },
+  {
+   "materi": "UU 43/2007 • Anggaran",
+   "q": "Menurut UU 43/2007, sekolah/madrasah mengalokasikan dana pengembangan perpustakaan paling sedikit ... dari anggaran belanja operasional di luar belanja pegawai dan modal.",
+   "options": [
+    "2 persen",
+    "10 persen",
+    "15 persen",
+    "5 persen",
+    "20 persen"
+   ],
+   "answer": "D",
+   "steps": [
+    "Dasar: Pasal 23 UU 43/2007",
+    "Batas minimal 5 persen",
+    "Di luar belanja pegawai dan belanja modal"
+   ],
+   "trap": "Tertukar dengan angka 20 persen anggaran pendidikan.",
+   "trick": "Perpustakaan sekolah: minimal lima."
+  },
+  {
+   "materi": "UU 13/2018 • SSKCKR",
+   "q": "Penerbit wajib menyerahkan karya cetak kepada Perpusnas dan Perpustakaan Provinsi domisilinya sebanyak ...",
+   "options": [
+    "1 eksemplar ke Perpusnas dan 2 ke provinsi",
+    "2 eksemplar ke Perpusnas dan 1 ke provinsi",
+    "1 eksemplar untuk keduanya",
+    "3 eksemplar ke Perpusnas saja",
+    "5 eksemplar ke provinsi saja"
+   ],
+   "answer": "B",
+   "steps": [
+    "Perpusnas menerima 2 eksemplar",
+    "Perpustakaan Provinsi menerima 1 eksemplar",
+    "Berlaku untuk setiap judul"
+   ],
+   "trap": "Angkanya terbalik antara pusat dan provinsi.",
+   "trick": "Pusat lebih besar: dua pusat, satu daerah."
+  },
+  {
+   "materi": "UU 13/2018 • Tenggat",
+   "q": "Penyerahan karya cetak dalam serah simpan dilakukan paling lama ... setelah diterbitkan.",
+   "options": [
+    "1 bulan",
+    "6 bulan",
+    "9 bulan",
+    "3 bulan",
+    "12 bulan"
+   ],
+   "answer": "D",
+   "steps": [
+    "Dasar: UU 13/2018",
+    "Batas waktu 3 bulan",
+    "Dihitung sejak karya diterbitkan"
+   ],
+   "trap": "Mengira batasnya mengikuti akhir tahun anggaran.",
+   "trick": "Serah simpan: satu triwulan."
+  },
+  {
+   "materi": "Pengembangan Koleksi",
+   "q": "Langkah paling tepat sebelum menyusun daftar pengadaan bahan perpustakaan adalah ...",
+   "options": [
+    "Menganalisis kebutuhan pemustaka",
+    "Membeli buku paling laris",
+    "Mengikuti selera pimpinan",
+    "Menunggu sumbangan datang",
+    "Menyalin katalog penerbit"
+   ],
+   "answer": "A",
+   "steps": [
+    "Kenali profil dan kebutuhan pemustaka",
+    "Cocokkan dengan kebijakan pengembangan koleksi",
+    "Baru lakukan seleksi dan pengadaan"
+   ],
+   "trap": "Langsung memilih judul tanpa data kebutuhan.",
+   "trick": "Sebelum belanja, kenali dulu penggunanya."
+  },
+  {
+   "materi": "Penyiangan",
+   "q": "Buku referensi berisi data lama yang sudah tidak akurat sebaiknya ...",
+   "options": [
+    "Tetap dipajang agar rak penuh",
+    "Langsung dibakar tanpa dicatat",
+    "Dievaluasi untuk disiangi sesuai kebijakan",
+    "Disampul ulang lalu dipinjamkan",
+    "Dipindahkan ke rak buku baru"
+   ],
+   "answer": "C",
+   "steps": [
+    "Nilai kemutakhiran dan akurasi isi",
+    "Cek nilai sejarah dan ketersediaan pengganti",
+    "Catat sesuai prosedur penghapusan"
+   ],
+   "trap": "Menganggap penyiangan sama dengan membuang sembarangan.",
+   "trick": "Usang isinya? Evaluasi, catat, baru keluarkan."
+  },
+  {
+   "materi": "Inventarisasi",
+   "q": "Kegiatan mencatat identitas setiap eksemplar bahan yang diterima ke dalam daftar induk disebut ...",
+   "options": [
+    "Klasifikasi",
+    "Penyiangan",
+    "Alih media",
+    "Sirkulasi",
+    "Inventarisasi"
+   ],
+   "answer": "E",
+   "steps": [
+    "Terima dan periksa bahan",
+    "Beri nomor induk dan cap kepemilikan",
+    "Catat di daftar induk"
+   ],
+   "trap": "Tertukar dengan klasifikasi yang menentukan nomor kelas.",
+   "trick": "Nomor induk berarti inventarisasi."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "03",
+   "head": "Strategi Persiapan",
+   "items": [
+    "Fokus butir kegiatan jenjang tujuan",
+    "Kuasai pengolahan, layanan, pelestarian",
+    "Latih soal situasi manajerial & sosial kultural"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Ukom Pustakawan",
+  "sub": "Latihan soal lengkap + pembahasan",
+  "foot": "Mulai siapkan diri untuk periode 2027"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
