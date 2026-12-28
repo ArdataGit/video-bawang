@@ -130,8 +130,8 @@ def q_slide(meta, i, q, stage, prog, count=None):
         d.rounded_rectangle((X0, T, X1, 470), 30, fill=PRI)
         d.text(((X0 + X1) // 2, 250), "Coba jawab dulu", font=F("pb", 46), fill="white", anchor="mm")
         if count:
-            d.text(((X0 + X1) // 2, 370), str(count), font=F("pb", 120), fill="white", anchor="mm")
-        d.text(((X0 + X1) // 2, 320 if not count else 290), "Pembahasan sebentar lagi", font=F("im", 30), fill=(220, 232, 255), anchor="mm")
+            d.text(((X0 + X1) // 2, 398), str(count), font=F("pb", 120), fill="white", anchor="mm")
+        d.text(((X0 + X1) // 2, 320 if not count else 310), "Pembahasan sebentar lagi", font=F("im", 30), fill=(220, 232, 255), anchor="mm")
         d.text(((X0 + X1) // 2, 400), "⏱", font=F("ib", 40), fill="white", anchor="mm") if False else None
         return im
     d.rounded_rectangle((X0, T, X1, T + 96), 24, fill=OK)
