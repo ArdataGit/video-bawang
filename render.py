@@ -97,7 +97,7 @@ def list_slide(meta, head, items, prog, num=None, flow=False):
         y = para(d, (x + 48, y), t, F("im", 38), INK, 1600) + 26
     return im
 
-def q_slide(meta, i, q, stage, prog):
+def q_slide(meta, i, q, stage, prog, count=None):
     """stage: 0 soal, 1 jawaban+langkah, 2 +jebakan, 3 +trik"""
     im, d = base(meta, f"Soal {i+1}/{meta['nq']}  •  {q['materi']}", prog)
     L, T, R = 80, 140, 1160
@@ -129,7 +129,9 @@ def q_slide(meta, i, q, stage, prog):
     if stage == 0:
         d.rounded_rectangle((X0, T, X1, 470), 30, fill=PRI)
         d.text(((X0 + X1) // 2, 250), "Coba jawab dulu", font=F("pb", 46), fill="white", anchor="mm")
-        d.text(((X0 + X1) // 2, 320), "Pembahasan sebentar lagi", font=F("im", 30), fill=(220, 232, 255), anchor="mm")
+        if count:
+            d.text(((X0 + X1) // 2, 370), str(count), font=F("pb", 120), fill="white", anchor="mm")
+        d.text(((X0 + X1) // 2, 320 if not count else 290), "Pembahasan sebentar lagi", font=F("im", 30), fill=(220, 232, 255), anchor="mm")
         d.text(((X0 + X1) // 2, 400), "⏱", font=F("ib", 40), fill="white", anchor="mm") if False else None
         return im
     d.rounded_rectangle((X0, T, X1, T + 96), 24, fill=OK)
@@ -201,6 +203,7 @@ def main():
     after = meta.get("sections_after") or [{"cue": "Itu tadi", "kind": "list", "head": "Strategi Waktu", "items": meta.get("strategi", [])},
                                            {"cue": "Kalau Anda ingin latihan", "kind": "cta"}]
     S = []  # (start, maker)
+    pz = json.load(open(sys.argv[sys.argv.index("--pauses") + 1])) if "--pauses" in sys.argv else None
     t = 0.0
     def add(sec, t):
         k = sec["kind"]
@@ -216,6 +219,10 @@ def main():
         add(sec, t)
     for i, q in enumerate(qs):
         t = find(words, f"Soal {ords[i]}", t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 0, p)))
+        if pz:
+            p0 = pz["starts"][i]
+            for k in range(pz["seconds"]):
+                S.append((p0 + k, lambda p, i=i, q=q, c=pz["seconds"] - k: q_slide(meta, i, q, 0, p, c)))
         t = find(words, "Jawabannya", t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 1, p)))
         t = find(words, "Jebakan", t); S.append((t, lambda p, i=i, q=q: q_slide(meta, i, q, 2, p)))
         cue = q.get("trick_cue", "Trik")
