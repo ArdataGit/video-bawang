@@ -1,0 +1,306 @@
+{
+ "slug": "soal-tes-masuk-iup-ugm-2027",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "IUP UGM 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Tes Masuk IUP UGM 2027 (AcEPT & GMST) + Pembahasan",
+ "sources": [
+  "https://akademik.ugm.ac.id/pendaftaran-iup-gelombang-1-masih-dibuka-hingga-19-februari-2026/",
+  "https://hi.fisipol.ugm.ac.id/iup",
+  "https://ugm.ac.id/?p=61806"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "IUP UGM 2027",
+   "big": "Tahun 2026, pendaftaran IUP UGM gelombang 1 dibuka akhir Januari.",
+   "small": "Tesnya awal Maret. Persiapan harus mulai sekarang!"
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "AcEPT • GMST",
+   "big": "10 Soal Tes Masuk IUP UGM + Pembahasan",
+   "small": "Jadwal • Tahapan seleksi • Materi tes • 10 soal + cara cepat • Tips"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Jadwal Pola 2026",
+   "items": [
+    "Daftar online",
+    "Tes seleksi",
+    "Pengumuman"
+   ],
+   "notes": [
+    "Gelombang 1: daftar 20 Jan – 19 Feb, tes luring 5–7 Mar, pengumuman 12 Mar",
+    "Gelombang 2: daftar 1–28 April, tes daring 7–9 Mei",
+    "Jadwal 2027 belum resmi: pantau admissions.ugm.ac.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Tahapan Seleksi",
+   "items": [
+    "Daftar akun dan unggah berkas",
+    "Tes bahasa Inggris (AcEPT), bila tanpa sertifikat yang memenuhi",
+    "Tes skolastik GMST",
+    "Seleksi fakultas: wawancara, FGD, atau tes psikologi (SJT)"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Materi Tes",
+   "items": [
+    "AcEPT: listening, vocabulary, grammar, reading, composing",
+    "GMST: verbal, kuantitatif, figural",
+    "Skor minimal berbeda tiap program studi"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "5 soal gaya AcEPT + 5 soal gaya GMST. Jawab dulu sebelum pembahasan."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Tips Lolos Seleksi",
+   "items": [
+    "Utamakan gelombang 1: kuotanya paling besar",
+    "Siapkan sertifikat bahasa Inggris lebih awal",
+    "Cek skor minimal di laman prodi tujuan",
+    "Satu gelombang hanya untuk satu fakultas",
+    "Latihan pakai timer"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal IUP UGM",
+  "sub": "AcEPT, GMST + pembahasan",
+  "foot": "Mulai persiapan sebelum gelombang 1 dibuka"
+ },
+ "questions": [
+  {
+   "materi": "AcEPT • Vocabulary",
+   "q": "The lecturer asked for a CONCISE summary of the article. The word 'concise' is closest in meaning to ...",
+   "options": [
+    "brief and clear",
+    "very detailed",
+    "highly critical",
+    "personal",
+    "formal"
+   ],
+   "answer": "A",
+   "steps": [
+    "Konteks: ringkasan (summary)",
+    "concise = padat dan jelas",
+    "Sinonim: brief and clear"
+   ],
+   "trap": "'Very detailed' justru kebalikan dari concise (opsi B).",
+   "trick": "Ganti kata yang ditanya dengan tiap opsi, lalu cek apakah maknanya tetap."
+  },
+  {
+   "materi": "AcEPT • Structure",
+   "q": "Neither the lecturers nor the dean ... aware of the change in schedule yesterday.",
+   "options": [
+    "were",
+    "are",
+    "was",
+    "have been",
+    "being"
+   ],
+   "answer": "C",
+   "steps": [
+    "Pola: neither A nor B",
+    "Verb mengikuti subjek terdekat: the dean",
+    "the dean tunggal",
+    "'yesterday' = past: was"
+   ],
+   "trap": "Melihat 'lecturers' lalu memilih were (opsi A).",
+   "trick": "Neither…nor, either…or: cocokkan verb dengan subjek yang paling dekat."
+  },
+  {
+   "materi": "AcEPT • Written Expression",
+   "q": "Which part is INCORRECT?  The number of students applying to international programs have increased sharply over the past five years.",
+   "options": [
+    "applying to",
+    "have increased",
+    "The number of",
+    "sharply",
+    "over the past"
+   ],
+   "answer": "B",
+   "steps": [
+    "Subjek: The number",
+    "The number of = tunggal",
+    "Seharusnya: has increased"
+   ],
+   "trap": "Kata 'students' yang jamak membuat 'have' terasa benar.",
+   "trick": "The number of → verb tunggal. A number of → verb jamak."
+  },
+  {
+   "materi": "AcEPT • Reading (Main Idea)",
+   "q": "Many cities plant trees to cool their streets. However, a tree in hard, dry soil grows slowly and gives little shade. Greening succeeds only when planting is followed by long-term care.\nWhat is the main idea?",
+   "options": [
+    "Cities are getting hotter every year",
+    "Trees cannot grow in cities",
+    "Soil is the only cause of slow growth",
+    "Planting more trees is always enough",
+    "Urban trees need long-term care to work"
+   ],
+   "answer": "E",
+   "steps": [
+    "Kalimat 1: latar",
+    "'However' membuka masalah",
+    "Kalimat akhir menyimpulkan",
+    "Intinya: perawatan jangka panjang"
+   ],
+   "trap": "Opsi D terdengar positif, padahal dibantah oleh teks.",
+   "trick": "Baca kalimat terakhir dan kalimat setelah 'however' lebih dulu."
+  },
+  {
+   "materi": "AcEPT • Reading (Inference)",
+   "q": "Unlike last year, the library now stays open until midnight during exam week. Its study rooms, however, must still be booked a day in advance.\nWhat can be inferred?",
+   "options": [
+    "The library was closed during last year's exam week",
+    "Study rooms need no booking at night",
+    "Only lecturers may book study rooms",
+    "Last year it closed before midnight in exam week",
+    "The library is now open 24 hours"
+   ],
+   "answer": "D",
+   "steps": [
+    "Kunci: 'Unlike last year'",
+    "Sekarang buka sampai tengah malam",
+    "Berarti dulu tidak selama itu"
+   ],
+   "trap": "Opsi A berlebihan: teks tidak bilang tahun lalu tutup total.",
+   "trick": "Pilih kesimpulan yang pasti benar, bukan yang sekadar mungkin."
+  },
+  {
+   "materi": "GMST • Verbal (Analogy)",
+   "q": "ARCHITECT : BLUEPRINT = ... : ...",
+   "options": [
+    "composer : score",
+    "surgeon : hospital",
+    "painter : museum",
+    "farmer : tractor",
+    "reader : library"
+   ],
+   "answer": "A",
+   "steps": [
+    "Arsitek membuat blueprint",
+    "Blueprint = rancangan untuk diwujudkan",
+    "Komponis menulis score (partitur)"
+   ],
+   "trap": "Surgeon : hospital hanya hubungan orang dan tempat kerja.",
+   "trick": "Buat kalimat: 'an architect creates a blueprint', lalu uji tiap opsi."
+  },
+  {
+   "materi": "GMST • Logic",
+   "q": "All IUP students take courses in English. Some IUP students join a student exchange. Which statement must be true?",
+   "options": [
+    "All who take English courses are IUP students",
+    "All exchange students take English courses",
+    "Some who take English courses join an exchange",
+    "No non-IUP student joins an exchange",
+    "All IUP students join an exchange"
+   ],
+   "answer": "C",
+   "steps": [
+    "Semua IUP: kuliah berbahasa Inggris",
+    "Sebagian IUP: ikut exchange",
+    "Maka sebagian peserta kuliah Inggris ikut exchange"
+   ],
+   "trap": "Membalik 'semua A adalah B' menjadi 'semua B adalah A' (opsi A).",
+   "trick": "Gambar diagram Venn. Pilih yang benar di semua kemungkinan gambar."
+  },
+  {
+   "materi": "GMST • Quantitative (Percent)",
+   "q": "A price rises by 20% and then falls by 20%. What is the net change?",
+   "options": [
+    "No change",
+    "4% increase",
+    "2% decrease",
+    "8% decrease",
+    "4% decrease"
+   ],
+   "answer": "E",
+   "steps": [
+    "Misal harga awal 100",
+    "Naik 20%: 120",
+    "Turun 20% dari 120: 96",
+    "Turun 4% dari awal"
+   ],
+   "trap": "+20 lalu −20 terasa impas (opsi A), padahal dasarnya berbeda.",
+   "trick": "Naik x% lalu turun x%: selalu turun x²/100 persen."
+  },
+  {
+   "materi": "GMST • Quantitative (Work Rate)",
+   "q": "Ana can finish a task in 6 hours and Budi in 3 hours. Working together, how long do they need?",
+   "options": [
+    "1.5 hours",
+    "2 hours",
+    "4.5 hours",
+    "3 hours",
+    "9 hours"
+   ],
+   "answer": "B",
+   "steps": [
+    "Ana: 1/6 per jam",
+    "Budi: 1/3 per jam",
+    "Bersama: 1/2 per jam",
+    "Waktu = 2 jam"
+   ],
+   "trap": "Merata-ratakan 6 dan 3 menjadi 4,5 jam (opsi C).",
+   "trick": "Dua pekerja: (a × b) : (a + b) = 18 : 9 = 2."
+  },
+  {
+   "materi": "GMST • Figural",
+   "q": "Which figure comes next?",
+   "options": [
+    "↑ ●●●●",
+    "← ●●●",
+    "→ ●●●●",
+    "← ●●●●",
+    "↓ ●●●●"
+   ],
+   "answer": "D",
+   "steps": [
+    "Panah: atas, kanan, bawah",
+    "Berputar 90° searah jarum jam",
+    "Berikutnya: kiri",
+    "Titik bertambah satu: empat"
+   ],
+   "trap": "Arah sudah benar, tetapi jumlah titik lupa ditambah (opsi B).",
+   "trick": "Pisahkan pola: cek arah dulu, baru jumlah titik.",
+   "pattern": [
+    "↑ ●",
+    "→ ●●",
+    "↓ ●●●",
+    "?"
+   ]
+  }
+ ],
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}
