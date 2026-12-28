@@ -1,0 +1,37 @@
+Bacakan dengan gaya mentor yang ramah, santai, kalem dan smooth, seperti ngobrol dengan rekan pustakawan yang sedang bersiap naik jenjang. Tempo sedang, jelas. Beri jeda singkat di setiap pergantian paragraf. Baca setiap paragraf satu kali saja.
+
+Soal kesembilan belas. Protokol yang lazim dipakai untuk memanen metadata antar-repositori adalah. A, Es Em Te Pe. B, O A I, Pe Em Ha. C, Ef Te Pe. D, De Ha Ce Pe. E, Es En Em Pe.
+
+Jawabannya B, O A I, Pe Em Ha. Penyedia data membuka metadata. Penyedia layanan memanen secara berkala. Protokolnya O A I, Pe Em Ha. Jebakannya begini. Memilih protokol transfer berkas biasa. Triknya, Ada kata panen metadata, pikirkan O A I.
+
+Soal kedua puluh. Pemustaka ingin mempersempit hasil agar memuat kedua konsep sekaligus. Operator yang dipakai adalah. A, OR. B, NOT. C, AND. D, eks or. E, Tanda bintang.
+
+Jawabannya C, AND. AND: kedua istilah harus ada. OR: salah satu, hasil melebar. NOT: mengecualikan. Jebakannya begini. OR terdengar seperti menggabungkan, padahal hasilnya melebar. Triknya, AND menyempit, OR melebar.
+
+Soal kedua puluh satu. Penelusuran menghasilkan dua puluh dokumen dan lima belas di antaranya relevan. Nilai precision adalah. A, lima belas persen. B, tujuh puluh lima persen. C, dua puluh lima persen. D, enam puluh persen. E, delapan puluh persen.
+
+Jawabannya B, tujuh puluh lima persen. Precision: relevan terambil dibagi total terambil. lima belas dibagi dua puluh. Hasil tujuh puluh lima persen. Jebakannya begini. Memakai jumlah seluruh dokumen relevan di basis data. Triknya, Precision dibagi yang muncul.
+
+Soal kedua puluh dua. Basis data memiliki enam puluh dokumen relevan, tetapi hanya lima belas yang berhasil ditemukan. Nilai recall adalah. A, lima belas persen. B, empat puluh persen. C, empat puluh lima persen. D, tujuh puluh lima persen. E, dua puluh lima persen.
+
+Jawabannya E, dua puluh lima persen. Recall: relevan terambil dibagi seluruh relevan. lima belas dibagi enam puluh. Hasil dua puluh lima persen. Jebakannya begini. Tertukar dengan rumus precision. Triknya, Recall dibagi semua yang seharusnya ada.
+
+Soal kedua puluh tiga. Layanan mengirim informasi terbaru yang disesuaikan dengan minat tiap pemustaka disebut. A, Layanan sirkulasi. B, Stock opname. C, Selective Dissemination of Information, atau Es De I. D, Pinjam antarperpustakaan. E, Layanan penitipan tas.
+
+Jawabannya C, Selective Dissemination of Information, atau Es De I. Catat profil minat pemustaka. Saring informasi terbaru. Kirim sesuai profil masing-masing. Jebakannya begini. Menyamakannya dengan pengumuman buku baru untuk semua orang. Triknya, Personal dan terpilih berarti SDI.
+
+Soal kedua puluh empat. Dalam model Big Siks, tahap pertama yang dilakukan pencari informasi adalah. A, Merumuskan tugas atau masalah. B, Menyintesis informasi. C, Mengevaluasi hasil. D, Mencari lokasi sumber. E, Menyusun daftar pustaka.
+
+Jawabannya A, Merumuskan tugas atau masalah. Definisi tugas. Strategi dan akses sumber. Gunakan, sintesis, evaluasi. Jebakannya begini. Langsung ke pencarian sumber sebelum masalahnya jelas. Triknya, Rumuskan dulu, baru cari.
+
+Soal kedua puluh lima. Hukum yang menjelaskan sebaran artikel suatu subjek pada kelompok jurnal inti adalah hukum. A, Lotka. B, Zipf. C, Moore. D, Bradford. E, Pareto.
+
+Jawabannya D, Bradford. Bradford: sebaran artikel pada jurnal. Lotka: produktivitas pengarang. Zipf: frekuensi kata. Jebakannya begini. Tertukar antara Bradford, Lotka, dan Zipf. Triknya, Bradford jurnal, Lotka penulis, Zipf kata.
+
+Soal kedua puluh enam. Kegiatan mengendalikan suhu, kelembapan, cahaya, dan kebersihan ruang koleksi termasuk. A, Pelestarian preventif. B, Restorasi. C, Penjilidan ulang. D, Alih media. E, Penyiangan.
+
+Jawabannya A, Pelestarian preventif. Tujuannya mencegah kerusakan. Dilakukan sebelum bahan rusak. Menyangkut lingkungan penyimpanan. Jebakannya begini. Mengira semua pelestarian adalah perbaikan fisik. Triknya, Sebelum rusak: preventif. Sesudah rusak: perbaikan.
+
+Soal kedua puluh tujuh. Banyak buku basah akibat banjir dan tidak sempat dikeringkan segera. Tindakan awal yang tepat adalah. A, Menjemurnya lama di terik matahari. B, Menumpuknya rapat di gudang. C, Membekukannya untuk menahan pertumbuhan jamur. D, Menyetrika setiap halaman. E, Membungkusnya rapat pada suhu ruang.
+
+Jawabannya C, Membekukannya untuk menahan pertumbuhan jamur. Selamatkan koleksi prioritas. Bekukan bila tak bisa segera dikeringkan. Keringkan bertahap dengan cara aman. Jebakannya begini. Menjemur di matahari langsung malah merusak kertas dan jilidan. Triknya, Basah banyak dan tak terkejar? Bekukan.

@@ -1,0 +1,755 @@
+{
+ "slug": "soal-ukom-jf-pustakawan-perpusnas-2027",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Ukom JF Pustakawan 2027 • Kenaikan Jenjang",
+ "format": "youtube-16x9",
+ "title": "35 Soal Uji Kompetensi JF Pustakawan Perpusnas 2027 + Pembahasan (Kenaikan Jenjang)",
+ "sources": [
+  "ANTARA/Industry.co.id 23-24 Okt 2026: jadwal, jumlah soal, nilai lulus",
+  "PermenPANRB 20/2026",
+  "UU 43/2007",
+  "UU 13/2018"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "UKOM JF PUSTAKAWAN",
+   "big": "Ukom Pustakawan digelar 3 periode di akhir 2026.",
+   "small": "Jadwal 2027 belum diumumkan. Siapkan diri dari sekarang."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "KENAIKAN JENJANG",
+   "big": "35 Soal Ukom JF Pustakawan 2027 + Pembahasan",
+   "small": "Regulasi • Pengolahan • Layanan • Pelestarian • Manajerial & Sosial Kultural"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Jadwal Ukom 2026",
+   "items": [
+    "Periode I: 27–29 Oktober 2026",
+    "Periode II: 17–19 November 2026",
+    "Periode III: 15–17 Desember 2026",
+    "Jadwal 2027 belum diumumkan: ujikom.perpusnas.go.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Materi & Kelulusan",
+   "items": [
+    "Kompetensi teknis, manajerial, sosial kultural",
+    "Sampai Ahli Madya: 150 soal, nilai lulus 65",
+    "Ahli Utama: 200 soal, nilai lulus 70",
+    "Fokus ke butir kegiatan sesuai jenjang tujuan"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "35 soal latihan (bukan soal resmi). Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Regulasi • Jenjang",
+   "q": "Menurut PermenPANRB 20/2026, jenjang Pustakawan kategori keterampilan terdiri atas ...",
+   "options": [
+    "Pemula, Terampil, dan Mahir",
+    "Ahli Pertama, Ahli Muda, dan Ahli Madya",
+    "Terampil, Mahir, dan Penyelia",
+    "Terampil, Penyelia, dan Ahli Pertama",
+    "Mahir, Penyelia, dan Ahli Utama"
+   ],
+   "answer": "C",
+   "steps": [
+    "Kategori keterampilan: Terampil, Mahir, Penyelia",
+    "Kategori keahlian: Ahli Pertama sampai Ahli Utama",
+    "Total ada tujuh jenjang"
+   ],
+   "trap": "Mencampur jenjang keterampilan dengan jenjang keahlian.",
+   "trick": "Kalau ada kata Ahli, itu sudah kategori keahlian."
+  },
+  {
+   "materi": "Regulasi • Nomenklatur",
+   "q": "Dalam PermenPANRB 20/2026, jabatan Asisten Perpustakaan disesuaikan menjadi ...",
+   "options": [
+    "Pustakawan kategori keterampilan",
+    "Pustakawan Ahli Pertama",
+    "Arsiparis kategori keterampilan",
+    "Pelaksana layanan perpustakaan",
+    "Pranata Komputer Terampil"
+   ],
+   "answer": "A",
+   "steps": [
+    "Nama Asisten Perpustakaan disesuaikan",
+    "Menjadi Pustakawan Terampil, Mahir, atau Penyelia",
+    "Angka kredit yang sudah diperoleh tetap diperhitungkan"
+   ],
+   "trap": "Mengira penyesuaian nama berarti langsung naik ke kategori keahlian.",
+   "trick": "Ganti nama, bukan naik kategori."
+  },
+  {
+   "materi": "Regulasi • Kenaikan Jenjang",
+   "q": "Manakah yang menjadi syarat kenaikan jenjang Pustakawan?",
+   "options": [
+    "Masa kerja sepuluh tahun tanpa uji kompetensi",
+    "Cukup rekomendasi atasan langsung",
+    "Cukup memiliki sertifikat seminar",
+    "Menunggu jabatan di atasnya pensiun",
+    "Angka kredit kumulatif terpenuhi dan lulus uji kompetensi"
+   ],
+   "answer": "E",
+   "steps": [
+    "Penuhi angka kredit kumulatif",
+    "Lulus uji kompetensi",
+    "Predikat kinerja minimal baik dalam satu tahun terakhir"
+   ],
+   "trap": "Merasa cukup dengan masa kerja atau sertifikat kegiatan.",
+   "trick": "Ingat tiga hal: kredit, kompetensi, kinerja."
+  },
+  {
+   "materi": "UU 43/2007",
+   "q": "Berikut yang termasuk jenis perpustakaan menurut UU 43/2007 adalah ...",
+   "options": [
+    "Perpustakaan komersial",
+    "Perpustakaan khusus",
+    "Perpustakaan virtual asing",
+    "Perpustakaan pribadi artis",
+    "Perpustakaan toko buku"
+   ],
+   "answer": "B",
+   "steps": [
+    "Ada lima jenis",
+    "Nasional, umum, sekolah/madrasah",
+    "Perguruan tinggi, dan khusus"
+   ],
+   "trap": "Memilih istilah yang populer, padahal tidak disebut dalam undang-undang.",
+   "trick": "Hafalkan lima: nasional, umum, sekolah, kampus, khusus."
+  },
+  {
+   "materi": "UU 43/2007 • Anggaran",
+   "q": "Menurut UU 43/2007, sekolah/madrasah mengalokasikan dana pengembangan perpustakaan paling sedikit ... dari anggaran belanja operasional di luar belanja pegawai dan modal.",
+   "options": [
+    "2 persen",
+    "10 persen",
+    "15 persen",
+    "5 persen",
+    "20 persen"
+   ],
+   "answer": "D",
+   "steps": [
+    "Dasar: Pasal 23 UU 43/2007",
+    "Batas minimal 5 persen",
+    "Di luar belanja pegawai dan belanja modal"
+   ],
+   "trap": "Tertukar dengan angka 20 persen anggaran pendidikan.",
+   "trick": "Perpustakaan sekolah: minimal lima."
+  },
+  {
+   "materi": "UU 13/2018 • SSKCKR",
+   "q": "Penerbit wajib menyerahkan karya cetak kepada Perpusnas dan Perpustakaan Provinsi domisilinya sebanyak ...",
+   "options": [
+    "1 eksemplar ke Perpusnas dan 2 ke provinsi",
+    "2 eksemplar ke Perpusnas dan 1 ke provinsi",
+    "1 eksemplar untuk keduanya",
+    "3 eksemplar ke Perpusnas saja",
+    "5 eksemplar ke provinsi saja"
+   ],
+   "answer": "B",
+   "steps": [
+    "Perpusnas menerima 2 eksemplar",
+    "Perpustakaan Provinsi menerima 1 eksemplar",
+    "Berlaku untuk setiap judul"
+   ],
+   "trap": "Angkanya terbalik antara pusat dan provinsi.",
+   "trick": "Pusat lebih besar: dua pusat, satu daerah."
+  },
+  {
+   "materi": "UU 13/2018 • Tenggat",
+   "q": "Penyerahan karya cetak dalam serah simpan dilakukan paling lama ... setelah diterbitkan.",
+   "options": [
+    "1 bulan",
+    "6 bulan",
+    "9 bulan",
+    "3 bulan",
+    "12 bulan"
+   ],
+   "answer": "D",
+   "steps": [
+    "Dasar: UU 13/2018",
+    "Batas waktu 3 bulan",
+    "Dihitung sejak karya diterbitkan"
+   ],
+   "trap": "Mengira batasnya mengikuti akhir tahun anggaran.",
+   "trick": "Serah simpan: satu triwulan."
+  },
+  {
+   "materi": "Pengembangan Koleksi",
+   "q": "Langkah paling tepat sebelum menyusun daftar pengadaan bahan perpustakaan adalah ...",
+   "options": [
+    "Menganalisis kebutuhan pemustaka",
+    "Membeli buku paling laris",
+    "Mengikuti selera pimpinan",
+    "Menunggu sumbangan datang",
+    "Menyalin katalog penerbit"
+   ],
+   "answer": "A",
+   "steps": [
+    "Kenali profil dan kebutuhan pemustaka",
+    "Cocokkan dengan kebijakan pengembangan koleksi",
+    "Baru lakukan seleksi dan pengadaan"
+   ],
+   "trap": "Langsung memilih judul tanpa data kebutuhan.",
+   "trick": "Sebelum belanja, kenali dulu penggunanya."
+  },
+  {
+   "materi": "Penyiangan",
+   "q": "Buku referensi berisi data lama yang sudah tidak akurat sebaiknya ...",
+   "options": [
+    "Tetap dipajang agar rak penuh",
+    "Langsung dibakar tanpa dicatat",
+    "Dievaluasi untuk disiangi sesuai kebijakan",
+    "Disampul ulang lalu dipinjamkan",
+    "Dipindahkan ke rak buku baru"
+   ],
+   "answer": "C",
+   "steps": [
+    "Nilai kemutakhiran dan akurasi isi",
+    "Cek nilai sejarah dan ketersediaan pengganti",
+    "Catat sesuai prosedur penghapusan"
+   ],
+   "trap": "Menganggap penyiangan sama dengan membuang sembarangan.",
+   "trick": "Usang isinya? Evaluasi, catat, baru keluarkan."
+  },
+  {
+   "materi": "Inventarisasi",
+   "q": "Kegiatan mencatat identitas setiap eksemplar bahan yang diterima ke dalam daftar induk disebut ...",
+   "options": [
+    "Klasifikasi",
+    "Penyiangan",
+    "Alih media",
+    "Sirkulasi",
+    "Inventarisasi"
+   ],
+   "answer": "E",
+   "steps": [
+    "Terima dan periksa bahan",
+    "Beri nomor induk dan cap kepemilikan",
+    "Catat di daftar induk"
+   ],
+   "trap": "Tertukar dengan klasifikasi yang menentukan nomor kelas.",
+   "trick": "Nomor induk berarti inventarisasi."
+  },
+  {
+   "materi": "Klasifikasi DDC",
+   "q": "Dalam DDC, buku tentang ilmu perpustakaan dan informasi ditempatkan pada kelas ...",
+   "options": [
+    "070",
+    "300",
+    "370",
+    "500",
+    "020"
+   ],
+   "answer": "E",
+   "steps": [
+    "Kelas utama 000: karya umum",
+    "020: ilmu perpustakaan dan informasi",
+    "370: pendidikan"
+   ],
+   "trap": "Memilih 370 karena mengira ini bidang pendidikan.",
+   "trick": "Perpustakaan itu nol dua nol."
+  },
+  {
+   "materi": "Klasifikasi DDC",
+   "q": "Kamus pendidikan diberi subdivisi standar untuk kamus dan ensiklopedia. Nomor kelasnya ...",
+   "options": [
+    "370.9",
+    "370.3",
+    "370.5",
+    "370.7",
+    "370.1"
+   ],
+   "answer": "B",
+   "steps": [
+    "Kelas dasar pendidikan: 370",
+    "Subdivisi standar -03: kamus, ensiklopedia",
+    "Hasil: 370.3"
+   ],
+   "trap": "Tertukar dengan -09 untuk sejarah.",
+   "trick": "Nol tiga untuk kamus, nol sembilan untuk sejarah."
+  },
+  {
+   "materi": "Nomor Panggil",
+   "q": "Novel Laskar Pelangi karya Andrea Hirata. Susunan nomor panggil yang lazim adalah ...",
+   "options": [
+    "899.2213 AND l",
+    "899.2213 LAS h",
+    "899.2213 HIR l",
+    "HIR 899.2213 a",
+    "899.2213 PEL a"
+   ],
+   "answer": "C",
+   "steps": [
+    "Nomor kelas sastra Indonesia (fiksi)",
+    "Tiga huruf pertama tajuk pengarang: HIR",
+    "Huruf pertama judul: l"
+   ],
+   "trap": "Mengambil huruf dari nama depan pengarang.",
+   "trick": "Kelas, pengarang, judul."
+  },
+  {
+   "materi": "Tajuk Entri",
+   "q": "Tajuk yang tepat untuk pengarang Pramoedya Ananta Toer adalah ...",
+   "options": [
+    "Toer, Pramoedya Ananta",
+    "Pramoedya Ananta Toer",
+    "Ananta, Pramoedya Toer",
+    "Pramoedya, Toer Ananta",
+    "Toer Ananta, Pramoedya"
+   ],
+   "answer": "A",
+   "steps": [
+    "Tentukan unsur utama nama",
+    "Balik nama sesuai ketentuan tajuk",
+    "Pisahkan dengan tanda koma"
+   ],
+   "trap": "Menulis nama apa adanya seperti di sampul.",
+   "trick": "Unsur utama di depan, lalu koma."
+  },
+  {
+   "materi": "RDA • Model",
+   "q": "Dalam model yang mendasari RDA, urutan entitas dari gagasan hingga salinan fisik adalah ...",
+   "options": [
+    "Ekspresi, karya, eksemplar, manifestasi",
+    "Manifestasi, karya, ekspresi, eksemplar",
+    "Eksemplar, ekspresi, karya, manifestasi",
+    "Karya, ekspresi, manifestasi, eksemplar",
+    "Karya, manifestasi, ekspresi, eksemplar"
+   ],
+   "answer": "D",
+   "steps": [
+    "Karya: ciptaan intelektual",
+    "Ekspresi: bentuk perwujudan",
+    "Manifestasi: terbitan",
+    "eksemplar: satu salinan"
+   ],
+   "trap": "Menukar posisi ekspresi dan manifestasi.",
+   "trick": "Dari abstrak ke nyata: karya sampai eksemplar."
+  },
+  {
+   "materi": "MARC 21",
+   "q": "Dalam format MARC 21 bibliografis, judul dan pernyataan tanggung jawab dicatat pada tag ...",
+   "options": [
+    "020",
+    "100",
+    "300",
+    "245",
+    "650"
+   ],
+   "answer": "D",
+   "steps": [
+    "Tag 100: tajuk utama nama orang",
+    "Tag 245: judul",
+    "Tag 300: deskripsi fisik"
+   ],
+   "trap": "Memilih 100 yang sebenarnya untuk nama pengarang.",
+   "trick": "Judul ada di dua empat lima."
+  },
+  {
+   "materi": "MARC 21",
+   "q": "Subjek topikal sebuah buku dicatat pada tag MARC 21 ...",
+   "options": [
+    "650",
+    "600",
+    "700",
+    "500",
+    "082"
+   ],
+   "answer": "A",
+   "steps": [
+    "600: subjek nama orang",
+    "650: subjek topikal",
+    "700: entri tambahan nama orang"
+   ],
+   "trap": "Tertukar antara 600 dan 650.",
+   "trick": "Topik: enam lima nol."
+  },
+  {
+   "materi": "Metadata",
+   "q": "Jumlah elemen dasar dalam Dublin Core Metadata Element Set adalah ...",
+   "options": [
+    "10 elemen",
+    "12 elemen",
+    "21 elemen",
+    "30 elemen",
+    "15 elemen"
+   ],
+   "answer": "E",
+   "steps": [
+    "Contoh: title, creator, subject",
+    "Semua elemen boleh diulang dan opsional",
+    "Total 15 elemen"
+   ],
+   "trap": "Menghitung elemen perluasan dalam DCMI Terms.",
+   "trick": "Dublin Core: lima belas."
+  },
+  {
+   "materi": "Interoperabilitas",
+   "q": "Protokol yang lazim dipakai untuk memanen metadata antar-repositori adalah ...",
+   "options": [
+    "SMTP",
+    "OAI-PMH",
+    "FTP",
+    "DHCP",
+    "SNMP"
+   ],
+   "answer": "B",
+   "steps": [
+    "Penyedia data membuka metadata",
+    "Penyedia layanan memanen secara berkala",
+    "Protokolnya OAI-PMH"
+   ],
+   "trap": "Memilih protokol transfer berkas biasa.",
+   "trick": "Ada kata panen metadata, pikirkan OAI."
+  },
+  {
+   "materi": "Penelusuran",
+   "q": "Pemustaka ingin mempersempit hasil agar memuat kedua konsep sekaligus. Operator yang dipakai adalah ...",
+   "options": [
+    "OR",
+    "NOT",
+    "AND",
+    "XOR",
+    "Tanda bintang"
+   ],
+   "answer": "C",
+   "steps": [
+    "AND: kedua istilah harus ada",
+    "OR: salah satu, hasil melebar",
+    "NOT: mengecualikan"
+   ],
+   "trap": "OR terdengar seperti menggabungkan, padahal hasilnya melebar.",
+   "trick": "AND menyempit, OR melebar."
+  },
+  {
+   "materi": "Temu Balik • Precision",
+   "q": "Penelusuran menghasilkan 20 dokumen dan 15 di antaranya relevan. Nilai precision adalah ...",
+   "options": [
+    "15 persen",
+    "75 persen",
+    "25 persen",
+    "60 persen",
+    "80 persen"
+   ],
+   "answer": "B",
+   "steps": [
+    "Precision: relevan terambil dibagi total terambil",
+    "15 dibagi 20",
+    "Hasil 75 persen"
+   ],
+   "trap": "Memakai jumlah seluruh dokumen relevan di basis data.",
+   "trick": "Precision dibagi yang muncul."
+  },
+  {
+   "materi": "Temu Balik • Recall",
+   "q": "Basis data memiliki 60 dokumen relevan, tetapi hanya 15 yang berhasil ditemukan. Nilai recall adalah ...",
+   "options": [
+    "15 persen",
+    "40 persen",
+    "45 persen",
+    "75 persen",
+    "25 persen"
+   ],
+   "answer": "E",
+   "steps": [
+    "Recall: relevan terambil dibagi seluruh relevan",
+    "15 dibagi 60",
+    "Hasil 25 persen"
+   ],
+   "trap": "Tertukar dengan rumus precision.",
+   "trick": "Recall dibagi semua yang seharusnya ada."
+  },
+  {
+   "materi": "Layanan Informasi",
+   "q": "Layanan mengirim informasi terbaru yang disesuaikan dengan minat tiap pemustaka disebut ...",
+   "options": [
+    "Layanan sirkulasi",
+    "Stock opname",
+    "Selective Dissemination of Information (SDI)",
+    "Pinjam antarperpustakaan",
+    "Layanan penitipan tas"
+   ],
+   "answer": "C",
+   "steps": [
+    "Catat profil minat pemustaka",
+    "Saring informasi terbaru",
+    "Kirim sesuai profil masing-masing"
+   ],
+   "trap": "Menyamakannya dengan pengumuman buku baru untuk semua orang.",
+   "trick": "Personal dan terpilih berarti SDI."
+  },
+  {
+   "materi": "Literasi Informasi",
+   "q": "Dalam model Big6, tahap pertama yang dilakukan pencari informasi adalah ...",
+   "options": [
+    "Merumuskan tugas atau masalah",
+    "Menyintesis informasi",
+    "Mengevaluasi hasil",
+    "Mencari lokasi sumber",
+    "Menyusun daftar pustaka"
+   ],
+   "answer": "A",
+   "steps": [
+    "Definisi tugas",
+    "Strategi dan akses sumber",
+    "Gunakan, sintesis, evaluasi"
+   ],
+   "trap": "Langsung ke pencarian sumber sebelum masalahnya jelas.",
+   "trick": "Rumuskan dulu, baru cari."
+  },
+  {
+   "materi": "Bibliometrika",
+   "q": "Hukum yang menjelaskan sebaran artikel suatu subjek pada kelompok jurnal inti adalah hukum ...",
+   "options": [
+    "Lotka",
+    "Zipf",
+    "Moore",
+    "Bradford",
+    "Pareto"
+   ],
+   "answer": "D",
+   "steps": [
+    "Bradford: sebaran artikel pada jurnal",
+    "Lotka: produktivitas pengarang",
+    "Zipf: frekuensi kata"
+   ],
+   "trap": "Tertukar antara Bradford, Lotka, dan Zipf.",
+   "trick": "Bradford jurnal, Lotka penulis, Zipf kata."
+  },
+  {
+   "materi": "Pelestarian",
+   "q": "Kegiatan mengendalikan suhu, kelembapan, cahaya, dan kebersihan ruang koleksi termasuk ...",
+   "options": [
+    "Pelestarian preventif",
+    "Restorasi",
+    "Penjilidan ulang",
+    "Alih media",
+    "Penyiangan"
+   ],
+   "answer": "A",
+   "steps": [
+    "Tujuannya mencegah kerusakan",
+    "Dilakukan sebelum bahan rusak",
+    "Menyangkut lingkungan penyimpanan"
+   ],
+   "trap": "Mengira semua pelestarian adalah perbaikan fisik.",
+   "trick": "Sebelum rusak: preventif. Sesudah rusak: perbaikan."
+  },
+  {
+   "materi": "Penanganan Bencana",
+   "q": "Banyak buku basah akibat banjir dan tidak sempat dikeringkan segera. Tindakan awal yang tepat adalah ...",
+   "options": [
+    "Menjemurnya lama di terik matahari",
+    "Menumpuknya rapat di gudang",
+    "Membekukannya untuk menahan pertumbuhan jamur",
+    "Menyetrika setiap halaman",
+    "Membungkusnya rapat pada suhu ruang"
+   ],
+   "answer": "C",
+   "steps": [
+    "Selamatkan koleksi prioritas",
+    "Bekukan bila tak bisa segera dikeringkan",
+    "Keringkan bertahap dengan cara aman"
+   ],
+   "trap": "Menjemur di matahari langsung malah merusak kertas dan jilidan.",
+   "trick": "Basah banyak dan tak terkejar? Bekukan."
+  },
+  {
+   "materi": "Alih Media",
+   "q": "Naskah langka yang rapuh sering diminta pemustaka. Langkah paling tepat adalah ...",
+   "options": [
+    "Meminjamkan aslinya untuk dibawa pulang",
+    "Melaminasi seluruh halaman dengan plastik panas",
+    "Memfotokopinya setiap ada permintaan",
+    "Menyimpannya tanpa akses selamanya",
+    "Digitalisasi dan melayankan salinan digitalnya"
+   ],
+   "answer": "E",
+   "steps": [
+    "Nilai kondisi fisik lebih dulu",
+    "Alih mediakan dengan hati-hati",
+    "Simpan asli, layankan salinan digital"
+   ],
+   "trap": "Laminasi panas terlihat melindungi, padahal merusak bahan.",
+   "trick": "Asli disimpan, salinan dilayankan."
+  },
+  {
+   "materi": "Etika Profesi",
+   "q": "Seseorang meminta riwayat pinjaman pemustaka lain tanpa dasar yang sah. Sikap pustakawan adalah ...",
+   "options": [
+    "Memberikannya karena data milik perpustakaan",
+    "Menolak dengan sopan demi privasi pemustaka",
+    "Memotret layar lalu mengirimnya",
+    "Menyebutkan sebagian judul saja",
+    "Mengumumkannya di papan informasi"
+   ],
+   "answer": "B",
+   "steps": [
+    "Riwayat pinjam adalah data pribadi",
+    "Jaga kerahasiaan pemustaka",
+    "Arahkan ke prosedur resmi bila ada dasar hukum"
+   ],
+   "trap": "Mengira memberi sebagian data masih aman.",
+   "trick": "Data pemustaka: rahasiakan."
+  },
+  {
+   "materi": "Manajemen Perpustakaan",
+   "q": "Cara paling tepat mengetahui apakah layanan perpustakaan memenuhi harapan pemustaka adalah ...",
+   "options": [
+    "Menghitung jumlah rak",
+    "Melihat luas gedung",
+    "Bertanya hanya kepada petugas",
+    "Survei kepuasan dan menindaklanjuti hasilnya",
+    "Menunggu keluhan viral"
+   ],
+   "answer": "D",
+   "steps": [
+    "Ukur dengan instrumen yang jelas",
+    "Analisis temuan",
+    "Susun perbaikan dan pantau"
+   ],
+   "trap": "Berhenti di survei tanpa tindak lanjut.",
+   "trick": "Ukur, perbaiki, pantau."
+  },
+  {
+   "materi": "Manajerial • Integritas",
+   "q": "Vendor buku menawarkan hadiah pribadi saat proses pengadaan berjalan. Tindakan Anda ...",
+   "options": [
+    "Menerima karena nilainya kecil",
+    "Menerima lalu membaginya ke rekan",
+    "Meminta diganti dalam bentuk uang",
+    "Diam saja dan menyimpan hadiahnya",
+    "Menolak dan melaporkan sesuai ketentuan"
+   ],
+   "answer": "E",
+   "steps": [
+    "Kenali potensi gratifikasi",
+    "Tolak dengan sopan",
+    "Laporkan lewat saluran resmi"
+   ],
+   "trap": "Merasa aman karena hadiahnya kecil.",
+   "trick": "Ada kepentingan proses? Tolak dan lapor."
+  },
+  {
+   "materi": "Manajerial • Kerja Sama",
+   "q": "Tim katalogisasi tertinggal dari target, sementara pekerjaan Anda sudah selesai. Anda sebaiknya ...",
+   "options": [
+    "Membiarkan karena bukan tugas Anda",
+    "Menawarkan bantuan dan menyepakati pembagian kerja",
+    "Melaporkan rekan tanpa berdiskusi",
+    "Mengambil alih diam-diam",
+    "Menunggu diperintah berkali-kali"
+   ],
+   "answer": "B",
+   "steps": [
+    "Cek kebutuhan tim",
+    "Tawarkan bantuan sesuai kemampuan",
+    "Sepakati pembagian dan tenggat"
+   ],
+   "trap": "Mengambil alih diam-diam terlihat rajin, tetapi mengabaikan koordinasi.",
+   "trick": "Bantu dengan komunikasi."
+  },
+  {
+   "materi": "Manajerial • Perubahan",
+   "q": "Perpustakaan beralih ke sistem otomasi baru dan sebagian rekan menolak. Respons terbaik Anda ...",
+   "options": [
+    "Mempelajari sistem dan mendampingi rekan",
+    "Ikut menolak agar kompak",
+    "Tetap memakai cara lama diam-diam",
+    "Menyalahkan vendor di rapat",
+    "Menunggu semua orang bisa sendiri"
+   ],
+   "answer": "A",
+   "steps": [
+    "Pelajari sistemnya",
+    "Dengarkan kendala rekan",
+    "Dampingi dan beri umpan balik"
+   ],
+   "trap": "Menjaga kekompakan dengan cara menghambat perubahan.",
+   "trick": "Belajar dulu, lalu ajak."
+  },
+  {
+   "materi": "Sosial Kultural",
+   "q": "Pemustaka penyandang disabilitas netra kesulitan mengakses koleksi. Tindakan yang paling tepat adalah ...",
+   "options": [
+    "Memintanya datang bersama keluarga",
+    "Menyarankan ke perpustakaan lain saja",
+    "Melayaninya paling akhir",
+    "Membantu dan menyediakan akses format yang sesuai",
+    "Menyatakan koleksi bukan untuknya"
+   ],
+   "answer": "D",
+   "steps": [
+    "Tanyakan kebutuhannya dengan hormat",
+    "Sediakan braille, audio, atau pembaca layar",
+    "Usulkan perbaikan layanan inklusif"
+   ],
+   "trap": "Mengalihkan ke tempat lain tanpa berusaha membantu.",
+   "trick": "Layanan setara berarti akses disesuaikan."
+  },
+  {
+   "materi": "Sosial Kultural",
+   "q": "Dua kelompok berbeda pandangan meminta judul tertentu dikeluarkan dari pameran buku. Anda sebaiknya ...",
+   "options": [
+    "Memihak kelompok yang lebih banyak",
+    "Menarik semua buku tanpa penjelasan",
+    "Mendengar semua pihak dan merujuk kebijakan koleksi",
+    "Memihak kelompok yang satu daerah",
+    "Membiarkan keduanya berdebat di ruang baca"
+   ],
+   "answer": "C",
+   "steps": [
+    "Dengarkan secara setara",
+    "Rujuk kebijakan dan aturan yang berlaku",
+    "Jelaskan keputusan dengan terbuka"
+   ],
+   "trap": "Keputusan diambil berdasarkan jumlah suara atau kedekatan.",
+   "trick": "Netral, dengar, rujuk kebijakan."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "03",
+   "head": "Strategi Persiapan",
+   "items": [
+    "Fokus butir kegiatan jenjang tujuan",
+    "Kuasai pengolahan, layanan, pelestarian",
+    "Latih soal situasi manajerial & sosial kultural"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Ukom Pustakawan",
+  "sub": "Latihan soal lengkap + pembahasan",
+  "foot": "Mulai siapkan diri untuk periode 2027"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}

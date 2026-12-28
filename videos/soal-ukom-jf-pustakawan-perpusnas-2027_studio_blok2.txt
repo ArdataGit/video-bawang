@@ -1,0 +1,37 @@
+Bacakan dengan gaya mentor yang ramah, santai, kalem dan smooth, seperti ngobrol dengan rekan pustakawan yang sedang bersiap naik jenjang. Tempo sedang, jelas. Beri jeda singkat di setiap pergantian paragraf. Baca setiap paragraf satu kali saja.
+
+Soal kesepuluh. Kegiatan mencatat identitas setiap eksemplar bahan yang diterima ke dalam daftar induk disebut. A, Klasifikasi. B, Penyiangan. C, Alih media. D, Sirkulasi. E, Inventarisasi.
+
+Jawabannya E, Inventarisasi. Terima dan periksa bahan. Beri nomor induk dan cap kepemilikan. Catat di daftar induk. Jebakannya begini. Tertukar dengan klasifikasi yang menentukan nomor kelas. Triknya, Nomor induk berarti inventarisasi.
+
+Soal kesebelas. Dalam De De Ce, buku tentang ilmu perpustakaan dan informasi ditempatkan pada kelas. A, nol tujuh nol. B, tiga nol nol. C, tiga tujuh nol. D, lima nol nol. E, nol dua nol.
+
+Jawabannya E, nol dua nol. Kelas utama nol nol nol: karya umum. nol dua nol: ilmu perpustakaan dan informasi. tiga tujuh nol: pendidikan. Jebakannya begini. Memilih tiga tujuh nol karena mengira ini bidang pendidikan. Triknya, Perpustakaan itu nol dua nol.
+
+Soal kedua belas. Kamus pendidikan diberi subdivisi standar untuk kamus dan ensiklopedia. Nomor kelasnya. A, tiga tujuh nol titik sembilan. B, tiga tujuh nol titik tiga. C, tiga tujuh nol titik lima. D, tiga tujuh nol titik tujuh. E, tiga tujuh nol titik satu.
+
+Jawabannya B, tiga tujuh nol titik tiga. Kelas dasar pendidikan: tiga tujuh nol. Subdivisi standar nol tiga: kamus, ensiklopedia. Hasil: tiga tujuh nol titik tiga. Jebakannya begini. Tertukar dengan nol sembilan untuk sejarah. Triknya, Nol tiga untuk kamus, nol sembilan untuk sejarah.
+
+Soal ketiga belas. Novel Laskar Pelangi karya Andrea Hirata. Susunan nomor panggil yang lazim adalah. A, delapan sembilan sembilan titik dua dua satu tiga A En De el. B, delapan sembilan sembilan titik dua dua satu tiga El A Es ha. C, delapan sembilan sembilan titik dua dua satu tiga Ha I Er l. D, Ha I Er delapan sembilan sembilan titik dua dua satu tiga a. E, delapan sembilan sembilan titik dua dua satu tiga Pe E El a.
+
+Jawabannya C, delapan sembilan sembilan titik dua dua satu tiga Ha I Er l. Nomor kelas sastra Indonesia (fiksi). Tiga huruf pertama tajuk pengarang: Ha I Er. Huruf pertama judul: l. Jebakannya begini. Mengambil huruf dari nama depan pengarang. Triknya, Kelas, pengarang, judul.
+
+Soal keempat belas. Tajuk yang tepat untuk pengarang Pramoedya Ananta Toer adalah. A, Toer, Pramoedya Ananta. B, Pramoedya Ananta Toer. C, Ananta, Pramoedya Toer. D, Pramoedya, Toer Ananta. E, Toer Ananta, Pramoedya.
+
+Jawabannya A, Toer, Pramoedya Ananta. Tentukan unsur utama nama. Balik nama sesuai ketentuan tajuk. Pisahkan dengan tanda koma. Jebakannya begini. Menulis nama apa adanya seperti di sampul. Triknya, Unsur utama di depan, lalu koma.
+
+Soal kelima belas. Dalam model yang mendasari Er De A, urutan entitas dari gagasan hingga salinan fisik adalah. A, Ekspresi, karya, eksemplar, manifestasi. B, Manifestasi, karya, ekspresi, eksemplar. C, Eksemplar, ekspresi, karya, manifestasi. D, Karya, ekspresi, manifestasi, eksemplar. E, Karya, manifestasi, ekspresi, eksemplar.
+
+Jawabannya D, Karya, ekspresi, manifestasi, eksemplar. Karya: ciptaan intelektual. Ekspresi: bentuk perwujudan. Manifestasi: terbitan. eksemplar: satu salinan. Jebakannya begini. Menukar posisi ekspresi dan manifestasi. Triknya, Dari abstrak ke nyata: karya sampai eksemplar.
+
+Soal keenam belas. Dalam format Mark dua puluh satu bibliografis, judul dan pernyataan tanggung jawab dicatat pada tag. A, nol dua nol. B, satu nol nol. C, tiga nol nol. D, dua empat lima. E, enam lima nol.
+
+Jawabannya D, dua empat lima. Tag satu nol nol: tajuk utama nama orang. Tag dua empat lima: judul. Tag tiga nol nol: deskripsi fisik. Jebakannya begini. Memilih satu nol nol yang sebenarnya untuk nama pengarang. Triknya, Judul ada di dua empat lima.
+
+Soal ketujuh belas. Subjek topikal sebuah buku dicatat pada tag Mark dua puluh satu. A, enam lima nol. B, enam nol nol. C, tujuh nol nol. D, lima nol nol. E, nol delapan dua.
+
+Jawabannya A, enam lima nol. enam nol nol: subjek nama orang. enam lima nol: subjek topikal. tujuh nol nol: entri tambahan nama orang. Jebakannya begini. Tertukar antara enam nol nol dan enam lima nol. Triknya, Topik: enam lima nol.
+
+Soal kedelapan belas. Jumlah elemen dasar dalam Dublin Core Metadata Element Set adalah. A, sepuluh elemen. B, dua belas elemen. C, dua puluh satu elemen. D, tiga puluh elemen. E, lima belas elemen.
+
+Jawabannya E, lima belas elemen. Contoh: title, creator, subject. Semua elemen boleh diulang dan opsional. Total lima belas elemen. Jebakannya begini. Menghitung elemen perluasan dalam De Ce Em I Terms. Triknya, Dublin Core: lima belas.
