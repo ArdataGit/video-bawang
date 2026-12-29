@@ -1,0 +1,305 @@
+{
+ "slug": "soal-ukom-jf-binaan-klh-bplh-2027",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Ukom JF Binaan KLH/BPLH 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Uji Kompetensi JF Binaan KLH/BPLH 2027 + Pembahasan (Pengendali Dampak Lingkungan & Pengawas LH)",
+ "hook": "Tahun lalu Ukom JF binaan KLH/BPLH periode I diumumkan akhir Januari. ASN lingkungan hidup yang mau naik jenjang, siapkan dari sekarang!",
+ "sources": [
+  "https://kemenlh.go.id/news/detail/pengumuman-pendaftaran-uji-kompetensi-jabatan-fungsional-binaan-klhbplh-tahun-2026-periode-i",
+  "https://kemenlh.go.id/news/detail/klhbplh-umumkan-pendaftaran-uji-kompetensi-jabatan-fungsional-binaan-klhbplh-tahun-2026-periode-i",
+  "https://kemenlh.go.id/news/detail/pengumuman-pemanggilan-peserta-uji-kompetensi-jabatan-fungsional-binaan-klhbplh-periode-i-tahun-2026",
+  "https://kemenlh.go.id/news/detail/klhbplh-buka-pendaftaran-uji-kompetensi-jabatan-fungsional-tahun-2026",
+  "PP 22/2021 Pasal 89, 296, 511",
+  "Permen LH/Kepala BPLH No. 6 Tahun 2026 Pasal 18, 21, 24, 25, 29, 38, 40; Pasal 84 mencabut Permen LHK 14/2024",
+  "https://ujikom.id/soal-ujikom-binaan-klh-bplh/",
+  "https://ujikom.id/soal-ujikom-pengendali-dampak-lingkungan/",
+  "https://ujikom.id/ujikom-pengawas-lingkungan/"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "UKOM JF LINGKUNGAN HIDUP",
+   "big": "Tahun lalu, Ukom periode I diumumkan akhir Januari.",
+   "small": "Mau naik jenjang? Siapkan dari sekarang."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "PENGENDALI DAMPAK LINGKUNGAN & PENGAWAS LH",
+   "big": "Soal Ukom JF Binaan KLH/BPLH 2027 + Pembahasan",
+   "small": "Pola jadwal • Tahapan Ukom • 10 soal + pembahasan • Tips belajar"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Pola Jadwal Periode I Tahun 2026",
+   "items": [
+    "Pengumuman: akhir Januari 2026",
+    "Pendaftaran online: 2–13 Februari 2026",
+    "Pra-uji kompetensi: pertengahan Maret, portofolio sampai 27 Maret",
+    "Ujian internal KLH/BPLH: 8–9 April • Pemda & instansi pusat lain: 14–15 April",
+    "Lokasi: PPSDM LH, Serpong. Periode II di Juli, periode III di Oktober",
+    "Jadwal 2027: tunggu pengumuman resmi di kemenlh.go.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "flow",
+   "num": "02",
+   "head": "Tahapan yang Anda Lewati",
+   "items": [
+    "Verifikasi administrasi",
+    "Pra-uji kompetensi",
+    "Portofolio",
+    "Uji kompetensi"
+   ],
+   "notes": [
+    "Pra-uji: penjelasan mekanisme ujian dan pengumpulan portofolio",
+    "Portofolio: bukti hasil kerja Anda, cicil dari sekarang",
+    "Untuk JF Pengendali Dampak Lingkungan, Pengawas LH, dan Penyuluh LH"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "5 soal Pengendali Dampak Lingkungan, 5 soal Pengawas LH. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "03",
+   "head": "Tips Persiapan Ukom",
+   "items": [
+    "Kuasai regulasi terbaru: PP 22/2021 dan Permen LH/BPLH No. 6 Tahun 2026",
+    "Permen LHK 14/2024 sudah dicabut, cek lagi catatan lama Anda",
+    "Latih studi kasus lapangan: baca fakta, cari dasar aturan, baru pilih tindakan",
+    "Rapikan portofolio: laporan, berita acara, dan hasil analisis",
+    "Pantau pengumuman resmi mulai Januari"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Ukom JF Lingkungan Hidup",
+  "sub": "Pengendali Dampak Lingkungan & Pengawas LH + pembahasan",
+  "foot": "Mulai sekarang, sebelum pengumuman 2027 keluar"
+ },
+ "questions": [
+  {
+   "materi": "Pengendali • Dokumen Lingkungan",
+   "q": "Sebuah rencana usaha tidak berdampak penting terhadap lingkungan. Namun skalanya tidak cukup hanya dengan surat pernyataan kesanggupan. Dokumen lingkungan yang tepat adalah ...",
+   "options": [
+    "Amdal",
+    "UKL-UPL",
+    "SPPL",
+    "DELH",
+    "Laporan audit lingkungan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Berdampak penting: wajib Amdal",
+    "Tidak berdampak penting, tapi masuk daftar wajib: UKL-UPL",
+    "Di luar wajib Amdal dan UKL-UPL: SPPL",
+    "Kasus ini ada di tengah: UKL-UPL"
+   ],
+   "trap": "DELH bukan untuk rencana baru, tetapi untuk usaha yang sudah berjalan tanpa dokumen.",
+   "trick": "Tiga anak tangga: Amdal, UKL-UPL, SPPL. Cek dulu dampak pentingnya."
+  },
+  {
+   "materi": "Pengendali • Persetujuan Lingkungan",
+   "q": "Pabrik memiliki Persetujuan Lingkungan untuk kapasitas 100 ton per hari dan akan menaikkannya menjadi 160 ton per hari. Rekomendasi Anda ...",
+   "options": [
+    "Kapasitas boleh naik karena izin lama masih berlaku",
+    "Cukup dilaporkan pada laporan semester berikutnya",
+    "Naikkan dulu, dokumen diurus bila ada keluhan warga",
+    "Ajukan perubahan Persetujuan Lingkungan sebelum kapasitas dinaikkan",
+    "Cukup menambah frekuensi pemantauan air limbah"
+   ],
+   "answer": "D",
+   "steps": [
+    "Dasar: PP 22/2021 Pasal 89",
+    "Penambahan kapasitas produksi termasuk perubahan yang wajib diurus",
+    "Beban limbah dan emisi ikut berubah",
+    "Urutannya: ubah persetujuan dulu, baru jalankan"
+   ],
+   "trap": "Opsi B terlihat tertib, padahal laporan rutin tidak menggantikan perubahan persetujuan.",
+   "trick": "Kapasitas, lahan, bahan baku, atau jam operasi berubah? Cek Pasal 89."
+  },
+  {
+   "materi": "Pengendali • Beban Pencemaran",
+   "q": "Debit air limbah sebuah industri 500 m³ per hari dengan kadar COD 80 mg/L. Beban pencemaran COD per hari adalah ...",
+   "options": [
+    "40 kg",
+    "4 kg",
+    "400 kg",
+    "6,25 kg",
+    "40.000 kg"
+   ],
+   "answer": "A",
+   "steps": [
+    "Rumus: beban = debit × kadar",
+    "80 mg/L sama dengan 80 gram/m³",
+    "500 × 80 = 40.000 gram per hari",
+    "40.000 gram : 1.000 = 40 kg per hari"
+   ],
+   "trap": "Berhenti di 40.000 lalu menulis satuannya kg. Itu masih gram (opsi E).",
+   "trick": "m³ × mg/L : 1.000 = kg. Langsung 500 × 80 : 1.000 = 40."
+  },
+  {
+   "materi": "Pengendali • Limbah B3",
+   "q": "Sebuah bengkel menghasilkan limbah B3 kategori 1 sebanyak 20 kg per hari. Menurut PP 22 Tahun 2021, limbah itu boleh disimpan paling lama ...",
+   "options": [
+    "30 hari",
+    "90 hari",
+    "180 hari",
+    "365 hari",
+    "Tanpa batas selama kemasannya aman"
+   ],
+   "answer": "C",
+   "steps": [
+    "Dasar: PP 22/2021 Pasal 296",
+    "50 kg per hari atau lebih: 90 hari",
+    "Di bawah 50 kg, kategori 1: 180 hari",
+    "Di bawah 50 kg, kategori 2 (sumber tidak spesifik & spesifik umum): 365 hari",
+    "20 kg dan kategori 1: 180 hari"
+   ],
+   "trap": "Langsung memilih 90 hari. Angka itu untuk timbulan 50 kg per hari atau lebih.",
+   "trick": "Cek dua hal berurutan: jumlahnya dulu, baru kategorinya."
+  },
+  {
+   "materi": "Pengendali • Analisis Data Pemantauan",
+   "q": "Baku mutu suatu parameter air limbah 100 mg/L. Hasil pantau tiga bulan terakhir: 60, 75, lalu 90 mg/L. Tindakan paling tepat ...",
+   "options": [
+    "Tidak perlu tindakan karena masih memenuhi baku mutu",
+    "Menunggu sampai melewati 100 agar datanya kuat",
+    "Mengencerkan air limbah sebelum dibuang",
+    "Menghentikan pemantauan parameter lain",
+    "Menelusuri penyebab kenaikan dan memperbaiki IPAL sebelum baku mutu terlampaui"
+   ],
+   "answer": "E",
+   "steps": [
+    "Status sekarang: masih taat, 90 di bawah 100",
+    "Tren: naik 15 mg/L setiap bulan",
+    "Bila berlanjut, bulan depan sekitar 105",
+    "Prinsipnya pencegahan: cari sebab, lalu koreksi"
+   ],
+   "trap": "Opsi A benar soal statusnya, tetapi mengabaikan arah datanya.",
+   "trick": "Ada deret angka? Baca trennya, bukan hanya angka terakhir."
+  },
+  {
+   "materi": "Pengawas LH • Jenis Pengawasan",
+   "q": "Warga mengadukan bau menyengat dari sebuah pabrik. Pabrik itu belum masuk jadwal pengawasan rutin tahun ini. Pengawasan yang dilakukan untuk menindaklanjutinya adalah ...",
+   "options": [
+    "Pengawasan reguler",
+    "Pengawasan insidental",
+    "Audit lingkungan wajib",
+    "Pemantauan mandiri oleh perusahaan",
+    "Uji kelayakan lingkungan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Dasar: Permen LH/BPLH 6/2026 Pasal 18 dan 21",
+    "Reguler: rutin dan terencana",
+    "Insidental: pada waktu tertentu",
+    "Pengaduan masyarakat adalah dasar pengawasan insidental"
+   ],
+   "trap": "Menunggu jadwal reguler (opsi A). Pengaduan tidak perlu antre jadwal rutin.",
+   "trick": "Terjadwal = reguler. Ada pemicu, misalnya pengaduan = insidental."
+  },
+  {
+   "materi": "Pengawas LH • Pemeriksaan Lapangan",
+   "q": "Saat inspeksi, Anda melihat pipa yang tidak tercantum dalam dokumen mengalirkan cairan keruh ke sungai. Petugas pabrik menyebutnya air hujan, padahal cuaca kering. Tindakan Anda ...",
+   "options": [
+    "Menerima penjelasan petugas dan melanjutkan inspeksi",
+    "Langsung menyatakan perusahaan bersalah di lokasi",
+    "Meminta perusahaan mengirim sampelnya sendiri minggu depan",
+    "Memotret, mengambil sampel sesuai prosedur, dan mencatatnya di berita acara",
+    "Menutup pipa itu sendiri tanpa dokumentasi"
+   ],
+   "answer": "D",
+   "steps": [
+    "Fakta dan keterangan bertentangan: perlu bukti",
+    "Pengawas berwenang memotret dan mengambil sampel (Pasal 24)",
+    "Sampel diambil sesuai prosedur agar sah",
+    "Semua temuan masuk berita acara"
+   ],
+   "trap": "Opsi B terlihat tegas, tetapi kesimpulan mendahului bukti.",
+   "trick": "Urutannya: lihat, dokumentasikan, ambil sampel, catat."
+  },
+  {
+   "materi": "Pengawas LH • Paksaan Pemerintah",
+   "q": "Sebuah pabrik sedang membuang limbah beracun ke sungai sumber air baku warga dan ikan mulai mati. Bila tidak segera dihentikan, dampaknya meluas. Sanksi administratif yang tepat ...",
+   "options": [
+    "Paksaan pemerintah tanpa didahului teguran tertulis",
+    "Teguran tertulis, lalu menunggu batas waktunya habis",
+    "Menunggu putusan pengadilan lebih dulu",
+    "Imbauan lisan kepada manajer pabrik",
+    "Menunggu laporan semester perusahaan"
+   ],
+   "answer": "A",
+   "steps": [
+    "Umumnya: teguran tertulis dulu",
+    "Pengecualian: ancaman serius bagi manusia dan lingkungan",
+    "Juga bila dampak meluas jika tidak segera dihentikan",
+    "Dasar: PP 22/2021 Pasal 511, Permen LH/BPLH 6/2026 Pasal 40"
+   ],
+   "trap": "Opsi B terasa sesuai urutan, padahal kasus darurat punya pengecualian.",
+   "trick": "Kata kunci 'ancaman serius' atau 'meluas' = paksaan bisa langsung."
+  },
+  {
+   "materi": "Pengawas LH • Sanksi Administratif",
+   "q": "Berikut ini yang BUKAN termasuk sanksi administratif bidang lingkungan hidup adalah ...",
+   "options": [
+    "Teguran tertulis",
+    "Paksaan pemerintah",
+    "Denda administratif",
+    "Pembekuan perizinan berusaha",
+    "Pidana kurungan"
+   ],
+   "answer": "E",
+   "steps": [
+    "Dasar: Permen LH/BPLH 6/2026 Pasal 38",
+    "Ada lima: teguran tertulis, paksaan pemerintah, denda administratif",
+    "Lalu pembekuan dan pencabutan perizinan",
+    "Kurungan adalah pidana, lewat pengadilan"
+   ],
+   "trap": "Ragu pada denda. Denda administratif berbeda dari denda pidana.",
+   "trick": "Pejabat pemerintah yang mengenakan = administratif. Hakim = pidana."
+  },
+  {
+   "materi": "Pengawas LH • Integritas",
+   "q": "Anda ditugaskan mengawasi sebuah perusahaan. Ternyata direktur operasionalnya adalah saudara kandung Anda. Sikap Anda ...",
+   "options": [
+    "Tetap bertugas dan berjanji pada diri sendiri untuk objektif",
+    "Bertugas, tetapi menyerahkan tanda tangan ke rekan",
+    "Melaporkan hubungan itu secara tertulis dan meminta penggantian penugasan",
+    "Meminta saudara Anda libur saat inspeksi",
+    "Menunda pengawasan tanpa memberi alasan"
+   ],
+   "answer": "C",
+   "steps": [
+    "Ini konflik kepentingan, walau belum ada pelanggaran",
+    "Yang dijaga: objektivitas dan kepercayaan publik",
+    "C: terbuka, tertulis, pengawasan tetap berjalan",
+    "A, B, D menutupi; E menghambat tugas"
+   ],
+   "trap": "Opsi A terdengar berintegritas, tetapi hubungan itu tetap tidak diketahui atasan.",
+   "trick": "Konflik kepentingan: ungkapkan dulu, lalu mundur dari penugasan."
+  }
+ ],
+ "cta": "Latihan soal Ukom JF Pengendali Dampak Lingkungan dan Pengawas LH lengkap di ujikom.id"
+}
