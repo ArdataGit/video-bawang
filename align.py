@@ -17,8 +17,9 @@ for i, n in enumerate(wn):
     if n == "soal" and nx == "ke" and wn[i + 2:i + 3] and wn[i + 2].isdigit() and int(wn[i + 2]) < len(ORD): wn[i + 1] = ORD[int(wn[i + 2])]; wn[i + 2] = ""
     elif n == "jawa" and nx == "banyak": wn[i] = "jawabannya"
     elif n in ("coba", "cuba") and nx.startswith("kan"): wn[i] = "jebakannya"
-    elif re.fullmatch(r"(j[eou]|c[ou])bak+an+ya", n): wn[i] = "jebakannya"
-    elif re.fullmatch(r"t[e]?rik+nya", n): wn[i] = "triknya"
+    elif re.fullmatch(r"(j[aeou]|c[ou])bak+an+ya", n): wn[i] = "jebakannya"
+    elif re.fullmatch(r"te?rik+nya", n): wn[i] = "triknya"
+    elif n == "jobanya": wn[i] = "jawabannya"
     elif n.startswith("kedalap") or n.startswith("kedulap"): wn[i] = "kedelapan"
 T = [None] * len(S)
 sm = difflib.SequenceMatcher(None, sn, wn, autojunk=False)
