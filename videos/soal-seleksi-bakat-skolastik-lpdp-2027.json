@@ -1,0 +1,662 @@
+{
+ "slug": "soal-seleksi-bakat-skolastik-lpdp-2027",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "SBS LPDP 2027 • Tahap 1",
+ "format": "youtube-16x9",
+ "title": "30 Soal Seleksi Bakat Skolastik (SBS) LPDP 2027 Tahap 1 + Pembahasan",
+ "sources": [
+  "Buku Panduan Pelaksanaan SBS LPDP 27 April 2026 (dikutip misipns.com/lpdp, ruangtes.id/tbs-lpdp)",
+  "Jadwal LPDP Tahap 1 2026 (fortuneidn.com, dealls.com)",
+  "journalarta.com 25 Des 2026: jadwal 2027 belum diumumkan"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "LPDP 2027 • TAHAP 1",
+   "big": "Tes Bakat Skolastik tinggal hitungan bulan. Sudah siap?",
+   "small": "Pola 3 tahun terakhir: pendaftaran tahap 1 dibuka bulan Januari."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "SELEKSI BAKAT SKOLASTIK",
+   "big": "30 Soal SBS LPDP 2027 + Pembahasan",
+   "small": "Penalaran Verbal • Penalaran Kuantitatif • Pemecahan Masalah"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Jadwal",
+   "items": [
+    "LPDP 2027: belum diumumkan resmi",
+    "Patokan tahap 1 2026: 22 Januari – 23 Februari",
+    "Tahap 1 2024 dan 2025 juga dibuka bulan Januari",
+    "Pantau lpdp.kemenkeu.go.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "flow",
+   "num": "02",
+   "head": "Tahapan Seleksi",
+   "items": [
+    "Administrasi",
+    "Sanggah",
+    "Simulasi & SBS",
+    "Substansi",
+    "Pengumuman"
+   ],
+   "notes": [
+    "STEM Industri Strategis & SHARE: pemilik LoA Unconditional yang sesuai tidak ikut SBS",
+    "Cek aturan program yang Anda pilih"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Format SBS (Panduan 2026)",
+   "items": [
+    "Penalaran Verbal: 23 soal, 30 menit",
+    "Penalaran Kuantitatif: 25 soal, 40 menit",
+    "Pemecahan Masalah: 12 soal, 20 menit",
+    "Total: 60 soal, 90 menit"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "30 soal latihan, bukan soal resmi LPDP. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Sinonim",
+   "q": "Sinonim kata MITIGASI adalah ...",
+   "options": [
+    "Pemulihan total",
+    "Peningkatan risiko",
+    "Pemindahan lokasi",
+    "Penilaian kerugian",
+    "Pengurangan dampak"
+   ],
+   "answer": "E",
+   "steps": [
+    "Mitigasi: upaya mengurangi risiko dan dampak",
+    "Berbeda dari pemulihan (setelah kejadian)"
+   ],
+   "trap": "Kata yang satu tema, seperti pemulihan, terasa benar padahal waktunya berbeda.",
+   "trick": "Ingat mitigasi itu mengecilkan dampak, bukan memperbaiki yang sudah rusak."
+  },
+  {
+   "materi": "Antonim",
+   "q": "Antonim kata NISBI adalah ...",
+   "options": [
+    "Relatif",
+    "Mutlak",
+    "Semu",
+    "Samar",
+    "Wajar"
+   ],
+   "answer": "B",
+   "steps": [
+    "Nisbi = relatif",
+    "Lawan relatif = mutlak"
+   ],
+   "trap": "Pilihan relatif sengaja dipasang, padahal itu sinonim, bukan antonim.",
+   "trick": "Terjemahkan dulu ke kata yang lebih akrab, baru cari lawannya."
+  },
+  {
+   "materi": "Sinonim",
+   "q": "Sinonim kata ANOMALI adalah ...",
+   "options": [
+    "Penyimpangan",
+    "Keteraturan",
+    "Persamaan",
+    "Pengulangan",
+    "Perkiraan"
+   ],
+   "answer": "A",
+   "steps": [
+    "Anomali: tidak sesuai pola yang biasa",
+    "Padanan terdekat: penyimpangan"
+   ],
+   "trap": "Saat terburu-buru, lawan kata sering ikut terpilih.",
+   "trick": "Lingkari dulu di pikiran, yang diminta sinonim atau antonim."
+  },
+  {
+   "materi": "Antonim",
+   "q": "Antonim kata SPORADIS adalah ...",
+   "options": [
+    "Jarang",
+    "Acak",
+    "Terpencar",
+    "Sesaat",
+    "Kontinu"
+   ],
+   "answer": "E",
+   "steps": [
+    "Sporadis: kadang-kadang, tidak menentu",
+    "Lawannya: kontinu atau terus-menerus"
+   ],
+   "trap": "Jarang, acak, dan terpencar justru dekat dengan makna sporadis.",
+   "trick": "Kalau tiga atau empat pilihan terasa searah, lawan katanya biasanya yang berbeda sendiri."
+  },
+  {
+   "materi": "Analogi",
+   "q": "TERMOMETER : SUHU = BAROMETER : ...",
+   "options": [
+    "Kelembapan",
+    "Tekanan udara",
+    "Kecepatan angin",
+    "Curah hujan",
+    "Ketinggian"
+   ],
+   "answer": "B",
+   "steps": [
+    "Hubungan: alat ukur : besaran",
+    "Barometer mengukur tekanan udara"
+   ],
+   "trap": "Semua pilihan berbau cuaca, sehingga mudah terkecoh.",
+   "trick": "Buat kalimat: barometer adalah alat untuk mengukur titik titik."
+  },
+  {
+   "materi": "Analogi",
+   "q": "KARDIOLOG : JANTUNG = NEFROLOG : ...",
+   "options": [
+    "Ginjal",
+    "Hati",
+    "Paru-paru",
+    "Saraf",
+    "Kulit"
+   ],
+   "answer": "A",
+   "steps": [
+    "Hubungan: dokter ahli : organ",
+    "Nefrologi: ilmu tentang ginjal"
+   ],
+   "trap": "Nefrolog dan neurolog terdengar mirip, lalu orang memilih saraf.",
+   "trick": "Nefro untuk ginjal, neuro untuk saraf."
+  },
+  {
+   "materi": "Silogisme",
+   "q": "Semua peneliti menguasai metodologi. Sebagian dosen adalah peneliti. Simpulan yang sah adalah ...",
+   "options": [
+    "Semua dosen menguasai metodologi",
+    "Semua yang menguasai metodologi adalah dosen",
+    "Sebagian peneliti tidak menguasai metodologi",
+    "Sebagian dosen menguasai metodologi",
+    "Tidak ada dosen yang menguasai metodologi"
+   ],
+   "answer": "D",
+   "steps": [
+    "Premis khusus: sebagian dosen",
+    "Maka simpulan juga khusus: sebagian"
+   ],
+   "trap": "Kata semua dosen terlihat meyakinkan, padahal premisnya hanya sebagian.",
+   "trick": "Ada premis sebagian, simpulannya juga sebagian."
+  },
+  {
+   "materi": "Penarikan Simpulan",
+   "q": "Jika berkas lengkap, maka pendaftar lolos administrasi. Rani tidak lolos administrasi. Simpulannya ...",
+   "options": [
+    "Berkas Rani lengkap",
+    "Rani tidak pernah mendaftar",
+    "Berkas Rani tidak lengkap",
+    "Semua berkas pendaftar tidak lengkap",
+    "Rani lolos pada tahap berikutnya"
+   ],
+   "answer": "C",
+   "steps": [
+    "Pola: jika P maka Q; ternyata bukan Q",
+    "Simpulan: bukan P (modus tollens)"
+   ],
+   "trap": "Menambahkan informasi dari luar, misalnya Rani tidak pernah mendaftar.",
+   "trick": "Cukup balik dan ingkari, bukan Q berarti bukan P."
+  },
+  {
+   "materi": "Wacana",
+   "q": "Akses internet yang meluas tidak otomatis menaikkan mutu belajar. Tanpa guru terlatih dan materi yang sesuai, gawai lebih sering menjadi alat hiburan. Gagasan utamanya ...",
+   "options": [
+    "Internet perlu disertai kesiapan guru dan materi",
+    "Gawai sebaiknya dilarang di sekolah",
+    "Internet menurunkan mutu belajar",
+    "Guru tidak memerlukan pelatihan",
+    "Hiburan adalah fungsi utama internet"
+   ],
+   "answer": "A",
+   "steps": [
+    "Kalimat utama di awal paragraf",
+    "Kalimat kedua menjelaskan syaratnya"
+   ],
+   "trap": "Pilihan yang terlalu keras, seperti dilarang, tidak pernah disebut teks.",
+   "trick": "Pilih yang mencakup seluruh teks tanpa melebih-lebihkan."
+  },
+  {
+   "materi": "Asumsi",
+   "q": "Pemerintah kota menambah jalur sepeda agar kemacetan berkurang. Asumsi yang mendasarinya adalah ...",
+   "options": [
+    "Semua warga sudah memiliki sepeda",
+    "Kemacetan hanya disebabkan oleh sepeda",
+    "Sebagian pengendara bermotor mau beralih ke sepeda",
+    "Jalur sepeda lebih murah daripada jalan tol",
+    "Tidak ada cara lain mengurangi kemacetan"
+   ],
+   "answer": "C",
+   "steps": [
+    "Cari jembatan antara tindakan dan tujuan",
+    "Tanpa peralihan, kemacetan tidak berkurang"
+   ],
+   "trap": "Kata semua dan hanya membuat pernyataan jauh lebih kuat dari yang dibutuhkan.",
+   "trick": "Ingkari pilihannya. Kalau rencananya jadi gagal, itulah asumsinya."
+  },
+  {
+   "materi": "Deret",
+   "q": "3, 6, 11, 18, 27, ... Suku berikutnya adalah ...",
+   "options": [
+    "38",
+    "36",
+    "37",
+    "39",
+    "40"
+   ],
+   "answer": "A",
+   "steps": [
+    "Selisih: 3, 5, 7, 9",
+    "Selisih berikutnya 11",
+    "27 + 11 = 38"
+   ],
+   "trap": "Mengulang selisih sembilan sehingga memilih tiga puluh enam.",
+   "trick": "Kalau deret naik pelan, periksa selisih tingkat satu dulu."
+  },
+  {
+   "materi": "Deret",
+   "q": "2, 20, 4, 17, 8, 14, ... Suku berikutnya adalah ...",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "18",
+    "16"
+   ],
+   "answer": "E",
+   "steps": [
+    "Suku ganjil: 2, 4, 8, ... (dikali 2)",
+    "Suku genap: 20, 17, 14 (dikurangi 3)",
+    "Suku ke-7 ikut pola ganjil: 16"
+   ],
+   "trap": "Langsung meneruskan empat belas dikurangi tiga, padahal giliran deret yang lain.",
+   "trick": "Angka naik turun bergantian hampir selalu dua deret."
+  },
+  {
+   "materi": "Persentase",
+   "q": "Harga naik 20% lalu turun 20%. Dibanding harga awal, harga akhir ...",
+   "options": [
+    "Tetap",
+    "Naik 4%",
+    "Turun 2%",
+    "Turun 4%",
+    "Naik 2%"
+   ],
+   "answer": "D",
+   "steps": [
+    "Misal harga awal 100",
+    "Naik 20% menjadi 120",
+    "Turun 20% dari 120 menjadi 96"
+   ],
+   "trap": "Menganggap naik dan turun dengan persen sama akan saling menghapus.",
+   "trick": "Selalu mulai dari angka seratus."
+  },
+  {
+   "materi": "Rata-rata",
+   "q": "Rata-rata nilai 5 orang adalah 72. Setelah 1 orang bergabung, rata-ratanya 75. Nilai orang baru itu ...",
+   "options": [
+    "78",
+    "81",
+    "90",
+    "87",
+    "93"
+   ],
+   "answer": "C",
+   "steps": [
+    "Total awal: 5 × 72 = 360",
+    "Total baru: 6 × 75 = 450",
+    "Selisih: 90"
+   ],
+   "trap": "Menambahkan selisih rata-rata saja, tujuh puluh lima ditambah tiga, menjadi tujuh puluh delapan.",
+   "trick": "Nilai baru sama dengan rata-rata baru ditambah lima kali kenaikannya."
+  },
+  {
+   "materi": "Perbandingan",
+   "q": "Perbandingan peserta laki-laki dan perempuan 3 : 5. Jika total 48 orang, selisih keduanya ...",
+   "options": [
+    "6",
+    "18",
+    "30",
+    "12",
+    "16"
+   ],
+   "answer": "D",
+   "steps": [
+    "Total bagian: 3 + 5 = 8",
+    "1 bagian = 48 : 8 = 6",
+    "Selisih 2 bagian = 12"
+   ],
+   "trap": "Berhenti di satu bagian, lalu menjawab enam.",
+   "trick": "Hitung langsung selisih bagiannya, tidak perlu cari jumlah masing-masing."
+  },
+  {
+   "materi": "Pekerjaan",
+   "q": "Andi menyelesaikan tugas dalam 6 jam, Budi dalam 12 jam. Jika bekerja bersama, waktunya ...",
+   "options": [
+    "9 jam",
+    "4 jam",
+    "3 jam",
+    "8 jam",
+    "5 jam"
+   ],
+   "answer": "B",
+   "steps": [
+    "Laju Andi 1/6, Budi 1/12",
+    "Gabungan: 2/12 + 1/12 = 1/4",
+    "Waktu = 4 jam"
+   ],
+   "trap": "Merata-ratakan enam dan dua belas menjadi sembilan jam.",
+   "trick": "Waktu bersama pasti lebih cepat daripada yang tercepat. Pakai kali dibagi tambah."
+  },
+  {
+   "materi": "Kecepatan",
+   "q": "Perjalanan pergi 60 km/jam, pulang lewat rute sama 40 km/jam. Kecepatan rata-ratanya ...",
+   "options": [
+    "50 km/jam",
+    "52 km/jam",
+    "45 km/jam",
+    "48 km/jam",
+    "55 km/jam"
+   ],
+   "answer": "D",
+   "steps": [
+    "Misal jarak sekali jalan 120 km",
+    "Waktu: 2 jam + 3 jam = 5 jam",
+    "240 : 5 = 48 km/jam"
+   ],
+   "trap": "Menjumlah enam puluh dan empat puluh lalu dibagi dua.",
+   "trick": "Jarak sama, hasilnya dua kali a kali b dibagi a tambah b."
+  },
+  {
+   "materi": "Aljabar",
+   "q": "Jika 3x + 5 = 26, maka nilai x² − 2x adalah ...",
+   "options": [
+    "49",
+    "35",
+    "42",
+    "21",
+    "63"
+   ],
+   "answer": "B",
+   "steps": [
+    "3x = 21, sehingga x = 7",
+    "x² − 2x = 49 − 14",
+    "Hasil: 35"
+   ],
+   "trap": "Berhenti di x kuadrat dan memilih empat puluh sembilan.",
+   "trick": "Baca lagi yang ditanyakan sebelum memilih."
+  },
+  {
+   "materi": "Kecukupan Data",
+   "q": "Berapa nilai x?  (1) x² = 16   (2) x < 0",
+   "options": [
+    "(1) saja cukup, (2) saja tidak",
+    "(2) saja cukup, (1) saja tidak",
+    "(1) dan (2) bersama cukup, sendiri-sendiri tidak",
+    "Masing-masing pernyataan saja cukup",
+    "(1) dan (2) tetap tidak cukup"
+   ],
+   "answer": "C",
+   "steps": [
+    "(1): x = 4 atau −4, belum pasti",
+    "(2): x negatif, banyak kemungkinan",
+    "Gabungan: x = −4"
+   ],
+   "trap": "Lupa bahwa kuadrat punya akar negatif.",
+   "trick": "Uji tiap pernyataan sendirian dulu, baru digabung."
+  },
+  {
+   "materi": "Diskon",
+   "q": "Harga Rp200.000 diberi diskon 25%, lalu diskon tambahan 10%. Harga yang dibayar ...",
+   "options": [
+    "Rp130.000",
+    "Rp140.000",
+    "Rp150.000",
+    "Rp135.000",
+    "Rp125.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "200.000 × 75% = 150.000",
+    "150.000 × 90% = 135.000"
+   ],
+   "trap": "Menjumlahkan diskon menjadi tiga puluh lima persen.",
+   "trick": "Kalikan sisa persennya, tujuh puluh lima persen kali sembilan puluh persen."
+  },
+  {
+   "materi": "Urutan",
+   "q": "Lima presentasi: Ani, Budi, Citra, Dina, Eko. Citra paling awal. Dina sebelum Eko, Eko sebelum Ani, dan Budi tepat setelah Ani. Urutan ke-4 adalah ...",
+   "options": [
+    "Budi",
+    "Citra",
+    "Ani",
+    "Dina",
+    "Eko"
+   ],
+   "answer": "C",
+   "steps": [
+    "Citra di urutan 1",
+    "Dina → Eko → Ani → Budi",
+    "Urutan: Citra, Dina, Eko, Ani, Budi"
+   ],
+   "trap": "Lupa menghitung Citra sehingga posisinya bergeser satu.",
+   "trick": "Gabungkan syarat menjadi satu rantai sebelum menghitung."
+  },
+  {
+   "materi": "Posisi Duduk",
+   "q": "K, L, M, N, O duduk sebaris. K di ujung kiri, M di tengah, N tepat di kanan M, dan O bukan di ujung kanan. Siapa di ujung kanan?",
+   "options": [
+    "K",
+    "M",
+    "N",
+    "O",
+    "L"
+   ],
+   "answer": "E",
+   "steps": [
+    "K = kursi 1, M = kursi 3, N = kursi 4",
+    "O tidak boleh kursi 5, maka O = 2",
+    "L = kursi 5"
+   ],
+   "trap": "Membaca kanan dan kiri terbalik dari sudut pandang pembaca.",
+   "trick": "Isi dulu posisi yang sudah pasti."
+  },
+  {
+   "materi": "Penjadwalan",
+   "q": "Sesi P, Q, R, S, T dijadwalkan Senin–Jumat, satu per hari. Q hari Rabu, S hari Jumat, dan P tepat sehari sebelum R. T dijadwalkan hari ...",
+   "options": [
+    "Senin",
+    "Selasa",
+    "Kamis",
+    "Rabu",
+    "Jumat"
+   ],
+   "answer": "C",
+   "steps": [
+    "Rabu = Q, Jumat = S",
+    "P dan R berurutan: Senin, Selasa",
+    "T = Kamis"
+   ],
+   "trap": "Menaruh P di Kamis, padahal Jumat sudah dipakai S.",
+   "trick": "Cari pasangan berurutan, ruangnya paling terbatas."
+  },
+  {
+   "materi": "Logika Berantai",
+   "q": "Jika hujan, acara dipindah. Jika acara dipindah, konsumsi diantar ke aula. Ternyata konsumsi tidak diantar ke aula. Maka ...",
+   "options": [
+    "Hari itu hujan",
+    "Acara tetap dipindah",
+    "Konsumsi dibatalkan",
+    "Tidak dapat disimpulkan",
+    "Hari itu tidak hujan"
+   ],
+   "answer": "E",
+   "steps": [
+    "Hujan → dipindah → diantar ke aula",
+    "Tidak diantar → tidak dipindah",
+    "Tidak dipindah → tidak hujan"
+   ],
+   "trap": "Memilih tidak dapat disimpulkan karena premisnya terasa panjang.",
+   "trick": "Sambung rantainya, lalu ingkari dari ujung ke pangkal."
+  },
+  {
+   "materi": "Analisis Data",
+   "q": "Jumlah pendaftar: 2024 = 400, 2025 = 500, 2026 = 650. Persentase kenaikan 2025 ke 2026 adalah ...",
+   "options": [
+    "30%",
+    "25%",
+    "15%",
+    "23%",
+    "50%"
+   ],
+   "answer": "A",
+   "steps": [
+    "Kenaikan: 650 − 500 = 150",
+    "150 : 500 = 30%"
+   ],
+   "trap": "Membagi dengan angka akhir, sehingga mendapat sekitar dua puluh tiga persen.",
+   "trick": "Selisih dibagi angka lama."
+  },
+  {
+   "materi": "Himpunan",
+   "q": "Dari 40 mahasiswa, 25 ikut kelas Inggris, 18 ikut kelas Jepang, dan 8 ikut keduanya. Yang tidak ikut keduanya ...",
+   "options": [
+    "3 orang",
+    "5 orang",
+    "7 orang",
+    "8 orang",
+    "13 orang"
+   ],
+   "answer": "B",
+   "steps": [
+    "Ikut minimal satu: 25 + 18 − 8 = 35",
+    "Tidak ikut: 40 − 35 = 5"
+   ],
+   "trap": "Lupa mengurangi irisan sehingga hitungannya melebihi jumlah mahasiswa.",
+   "trick": "Gambar dua lingkaran dan isi irisannya dulu."
+  },
+  {
+   "materi": "Kombinasi",
+   "q": "Dari 5 kandidat akan dipilih 2 delegasi tanpa jabatan khusus. Banyak pilihan yang mungkin ...",
+   "options": [
+    "20",
+    "25",
+    "7",
+    "10",
+    "15"
+   ],
+   "answer": "D",
+   "steps": [
+    "Urutan tidak penting: kombinasi",
+    "C(5,2) = (5 × 4) : 2 = 10"
+   ],
+   "trap": "Menghitung dua puluh karena menganggap urutan penting.",
+   "trick": "Ada jabatan berarti urutan penting. Tanpa jabatan, bagi dua."
+  },
+  {
+   "materi": "Peluang",
+   "q": "Kotak berisi 3 bola merah dan 5 bola putih. Diambil 2 bola sekaligus. Peluang keduanya merah ...",
+   "options": [
+    "9/64",
+    "3/8",
+    "1/4",
+    "3/32",
+    "3/28"
+   ],
+   "answer": "E",
+   "steps": [
+    "Pertama merah: 3/8",
+    "Berikutnya merah: 2/7",
+    "3/8 × 2/7 = 3/28"
+   ],
+   "trap": "Mengalikan tiga per delapan dua kali, seolah bolanya dikembalikan.",
+   "trick": "Diambil sekaligus berarti tanpa pengembalian."
+  },
+  {
+   "materi": "Logika Kebenaran",
+   "q": "Satu dari Andi, Bela, Cici menjatuhkan vas. Andi: \"Bukan saya.\" Bela: \"Andi pelakunya.\" Cici: \"Bukan saya.\" Hanya satu yang jujur. Pelakunya ...",
+   "options": [
+    "Andi",
+    "Cici",
+    "Bela",
+    "Andi dan Bela",
+    "Tidak dapat ditentukan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Jika Andi pelaku: 2 jujur (gugur)",
+    "Jika Bela pelaku: 2 jujur (gugur)",
+    "Jika Cici pelaku: hanya Andi jujur"
+   ],
+   "trap": "Langsung percaya pada tuduhan Bela.",
+   "trick": "Andaikan setiap orang sebagai pelaku, lalu hitung berapa yang jujur."
+  },
+  {
+   "materi": "Seleksi Kriteria",
+   "q": "Syarat: IPK minimal 3,00; usia maksimal 35; skor bahasa minimal 500. Data (IPK, usia, skor): Ayu 3,40/36/550; Bima 2,95/30/600; Caca 3,10/34/510; Deni 3,80/29/480; Eka 3,00/35/490. Yang lolos ...",
+   "options": [
+    "Caca",
+    "Ayu",
+    "Bima",
+    "Deni",
+    "Eka"
+   ],
+   "answer": "A",
+   "steps": [
+    "Ayu gugur di usia; Bima di IPK",
+    "Deni dan Eka gugur di skor bahasa",
+    "Hanya Caca memenuhi ketiganya"
+   ],
+   "trap": "Terpikat angka tinggi, misalnya indeks prestasi Deni, padahal satu syarat gagal.",
+   "trick": "Coret kandidat begitu satu syarat tidak terpenuhi."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Bekal Menuju SBS",
+   "items": [
+    "Siapkan berkas dan LoA lebih awal",
+    "Latih kecepatan dengan batas waktu per subtes",
+    "Ikuti simulasi resmi",
+    "Pastikan perangkat dan internet siap"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Lengkap",
+  "sub": "Soal + pembahasan untuk persiapan seleksi",
+  "foot": "Mulai latihan sebelum jadwal SBS tiba"
+ },
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}

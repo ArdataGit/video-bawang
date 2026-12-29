@@ -1,0 +1,47 @@
+Bacakan dengan gaya mentor beasiswa yang ramah, santai, kalem dan smooth, seperti ngobrol, tidak kaku. Tempo sedang, angka dan singkatan dibaca jelas. Beri jeda singkat di setiap pergantian paragraf. Baca setiap paragraf satu kali saja.
+
+Kita masuk bagian akhir, pemecahan masalah.
+
+Soal kedua puluh satu, tentang urutan. Lima presentasi: Ani, Budi, Citra, Dina, Eko. Citra paling awal. Dina sebelum Eko, Eko sebelum Ani, dan Budi tepat setelah Ani. Urutan keempat adalah. A, Budi. B, Citra. C, Ani. D, Dina. E, Eko.
+
+Jawabannya C, Ani. Citra sudah pasti di urutan awal. Sisanya membentuk rantai, Dina, lalu Eko, lalu Ani, dan Budi menempel tepat setelah Ani. Jadi urutan keempat ditempati Ani. Jebakannya begini. Lupa menghitung Citra sehingga posisinya bergeser satu. Triknya, gabungkan syarat menjadi satu rantai sebelum menghitung.
+
+Soal kedua puluh dua, tentang posisi duduk. K, L, M, N, O duduk sebaris. K di ujung kiri, M di tengah, N tepat di kanan M, dan O bukan di ujung kanan. Siapa di ujung kanan? A, K. B, M. C, N. D, O. E, L.
+
+Jawabannya E, L. Gambar lima kursi. K di kursi satu, M di kursi tiga, dan N di kursi empat. Tersisa kursi dua dan lima untuk L dan O. Karena O bukan di ujung kanan, ujung kanan milik L. Jebakannya begini. Membaca kanan dan kiri terbalik dari sudut pandang pembaca. Triknya, isi dulu posisi yang sudah pasti.
+
+Soal kedua puluh tiga, tentang penjadwalan. Sesi P, Q, R, S, T dijadwalkan Senin sampai Jumat, satu per hari. Q hari Rabu, S hari Jumat, dan P tepat sehari sebelum R. T dijadwalkan hari. A, Senin. B, Selasa. C, Kamis. D, Rabu. E, Jumat.
+
+Jawabannya C, Kamis. Rabu dan Jumat sudah terisi. Hari yang tersisa Senin, Selasa, dan Kamis. P dan R harus berurutan, jadi hanya bisa di Senin dan Selasa. Maka T jatuh pada hari Kamis. Jebakannya begini. Menaruh P di Kamis, padahal Jumat sudah dipakai S. Triknya, cari pasangan berurutan, ruangnya paling terbatas.
+
+Soal kedua puluh empat, tentang logika berantai. Jika hujan, acara dipindah. Jika acara dipindah, konsumsi diantar ke aula. Ternyata konsumsi tidak diantar ke aula. Maka. A, Hari itu hujan. B, Acara tetap dipindah. C, Konsumsi dibatalkan. D, Tidak dapat disimpulkan. E, Hari itu tidak hujan.
+
+Jawabannya E, Hari itu tidak hujan. Rangkai menjadi satu, hujan menyebabkan dipindah, dan dipindah menyebabkan konsumsi diantar. Karena ujungnya tidak terjadi, kita mundur. Acara tidak dipindah, dan artinya tidak hujan. Jebakannya begini. Memilih tidak dapat disimpulkan karena premisnya terasa panjang. Triknya, sambung rantainya, lalu ingkari dari ujung ke pangkal.
+
+Soal kedua puluh lima, tentang analisis data. Jumlah pendaftar: dua ribu dua puluh empat sama dengan empat ratus, dua ribu dua puluh lima sama dengan lima ratus, dua ribu dua puluh enam sama dengan enam ratus lima puluh. Persentase kenaikan dua ribu dua puluh lima ke dua ribu dua puluh enam adalah. A, tiga puluh persen. B, dua puluh lima persen. C, lima belas persen. D, dua puluh tiga persen. E, lima puluh persen.
+
+Jawabannya A, tiga puluh persen. Kenaikannya seratus lima puluh orang. Pembaginya adalah tahun awal pembanding, yaitu lima ratus. Seratus lima puluh per lima ratus sama dengan tiga puluh persen. Jebakannya begini. Membagi dengan angka akhir, sehingga mendapat sekitar dua puluh tiga persen. Triknya, selisih dibagi angka lama.
+
+Soal kedua puluh enam, tentang himpunan. Dari empat puluh mahasiswa, dua puluh lima ikut kelas Inggris, delapan belas ikut kelas Jepang, dan delapan ikut keduanya. Yang tidak ikut keduanya. A, tiga orang. B, lima orang. C, tujuh orang. D, delapan orang. E, tiga belas orang.
+
+Jawabannya B, lima orang. Yang ikut minimal satu kelas adalah dua puluh lima ditambah delapan belas, dikurangi delapan yang terhitung dua kali. Hasilnya tiga puluh lima. Sisanya lima orang tidak ikut kelas mana pun. Jebakannya begini. Lupa mengurangi irisan sehingga hitungannya melebihi jumlah mahasiswa. Triknya, gambar dua lingkaran dan isi irisannya dulu.
+
+Soal kedua puluh tujuh, tentang kombinasi. Dari lima kandidat akan dipilih dua delegasi tanpa jabatan khusus. Banyak pilihan yang mungkin. A, dua puluh. B, dua puluh lima. C, tujuh. D, sepuluh. E, lima belas.
+
+Jawabannya D, sepuluh. Karena delegasinya tanpa jabatan, pasangan A dan B sama dengan B dan A. Jadi lima dikali empat, lalu dibagi dua, hasilnya sepuluh. Jebakannya begini. Menghitung dua puluh karena menganggap urutan penting. Triknya, ada jabatan berarti urutan penting. Tanpa jabatan, bagi dua.
+
+Soal kedua puluh delapan, tentang peluang. Kotak berisi tiga bola merah dan lima bola putih. Diambil dua bola sekaligus. Peluang keduanya merah. A, sembilan per enam puluh empat. B, tiga per delapan. C, seperempat. D, tiga per tiga puluh dua. E, tiga per dua puluh delapan.
+
+Jawabannya E, tiga per dua puluh delapan. Peluang bola awal merah tiga per delapan. Setelah satu merah terambil, tinggal dua merah dari tujuh bola. Tiga per delapan dikali dua per tujuh sama dengan tiga per dua puluh delapan. Jebakannya begini. Mengalikan tiga per delapan dua kali, seolah bolanya dikembalikan. Triknya, diambil sekaligus berarti tanpa pengembalian.
+
+Soal kedua puluh sembilan, tentang logika kebenaran. Satu dari Andi, Bela, Cici menjatuhkan vas. Andi: "Bukan saya." Bela: "Andi pelakunya." Cici: "Bukan saya." Hanya satu yang jujur. Pelakunya. A, Andi. B, Cici. C, Bela. D, Andi dan Bela. E, Tidak dapat ditentukan.
+
+Jawabannya B, Cici. Kita uji satu per satu. Kalau Andi pelakunya, Bela dan Cici jujur, jadi dua orang. Kalau Bela pelakunya, Andi dan Cici jujur, juga dua orang. Kalau Cici pelakunya, hanya Andi yang jujur. Itu yang sesuai. Jebakannya begini. Langsung percaya pada tuduhan Bela. Triknya, andaikan setiap orang sebagai pelaku, lalu hitung berapa yang jujur.
+
+Soal ketiga puluh, tentang seleksi kriteria. Syarat: I Pe Ka minimal tiga; usia maksimal tiga puluh lima; skor bahasa minimal lima ratus. Data (I Pe Ka, usia, skor): Ayu tiga koma empat, tiga puluh enam, lima ratus lima puluh; Bima dua koma sembilan puluh lima, tiga puluh, enam ratus; Caca tiga koma satu, tiga puluh empat, lima ratus sepuluh; Deni tiga koma delapan, dua puluh sembilan, empat ratus delapan puluh; Eka tiga, tiga puluh lima, empat ratus sembilan puluh. Yang lolos. A, Caca. B, Ayu. C, Bima. D, Deni. E, Eka.
+
+Jawabannya A, Caca. Periksa per syarat. Ayu gugur karena usianya tiga puluh enam. Bima gugur karena indeks prestasinya di bawah tiga. Deni dan Eka gugur karena skor bahasanya di bawah lima ratus. Tersisa Caca. Jebakannya begini. Terpikat angka tinggi, misalnya indeks prestasi Deni, padahal satu syarat gagal. Triknya, coret kandidat begitu satu syarat tidak terpenuhi.
+
+Itu tadi tiga puluh soal latihan beserta pembahasannya. Sebagai bekal, siapkan berkas dan El O A sejak sekarang. Latih kecepatan dengan memasang waktu, karena tiap subtes punya batas sendiri. Ikuti simulasi resmi agar tidak kaget dengan aplikasinya, dan pastikan perangkat serta internet Anda siap.
+
+Kalau Anda ingin latihan soal lengkap dengan pembahasannya, silakan buka u te be ka titik or titik id. Semoga persiapannya lancar, dan sampai jumpa di kampus impian.

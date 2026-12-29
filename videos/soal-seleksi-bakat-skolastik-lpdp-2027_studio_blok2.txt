@@ -1,0 +1,43 @@
+Bacakan dengan gaya mentor beasiswa yang ramah, santai, kalem dan smooth, seperti ngobrol, tidak kaku. Tempo sedang, angka dan singkatan dibaca jelas. Beri jeda singkat di setiap pergantian paragraf. Baca setiap paragraf satu kali saja.
+
+Sekarang pindah ke penalaran kuantitatif. Siapkan kertas coretan.
+
+Soal kesebelas, tentang deret. tiga, enam, sebelas, delapan belas, dua puluh tujuh, titik titik. Suku berikutnya adalah. A, tiga puluh delapan. B, tiga puluh enam. C, tiga puluh tujuh. D, tiga puluh sembilan. E, empat puluh.
+
+Jawabannya A, tiga puluh delapan. Lihat selisih antarsuku, yaitu tiga, lima, tujuh, sembilan. Selisihnya bilangan ganjil berurutan, jadi berikutnya sebelas. Dua puluh tujuh ditambah sebelas sama dengan tiga puluh delapan. Jebakannya begini. Mengulang selisih sembilan sehingga memilih tiga puluh enam. Triknya, kalau deret naik pelan, periksa selisih tingkat satu dulu.
+
+Soal kedua belas, tentang deret. dua, dua puluh, empat, tujuh belas, delapan, empat belas, titik titik. Suku berikutnya adalah. A, sebelas. B, dua belas. C, sepuluh. D, delapan belas. E, enam belas.
+
+Jawabannya E, enam belas. Ini dua deret yang berselang-seling. Deret di posisi ganjil, dua, empat, delapan, selalu dikali dua. Deret di posisi genap, dua puluh, tujuh belas, empat belas, selalu dikurangi tiga. Yang ditanya posisi ketujuh, jadi delapan dikali dua. Jebakannya begini. Langsung meneruskan empat belas dikurangi tiga, padahal giliran deret yang lain. Triknya, angka naik turun bergantian hampir selalu dua deret.
+
+Soal ketiga belas, tentang persentase. Harga naik dua puluh persen lalu turun dua puluh persen. Dibanding harga awal, harga akhir. A, Tetap. B, Naik empat persen. C, Turun dua persen. D, Turun empat persen. E, Naik dua persen.
+
+Jawabannya D, Turun empat persen. Misalkan harga awal seratus. Naik dua puluh persen menjadi seratus dua puluh. Turun dua puluh persen dihitung dari seratus dua puluh, yaitu dua puluh empat. Hasilnya sembilan puluh enam, artinya turun empat persen. Jebakannya begini. Menganggap naik dan turun dengan persen sama akan saling menghapus. Triknya, selalu mulai dari angka seratus.
+
+Soal keempat belas, tentang rata-rata. Rata-rata nilai lima orang adalah tujuh puluh dua. Setelah satu orang bergabung, rata-ratanya tujuh puluh lima. Nilai orang baru itu. A, tujuh puluh delapan. B, delapan puluh satu. C, sembilan puluh. D, delapan puluh tujuh. E, sembilan puluh tiga.
+
+Jawabannya C, sembilan puluh. Total nilai awal adalah lima dikali tujuh puluh dua, yaitu tiga ratus enam puluh. Total setelah bergabung enam dikali tujuh puluh lima, yaitu empat ratus lima puluh. Selisihnya sembilan puluh. Jebakannya begini. Menambahkan selisih rata-rata saja, tujuh puluh lima ditambah tiga, menjadi tujuh puluh delapan. Triknya, nilai baru sama dengan rata-rata baru ditambah lima kali kenaikannya.
+
+Soal kelima belas, tentang perbandingan. Perbandingan peserta laki-laki dan perempuan tiga banding lima. Jika total empat puluh delapan orang, selisih keduanya. A, enam. B, delapan belas. C, tiga puluh. D, dua belas. E, enam belas.
+
+Jawabannya D, dua belas. Jumlah bagiannya delapan, jadi satu bagian bernilai enam orang. Selisih laki-laki dan perempuan adalah dua bagian, yaitu dua belas orang. Jebakannya begini. Berhenti di satu bagian, lalu menjawab enam. Triknya, hitung langsung selisih bagiannya, tidak perlu cari jumlah masing-masing.
+
+Soal keenam belas, tentang pekerjaan. Andi menyelesaikan tugas dalam enam jam, Budi dalam dua belas jam. Jika bekerja bersama, waktunya. A, sembilan jam. B, empat jam. C, tiga jam. D, delapan jam. E, lima jam.
+
+Jawabannya B, empat jam. Dalam satu jam, Andi mengerjakan seperenam tugas dan Budi seperdua belas. Kalau digabung menjadi seperempat tugas per jam, sehingga selesai dalam empat jam. Jebakannya begini. Merata-ratakan enam dan dua belas menjadi sembilan jam. Triknya, waktu bersama pasti lebih cepat daripada yang tercepat. Pakai kali dibagi tambah.
+
+Soal ketujuh belas, tentang kecepatan. Perjalanan pergi enam puluh kilometer per jam, pulang lewat rute sama empat puluh kilometer per jam. Kecepatan rata-ratanya. A, lima puluh kilometer per jam. B, lima puluh dua kilometer per jam. C, empat puluh lima kilometer per jam. D, empat puluh delapan kilometer per jam. E, lima puluh lima kilometer per jam.
+
+Jawabannya D, empat puluh delapan kilometer per jam. Misalkan jarak sekali jalan seratus dua puluh kilometer. Pergi butuh dua jam, pulang tiga jam. Total dua ratus empat puluh kilometer dalam lima jam, yaitu empat puluh delapan kilometer per jam. Jebakannya begini. Menjumlah enam puluh dan empat puluh lalu dibagi dua. Triknya, jarak sama, hasilnya dua kali a kali b dibagi a tambah b.
+
+Soal kedelapan belas, tentang aljabar. Jika tiga x ditambah lima sama dengan dua puluh enam, maka nilai x kuadrat dikurangi dua x adalah. A, empat puluh sembilan. B, tiga puluh lima. C, empat puluh dua. D, dua puluh satu. E, enam puluh tiga.
+
+Jawabannya B, tiga puluh lima. Dari tiga x tambah lima sama dengan dua puluh enam, diperoleh x sama dengan tujuh. Lalu tujuh kuadrat adalah empat puluh sembilan, dikurangi dua kali tujuh, hasilnya tiga puluh lima. Jebakannya begini. Berhenti di x kuadrat dan memilih empat puluh sembilan. Triknya, baca lagi yang ditanyakan sebelum memilih.
+
+Soal kesembilan belas, tentang kecukupan data. Berapa nilai x? Pernyataan satu, x kuadrat sama dengan enam belas. Pernyataan dua, x lebih kecil dari nol. A, pernyataan satu saja cukup, pernyataan dua saja tidak. B, pernyataan dua saja cukup, pernyataan satu saja tidak. C, pernyataan satu dan pernyataan dua bersama cukup, sendiri-sendiri tidak. D, Masing-masing pernyataan saja cukup. E, pernyataan satu dan pernyataan dua tetap tidak cukup.
+
+Jawabannya C, pernyataan satu dan pernyataan dua bersama cukup, sendiri-sendiri tidak. Dari pernyataan satu saja, x bisa empat atau negatif empat. Dari pernyataan dua saja, x bisa bilangan negatif apa pun. Begitu digabung, hanya negatif empat yang memenuhi. Jebakannya begini. Lupa bahwa kuadrat punya akar negatif. Triknya, uji tiap pernyataan sendirian dulu, baru digabung.
+
+Soal kedua puluh, tentang diskon. Harga dua ratus ribu rupiah diberi diskon dua puluh lima persen, lalu diskon tambahan sepuluh persen. Harga yang dibayar. A, seratus tiga puluh ribu rupiah. B, seratus empat puluh ribu rupiah. C, seratus lima puluh ribu rupiah. D, seratus tiga puluh lima ribu rupiah. E, seratus dua puluh lima ribu rupiah.
+
+Jawabannya D, seratus tiga puluh lima ribu rupiah. Setelah diskon dua puluh lima persen, harga menjadi seratus lima puluh ribu rupiah. Diskon tambahan sepuluh persen dihitung dari harga itu, yaitu lima belas ribu. Jadi yang dibayar seratus tiga puluh lima ribu rupiah. Jebakannya begini. Menjumlahkan diskon menjadi tiga puluh lima persen. Triknya, kalikan sisa persennya, tujuh puluh lima persen kali sembilan puluh persen.
