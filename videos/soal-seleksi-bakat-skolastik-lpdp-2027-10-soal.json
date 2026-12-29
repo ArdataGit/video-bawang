@@ -1,0 +1,293 @@
+{
+ "slug": "soal-seleksi-bakat-skolastik-lpdp-2027-10-soal",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "SBS LPDP 2027 • Tahap 1",
+ "format": "youtube-16x9",
+ "title": "10 Soal Seleksi Bakat Skolastik (SBS) LPDP 2027 Tahap 1 + Pembahasan",
+ "sources": [
+  "Buku Panduan Pelaksanaan SBS LPDP 27 April 2026 (dikutip misipns.com/lpdp, ruangtes.id/tbs-lpdp)",
+  "Jadwal LPDP Tahap 1 2026 (fortuneidn.com, dealls.com)",
+  "journalarta.com 25 Des 2026: jadwal 2027 belum diumumkan"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "LPDP 2027 • TAHAP 1",
+   "big": "Tes Bakat Skolastik tinggal hitungan bulan. Sudah siap?",
+   "small": "Pola 3 tahun terakhir: pendaftaran tahap 1 dibuka bulan Januari."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "SELEKSI BAKAT SKOLASTIK",
+   "big": "10 Soal SBS LPDP 2027 + Pembahasan",
+   "small": "Penalaran Verbal • Penalaran Kuantitatif • Pemecahan Masalah"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Jadwal",
+   "items": [
+    "LPDP 2027: belum diumumkan resmi",
+    "Patokan tahap 1 2026: 22 Januari – 23 Februari",
+    "Tahap 1 2024 dan 2025 juga dibuka bulan Januari",
+    "Pantau lpdp.kemenkeu.go.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "flow",
+   "num": "02",
+   "head": "Tahapan Seleksi",
+   "items": [
+    "Administrasi",
+    "Sanggah",
+    "Simulasi & SBS",
+    "Substansi",
+    "Pengumuman"
+   ],
+   "notes": [
+    "STEM Industri Strategis & SHARE: pemilik LoA Unconditional yang sesuai tidak ikut SBS",
+    "Cek aturan program yang Anda pilih"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Format SBS (Panduan 2026)",
+   "items": [
+    "Penalaran Verbal: 23 soal, 30 menit",
+    "Penalaran Kuantitatif: 25 soal, 40 menit",
+    "Pemecahan Masalah: 12 soal, 20 menit",
+    "Total: 60 soal, 90 menit"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal latihan, bukan soal resmi LPDP. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Silogisme",
+   "q": "Semua peneliti menguasai metodologi. Sebagian dosen adalah peneliti. Simpulan yang sah adalah ...",
+   "options": [
+    "Semua dosen menguasai metodologi",
+    "Semua yang menguasai metodologi adalah dosen",
+    "Sebagian peneliti tidak menguasai metodologi",
+    "Sebagian dosen menguasai metodologi",
+    "Tidak ada dosen yang menguasai metodologi"
+   ],
+   "answer": "D",
+   "steps": [
+    "Premis khusus: sebagian dosen",
+    "Maka simpulan juga khusus: sebagian"
+   ],
+   "trap": "Kata semua dosen terlihat meyakinkan, padahal premisnya hanya sebagian.",
+   "trick": "Ada premis sebagian, simpulannya juga sebagian."
+  },
+  {
+   "materi": "Wacana",
+   "q": "Akses internet yang meluas tidak otomatis menaikkan mutu belajar. Tanpa guru terlatih dan materi yang sesuai, gawai lebih sering menjadi alat hiburan. Gagasan utamanya ...",
+   "options": [
+    "Internet perlu disertai kesiapan guru dan materi",
+    "Gawai sebaiknya dilarang di sekolah",
+    "Internet menurunkan mutu belajar",
+    "Guru tidak memerlukan pelatihan",
+    "Hiburan adalah fungsi utama internet"
+   ],
+   "answer": "A",
+   "steps": [
+    "Kalimat utama di awal paragraf",
+    "Kalimat kedua menjelaskan syaratnya"
+   ],
+   "trap": "\"Tidak otomatis menaikkan\" dibaca sebagai \"pasti menurunkan\".",
+   "trick": "Cari yang tidak lebih sempit dan tidak lebih luas dari teks."
+  },
+  {
+   "materi": "Asumsi",
+   "q": "Pemerintah kota menambah jalur sepeda agar kemacetan berkurang. Asumsi yang mendasarinya adalah ...",
+   "options": [
+    "Semua warga sudah memiliki sepeda",
+    "Kemacetan hanya disebabkan oleh sepeda",
+    "Sebagian pengendara bermotor mau beralih ke sepeda",
+    "Jalur sepeda lebih murah daripada jalan tol",
+    "Tidak ada cara lain mengurangi kemacetan"
+   ],
+   "answer": "C",
+   "steps": [
+    "Cari jembatan antara tindakan dan tujuan",
+    "Tanpa peralihan, kemacetan tidak berkurang"
+   ],
+   "trap": "Kata semua dan hanya membuat pernyataan jauh lebih kuat dari yang dibutuhkan.",
+   "trick": "Ingkari pilihannya. Kalau rencananya jadi gagal, itulah asumsinya."
+  },
+  {
+   "materi": "Deret",
+   "q": "2, 20, 4, 17, 8, 14, ... Suku berikutnya adalah ...",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "18",
+    "16"
+   ],
+   "answer": "E",
+   "steps": [
+    "Suku ganjil: 2, 4, 8, ... (dikali 2)",
+    "Suku genap: 20, 17, 14 (dikurangi 3)",
+    "Suku ke-7 ikut pola ganjil: 16"
+   ],
+   "trap": "Angka 11 muncul kalau meneruskan deret yang salah.",
+   "trick": "Tandai angka bergantian, lalu baca tiap kelompok sendiri."
+  },
+  {
+   "materi": "Persentase",
+   "q": "Harga naik 20% lalu turun 20%. Dibanding harga awal, harga akhir ...",
+   "options": [
+    "Tetap",
+    "Naik 4%",
+    "Turun 2%",
+    "Turun 4%",
+    "Naik 2%"
+   ],
+   "answer": "D",
+   "steps": [
+    "Misal harga awal 100",
+    "Naik 20% menjadi 120",
+    "Turun 20% dari 120 menjadi 96"
+   ],
+   "trap": "Menganggap naik dan turun dengan persen sama akan saling menghapus.",
+   "trick": "Naik lalu turun x%: hasilnya turun x² : 100 persen."
+  },
+  {
+   "materi": "Kecepatan",
+   "q": "Perjalanan pergi 60 km/jam, pulang lewat rute sama 40 km/jam. Kecepatan rata-ratanya ...",
+   "options": [
+    "48 km/jam",
+    "50 km/jam",
+    "52 km/jam",
+    "45 km/jam",
+    "55 km/jam"
+   ],
+   "answer": "A",
+   "steps": [
+    "Misal jarak sekali jalan 120 km",
+    "Waktu: 2 jam + 3 jam = 5 jam",
+    "240 : 5 = 48 km/jam"
+   ],
+   "trap": "50 terlihat wajar karena di tengah. Justru itu umpannya.",
+   "trick": "Jarak sama: 2ab : (a + b)."
+  },
+  {
+   "materi": "Kecukupan Data",
+   "q": "Berapa nilai x?  (1) x² = 16   (2) x < 0",
+   "options": [
+    "(1) saja cukup, (2) saja tidak",
+    "(2) saja cukup, (1) saja tidak",
+    "(1) dan (2) bersama cukup, sendiri-sendiri tidak",
+    "Masing-masing pernyataan saja cukup",
+    "(1) dan (2) tetap tidak cukup"
+   ],
+   "answer": "C",
+   "steps": [
+    "(1): x = 4 atau −4, belum pasti",
+    "(2): x negatif, banyak kemungkinan",
+    "Gabungan: x = −4"
+   ],
+   "trap": "Lupa bahwa kuadrat punya akar negatif.",
+   "trick": "Cukup = hasilnya tunggal. Uji (1), uji (2), baru gabungkan."
+  },
+  {
+   "materi": "Posisi Duduk",
+   "q": "K, L, M, N, O duduk sebaris. K di ujung kiri, M di tengah, N tepat di kanan M, dan O bukan di ujung kanan. Siapa di ujung kanan?",
+   "options": [
+    "K",
+    "M",
+    "N",
+    "O",
+    "L"
+   ],
+   "answer": "E",
+   "steps": [
+    "K = kursi 1, M = kursi 3, N = kursi 4",
+    "O tidak boleh kursi 5, maka O = 2",
+    "L = kursi 5"
+   ],
+   "trap": "Syarat \"bukan\" sering terlewat karena dibaca sekilas.",
+   "trick": "Kerjakan syarat pasti dulu, syarat larangan belakangan."
+  },
+  {
+   "materi": "Peluang",
+   "q": "Kotak berisi 3 bola merah dan 5 bola putih. Diambil 2 bola sekaligus. Peluang keduanya merah ...",
+   "options": [
+    "9/64",
+    "3/28",
+    "3/8",
+    "1/4",
+    "3/32"
+   ],
+   "answer": "B",
+   "steps": [
+    "Pertama merah: 3/8",
+    "Berikutnya merah: 2/7",
+    "3/8 × 2/7 = 3/28"
+   ],
+   "trap": "Mengalikan tiga per delapan dua kali, seolah bolanya dikembalikan.",
+   "trick": "Diambil sekaligus berarti tanpa pengembalian."
+  },
+  {
+   "materi": "Logika Kebenaran",
+   "q": "Satu dari Andi, Bela, Cici menjatuhkan vas. Andi: \"Bukan saya.\" Bela: \"Andi pelakunya.\" Cici: \"Bukan saya.\" Hanya satu yang jujur. Pelakunya ...",
+   "options": [
+    "Andi",
+    "Cici",
+    "Bela",
+    "Andi dan Bela",
+    "Tidak dapat ditentukan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Jika Andi pelaku: 2 jujur (gugur)",
+    "Jika Bela pelaku: 2 jujur (gugur)",
+    "Jika Cici pelaku: hanya Andi jujur"
+   ],
+   "trap": "Langsung percaya pada tuduhan Bela.",
+   "trick": "Cari dua pernyataan berlawanan. Si jujur ada di antaranya."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Bekal Menuju SBS",
+   "items": [
+    "Siapkan berkas dan LoA lebih awal",
+    "Latih kecepatan dengan batas waktu per subtes",
+    "Ikuti simulasi resmi",
+    "Pastikan perangkat dan internet siap"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Lengkap",
+  "sub": "Soal + pembahasan untuk persiapan seleksi",
+  "foot": "Mulai latihan sebelum jadwal SBS tiba"
+ },
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}
