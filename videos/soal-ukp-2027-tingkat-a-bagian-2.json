@@ -1,0 +1,309 @@
+{
+ "slug": "soal-ukp-2027-tingkat-a-bagian-2",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "UKP 2027 • Tingkat A",
+ "format": "youtube-16x9",
+ "title": "10 Soal UKP 2027 Tingkat A (Pengganti USKP) + Pembahasan Bagian 2",
+ "hook": "USKP berganti menjadi UKP.",
+ "sources": [
+  "PENG-16/KP3SKP/X/2026: USKP Periode III/2026 periode terakhir masa transisi",
+  "PMK 55/2026: UKP oleh BPPK, SKK 3 tahun",
+  "PENG-01/KP3SKP/II/2026: jadwal USKP I/2026",
+  "PENG-13/PP/2026: UKP periode 33-40",
+  "PP 55/2022 jo. PP 20/2026 (UMKM)",
+  "PMK 131/2024 (DPP 11/12)",
+  "PMK 168/2023 (PPh 21)",
+  "UU KUP Ps 8, 13; UU PPSP Ps 12; UU PPN Ps 9(8)"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "CALON KONSULTAN PAJAK",
+   "big": "Pendaftaran cuma dibuka 4 hari. Di 2027, ujiannya berganti.",
+   "small": "Dari USKP menjadi UKP. Waktunya mulai latihan!"
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "PENGGANTI USKP",
+   "big": "Soal UKP 2027 Tingkat A Bagian 2",
+   "small": "Perubahan USKP • Jadwal • Kisi-kisi • 10 soal hitungan & kasus"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Dari USKP ke UKP",
+   "items": [
+    "Lulus UKP",
+    "Dapat SKK",
+    "Ujian profesi",
+    "Izin konsultan pajak"
+   ],
+   "notes": [
+    "USKP terakhir: Oktober 2026 (PENG-16/KP3SKP/X/2026)",
+    "UKP diselenggarakan BPPK, dasar PMK 55/2026",
+    "Bebas pilih Tingkat A, B, atau C, tidak berjenjang",
+    "Sertifikat USKP lama: ajukan izin maks. 2 tahun sejak terbit"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Jadwal: Belajar dari Polanya",
+   "items": [
+    "USKP I/2026 Tingkat A: daftar 27 Feb - 2 Mar",
+    "USKP I/2026 Tingkat B: 3 - 4 Mar, Tingkat C: 5 - 6 Mar",
+    "Ujian USKP I/2026: 14 - 16 April",
+    "UKP terakhir 2026: daftar 4 - 8 Des, ujian 14 - 17 Des",
+    "Jadwal UKP 2027: tunggu pengumuman BPPK"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Kisi-kisi Tingkat A",
+   "items": [
+    "PPh Orang Pribadi",
+    "KUP, penagihan pajak, dan Pengadilan Pajak",
+    "PPh potong/pungut",
+    "PPN",
+    "Bea Meterai"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "Siapkan kertas hitung. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "PPh Orang Pribadi",
+   "q": "Seorang dokter (TK/0) membuka praktik sendiri dan memakai norma. Bruto 2026 Rp400 juta, norma 50%, PTKP Rp54 juta. Berapa PPh terutang setahun?",
+   "options": [
+    "Rp24.000.000",
+    "Rp15.900.000",
+    "Rp21.900.000",
+    "Rp55.500.000",
+    "Rp7.300.000"
+   ],
+   "answer": "B",
+   "steps": [
+    "Neto: 50% x 400 juta = 200 juta",
+    "PKP: 200 - 54 = 146 juta",
+    "5% x 60 juta = 3 juta",
+    "15% x 86 juta = 12,9 juta",
+    "PPh: Rp15,9 juta"
+   ],
+   "trap": "Lupa mengurangkan PTKP sehingga hasilnya Rp24 juta.",
+   "trick": "Urutannya: bruto, norma, PTKP, baru tarif."
+  },
+  {
+   "materi": "PPh Final UMKM",
+   "q": "Bu Sari (orang pribadi) punya toko dengan omzet 2026 Rp800 juta dan memakai PPh final 0,5%. Berapa PPh final setahun?",
+   "options": [
+    "Rp4.000.000",
+    "Rp2.500.000",
+    "Nihil",
+    "Rp1.500.000",
+    "Rp8.000.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "Omzet Rp500 juta pertama tidak dikenai PPh",
+    "Kena pajak: 800 - 500 = 300 juta",
+    "0,5% x 300 juta = Rp1,5 juta"
+   ],
+   "trap": "Mengalikan 0,5% ke seluruh omzet sehingga keluar Rp4 juta.",
+   "trick": "Orang pribadi: potong 500 juta dulu, baru 0,5%."
+  },
+  {
+   "materi": "PPh 21 Setahun",
+   "q": "Andi, pegawai tetap K/1, bergaji Rp10 juta sebulan sepanjang 2026 tanpa iuran pensiun dan bonus. Berapa PPh Pasal 21 setahun?",
+   "options": [
+    "Rp2.550.000",
+    "Rp2.850.000",
+    "Rp5.700.000",
+    "Rp3.000.000",
+    "Rp6.000.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "Bruto: 12 x 10 juta = 120 juta",
+    "Biaya jabatan 5% = 6 juta, neto 114 juta",
+    "PTKP K/1: 63 juta, PKP 51 juta",
+    "5% x 51 juta = Rp2,55 juta"
+   ],
+   "trap": "Lupa biaya jabatan sehingga hasilnya Rp2,85 juta.",
+   "trick": "Biaya jabatan 5%, mentok Rp6 juta setahun."
+  },
+  {
+   "materi": "KUP: Sanksi Bunga",
+   "q": "WP membetulkan sendiri SPT Tahunan, kurang bayar Rp10 juta. Pelunasan terlambat 2 bulan 5 hari. Misal tarif bunga 1% per bulan, berapa sanksinya?",
+   "options": [
+    "Rp100.000",
+    "Rp200.000",
+    "Rp300.000",
+    "Rp250.000",
+    "Rp480.000"
+   ],
+   "answer": "C",
+   "steps": [
+    "Bagian dari bulan dihitung penuh 1 bulan",
+    "2 bulan 5 hari = 3 bulan",
+    "1% x 3 x 10 juta = Rp300.000"
+   ],
+   "trap": "Membuang 5 hari terakhir dan hanya menghitung 2 bulan.",
+   "trick": "Lewat satu hari pun, hitung satu bulan penuh."
+  },
+  {
+   "materi": "KUP: Penetapan",
+   "q": "DJP menemukan PPh Badan tahun pajak 2022 kurang dibayar. Tahun buku sama dengan tahun kalender. Sampai kapan SKPKB dapat diterbitkan?",
+   "options": [
+    "31 Desember 2026",
+    "31 Maret 2027",
+    "30 April 2028",
+    "31 Desember 2032",
+    "31 Desember 2027"
+   ],
+   "answer": "E",
+   "steps": [
+    "Pasal 13 UU KUP: jangka waktu 5 tahun",
+    "Dihitung sejak berakhirnya tahun pajak",
+    "31 Desember 2022 + 5 tahun = 31 Desember 2027"
+   ],
+   "trap": "Menghitung 5 tahun dari batas lapor SPT, yaitu 30 April 2023.",
+   "trick": "Tahun pajak + 5, tutup di 31 Desember."
+  },
+  {
+   "materi": "Penagihan (PPSP)",
+   "q": "Surat Paksa sudah diberitahukan kepada penanggung pajak, tetapi utang belum dilunasi. Setelah berapa lama penyitaan dapat dilaksanakan?",
+   "options": [
+    "7 hari",
+    "2 x 24 jam",
+    "14 hari",
+    "21 hari",
+    "1 bulan"
+   ],
+   "answer": "B",
+   "steps": [
+    "Surat Teguran: 7 hari setelah jatuh tempo",
+    "Surat Paksa: 21 hari setelah Surat Teguran",
+    "Penyitaan: lewat 2 x 24 jam setelah Surat Paksa diberitahukan",
+    "Pengumuman lelang: 14 hari setelah penyitaan"
+   ],
+   "trap": "Angka 21 hari adalah jarak Surat Teguran ke Surat Paksa.",
+   "trick": "Deretnya: 7, 21, 2 x 24 jam, 14."
+  },
+  {
+   "materi": "PPh 21 Bukan Pegawai",
+   "q": "PT Karya membayar desainer lepas ber-NPWP (bukan pegawai) Rp20 juta untuk satu proyek. Berapa PPh Pasal 21 yang dipotong?",
+   "options": [
+    "Rp1.000.000",
+    "Rp400.000",
+    "Rp3.000.000",
+    "Rp500.000",
+    "Rp250.000"
+   ],
+   "answer": "D",
+   "steps": [
+    "Dasar pengenaan: 50% x 20 juta = 10 juta",
+    "Tarif Pasal 17 lapisan pertama: 5%",
+    "5% x 10 juta = Rp500.000"
+   ],
+   "trap": "Memakai PPh 23 sebesar 2%, padahal penerimanya orang pribadi.",
+   "trick": "Bukan pegawai: bagi dua dulu, lalu tarif Pasal 17."
+  },
+  {
+   "materi": "PPh Pasal 4 ayat (2)",
+   "q": "PT Maju menyewa ruko milik Pak Hadi (orang pribadi) Rp120 juta setahun. Berapa PPh yang dipotong PT Maju?",
+   "options": [
+    "Rp12.000.000",
+    "Rp2.400.000",
+    "Rp18.000.000",
+    "Rp6.000.000",
+    "Rp600.000"
+   ],
+   "answer": "A",
+   "steps": [
+    "Sewa tanah dan/atau bangunan: PPh final",
+    "Tarif 10% dari jumlah bruto",
+    "10% x 120 juta = Rp12 juta"
+   ],
+   "trap": "Memakai 2%, yaitu tarif PPh 23 untuk sewa selain tanah dan bangunan.",
+   "trick": "Sewa bangunan 10% final, sewa alat 2%."
+  },
+  {
+   "materi": "PPN Kurang Bayar",
+   "q": "Dalam satu masa pajak, PKP menjual barang nonmewah Rp300 juta dan membeli barang dagangan Rp200 juta dari PKP lain, belum termasuk PPN. Berapa PPN yang disetor?",
+   "options": [
+    "Rp12.000.000",
+    "Rp33.000.000",
+    "Rp22.000.000",
+    "Rp55.000.000",
+    "Rp11.000.000"
+   ],
+   "answer": "E",
+   "steps": [
+    "Keluaran: 12% x 11/12 x 300 juta = 33 juta",
+    "Masukan: 12% x 11/12 x 200 juta = 22 juta",
+    "Disetor: 33 - 22 = Rp11 juta"
+   ],
+   "trap": "Memakai 12% penuh sehingga hasilnya Rp12 juta.",
+   "trick": "Barang nonmewah: langsung 11% dari harga jual."
+  },
+  {
+   "materi": "Pajak Masukan",
+   "q": "Pabrik roti berstatus PKP dengan seluruh penjualan terutang PPN. Pajak masukan mana yang TIDAK dapat dikreditkan?",
+   "options": [
+    "Pembelian bahan baku kena pajak",
+    "Pembelian mesin oven produksi",
+    "Pembelian sedan untuk direktur",
+    "Jasa kena pajak perawatan mesin",
+    "Sewa gudang bahan baku"
+   ],
+   "answer": "C",
+   "steps": [
+    "Syarat: berhubungan langsung dengan kegiatan usaha",
+    "Pasal 9 ayat (8): sedan dan station wagon dikecualikan",
+    "Boleh hanya bila barang dagangan atau disewakan"
+   ],
+   "trap": "Menganggap semua aset atas nama perusahaan pasti bisa dikreditkan.",
+   "trick": "Dengar kata sedan, cek: dijual atau disewakan?"
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Siapkan Sebelum Pendaftaran",
+   "items": [
+    "Akun Kemenkeu Learning Center sudah aktif",
+    "Profil dan dokumen lengkap serta terverifikasi",
+    "NIK sudah aktif sebagai NPWP",
+    "Laptop dan koneksi internet siap diuji coba"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal UKP Tingkat A",
+  "sub": "Soal konsep & hitungan + pembahasan lengkap",
+  "foot": "Mulai sebelum pendaftaran 2027 dibuka"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
