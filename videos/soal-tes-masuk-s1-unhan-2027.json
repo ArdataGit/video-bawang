@@ -1,0 +1,312 @@
+{
+ "slug": "soal-tes-masuk-s1-unhan-2027",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "S1 Unhan RI 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Tes Masuk S1 Unhan 2027 + Pembahasan (Akademik & Tes Potensi)",
+ "sources": [
+  "https://www.detik.com/edu/seleksi-masuk-pt/d-8791578/penerimaan-mahasiswa-s1-unhan-dibuka-januari-2027-intip-syaratnya",
+  "https://edukasi.sindonews.com/read/1783057/211/pendaftaran-s1-unhan-2027-dibuka-januari-cek-program-studi-dan-syarat-masuk-1797210720",
+  "https://patriotmuda.id/blog/syarat-masuk-unhan-2027/",
+  "https://rri.co.id/bukittinggi/nasional/2338782/tkd-unhan-digelar-serentak-bkn-jamin-seleksi-berlangsung-transparan"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "KABAR UNHAN RI",
+   "big": "Pendaftaran S1 Unhan 2027 direncanakan dibuka Januari 2027.",
+   "small": "Kuliah gratis sebagai Kadet Mahasiswa. Persiapkan tesnya sekarang!"
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "AKADEMIK • TES POTENSI",
+   "big": "10 Soal Tes Masuk S1 Unhan 2027 + Pembahasan",
+   "small": "Tahapan seleksi • Syarat • Prodi • 10 soal + cara cepat • Tips"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Tahapan Seleksi (pola 2026)",
+   "items": [
+    "Seleksi administrasi",
+    "TKD CAT BKN",
+    "Kesehatan I & psikologi",
+    "Tes pusat di Sentul",
+    "Diksarmil di Magelang"
+   ],
+   "notes": [
+    "Tes pusat: bahasa Inggris, mental ideologi, kesehatan, wawancara, jasmani",
+    "TKD 2026 pertengahan April, diikuti 15.108 peserta",
+    "Jadwal 2027 menunggu pengumuman resmi: penerimaan.idu.ac.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Syarat Utama (acuan sementara)",
+   "items": [
+    "Rata-rata rapor semester 1–5 minimal 80",
+    "Nilai semester 5 minimal 90 untuk mapel tertentu sesuai prodi",
+    "IQ minimal 120, tesnya diadakan panitia tanpa biaya",
+    "Usia maksimal 20 tahun per 1 September 2027",
+    "Tinggi minimal 163 cm (putra) dan 157 cm (putri)",
+    "Melampirkan nilai TKA sesuai prodi"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Pilihan Prodi S1",
+   "items": [
+    "Kedokteran, Kedokteran Gigi, Farmasi",
+    "Matematika, Biologi, Kimia, Fisika",
+    "Informatika, Elektro, Mesin, Sipil",
+    "Rekayasa Sumber Daya Air, Teknik Nuklir",
+    "Sejarah Militer, Ilmu Keolahragaan"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "4 Matematika + 3 Bahasa Inggris + 3 Logika. Jawab dulu sebelum pembahasan."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Tips Persiapan",
+   "items": [
+    "Cek nilai rapor semester 5 untuk mapel syarat prodi",
+    "Latih soal dan fisik bersamaan, termasuk renang",
+    "Siapkan berkas sebelum pendaftaran dibuka",
+    "Kuliah gratis, tetapi TKD 2026 berbiaya Rp100.000",
+    "Info resmi hanya di penerimaan.idu.ac.id dan @pmb_unhanri"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Unhan Lengkap",
+  "sub": "Matematika, Bahasa Inggris, logika + pembahasan",
+  "foot": "Mulai sebelum pendaftaran 2027 dibuka"
+ },
+ "questions": [
+  {
+   "materi": "Matematika • Fungsi Kuadrat",
+   "q": "Sebuah roket latih diluncurkan dengan ketinggian h(t) = 40t - 5t² (meter), t dalam detik. Tinggi maksimum roket adalah ...",
+   "options": [
+    "4 meter",
+    "40 meter",
+    "80 meter",
+    "120 meter",
+    "160 meter"
+   ],
+   "answer": "C",
+   "steps": [
+    "Bentuk parabola: a = -5, b = 40",
+    "Waktu puncak: t = -b/2a = -40/-10 = 4 detik",
+    "h(4) = 40(4) - 5(4²)",
+    "160 - 80 = 80 meter"
+   ],
+   "trap": "Angka 4 adalah WAKTU mencapai puncak (opsi A). Yang ditanya tingginya.",
+   "trick": "Tinggi puncak = b² dibagi 4 kali angka 5. Jadi 1600 : 20 = 80."
+  },
+  {
+   "materi": "Matematika • Rata-rata",
+   "q": "Rata-rata nilai rapor Dimas selama 4 semester adalah 78. Agar rata-rata 5 semester menjadi 80, nilai rata-rata semester 5 harus ...",
+   "options": [
+    "80",
+    "82",
+    "84",
+    "86",
+    "88"
+   ],
+   "answer": "E",
+   "steps": [
+    "Total target: 5 x 80 = 400",
+    "Total sekarang: 4 x 78 = 312",
+    "Kebutuhan: 400 - 312 = 88"
+   ],
+   "trap": "Mengira cukup 82 karena (78 + 82) : 2 = 80. Padahal 78 mewakili empat semester.",
+   "trick": "Kurang 2 poin x 4 semester = 8. Tambahkan ke target: 80 + 8 = 88."
+  },
+  {
+   "materi": "Matematika • Deret Aritmetika",
+   "q": "Sebuah auditorium memiliki 20 baris kursi. Baris terdepan berisi 15 kursi, dan tiap baris berikutnya bertambah 4 kursi. Jumlah seluruh kursi adalah ...",
+   "options": [
+    "1.060",
+    "1.100",
+    "1.140",
+    "1.180",
+    "1.220"
+   ],
+   "answer": "A",
+   "steps": [
+    "a = 15, b = 4, n = 20",
+    "Baris terakhir: 15 + (19 x 4) = 91",
+    "Jumlah = 20/2 x (15 + 91)",
+    "10 x 106 = 1.060"
+   ],
+   "trap": "Memakai 20 x 4, bukan 19 x 4. Hasilnya 1.100 (opsi B).",
+   "trick": "Jumlah = banyak baris x rata-rata baris depan dan belakang: 20 x 53."
+  },
+  {
+   "materi": "Matematika • Kecepatan",
+   "q": "Konvoi A berangkat pukul 07.00 dengan kecepatan 60 km/jam. Konvoi B menyusul lewat rute yang sama pukul 08.00 dengan kecepatan 80 km/jam. Konvoi B menyusul konvoi A pada pukul ...",
+   "options": [
+    "09.00",
+    "10.00",
+    "10.30",
+    "11.00",
+    "12.00"
+   ],
+   "answer": "D",
+   "steps": [
+    "Pukul 08.00, A sudah menempuh 60 km",
+    "Selisih kecepatan: 80 - 60 = 20 km/jam",
+    "Waktu menyusul: 60 : 20 = 3 jam",
+    "08.00 + 3 jam = 11.00"
+   ],
+   "trap": "Menambahkan 3 jam ke pukul 07.00, hasilnya 10.00. Hitung dari B berangkat.",
+   "trick": "Searah: jarak awal dibagi SELISIH kecepatan. Cek: 4 x 60 = 3 x 80 = 240 km."
+  },
+  {
+   "materi": "Bahasa Inggris • Subjunctive",
+   "q": "The commander insisted that every cadet ... on time for the briefing.",
+   "options": [
+    "arrives",
+    "arrive",
+    "arrived",
+    "arriving",
+    "has arrived"
+   ],
+   "answer": "B",
+   "steps": [
+    "insist that = menuntut agar",
+    "Pola: insist + that + subjek + verb dasar",
+    "Subjek tunggal pun tetap tanpa -s",
+    "Jadi: every cadet arrive"
+   ],
+   "trap": "'Every cadet' tunggal membuat 'arrives' (opsi A) terasa benar.",
+   "trick": "Insist, demand, recommend, suggest + that? Sisipkan 'should': should arrive."
+  },
+  {
+   "materi": "Bahasa Inggris • Vocabulary",
+   "q": "The army built temporary dams to MITIGATE the impact of the flood. The word 'mitigate' is closest in meaning to ...",
+   "options": [
+    "measure",
+    "ignore",
+    "predict",
+    "lessen",
+    "worsen"
+   ],
+   "answer": "D",
+   "steps": [
+    "Konteks: bendungan darurat saat banjir",
+    "Tujuannya mengurangi dampak",
+    "mitigate = mengurangi, meringankan",
+    "Sinonim: lessen"
+   ],
+   "trap": "'Worsen' (opsi E) justru lawan katanya: memperburuk.",
+   "trick": "Ingat 'mitigasi bencana': upaya mengurangi risiko dan dampak."
+  },
+  {
+   "materi": "Bahasa Inggris • Participle",
+   "q": "... the field training, the cadets returned to their dormitory.",
+   "options": [
+    "Having completed",
+    "Have completed",
+    "Completed",
+    "To completed",
+    "Being completed"
+   ],
+   "answer": "A",
+   "steps": [
+    "Dua kejadian, pelaku sama: the cadets",
+    "Latihan selesai lebih dulu, baru kembali",
+    "Pola: Having + verb 3, subjek + verb 2",
+    "Having completed the field training"
+   ],
+   "trap": "'Completed' (opsi C) bermakna pasif, seolah kadetnya yang diselesaikan.",
+   "trick": "Ganti dengan 'setelah menyelesaikan'. Cocok? Pakai having + verb 3."
+  },
+  {
+   "materi": "Logika • Silogisme",
+   "q": "Semua kadet tinggal di asrama. Sebagian kadet adalah atlet renang. Simpulan yang tepat adalah ...",
+   "options": [
+    "Semua atlet renang tinggal di asrama",
+    "Sebagian atlet renang tinggal di asrama",
+    "Semua penghuni asrama adalah kadet",
+    "Semua kadet adalah atlet renang",
+    "Tidak ada atlet renang yang tinggal di asrama"
+   ],
+   "answer": "B",
+   "steps": [
+    "Ada kadet yang juga atlet renang",
+    "Semua kadet pasti tinggal di asrama",
+    "Maka atlet renang yang kadet tinggal di asrama",
+    "Simpulan: sebagian atlet renang"
+   ],
+   "trap": "Opsi A terlalu luas: ada kemungkinan atlet renang yang bukan kadet.",
+   "trick": "Ada kata 'sebagian' di premis? Simpulannya juga 'sebagian'."
+  },
+  {
+   "materi": "Logika • Deret Angka",
+   "q": "Perhatikan deret berikut.\n2,  3,  6,  7,  14,  15,  ...\nAngka berikutnya adalah ...",
+   "options": [
+    "16",
+    "22",
+    "28",
+    "29",
+    "30"
+   ],
+   "answer": "E",
+   "steps": [
+    "2 ke 3: +1, lalu 3 ke 6: x2",
+    "6 ke 7: +1, lalu 7 ke 14: x2",
+    "14 ke 15: +1, berikutnya x2",
+    "15 x 2 = 30"
+   ],
+   "trap": "Melihat 14 ke 15 lalu lanjut +1 menjadi 16 (opsi A). Polanya berselang-seling.",
+   "trick": "Selisih naik turun tajam? Curigai dua operasi yang bergantian."
+  },
+  {
+   "materi": "Logika • Analitis",
+   "q": "Lima peserta diwawancara bergiliran: Raka, Sinta, Tomi, Umar, dan Vina. Raka tepat setelah Sinta. Tomi giliran terakhir. Umar lebih dulu daripada Sinta. Vina bukan urutan 1 dan tidak tepat sebelum Tomi. Siapa urutan ke-3?",
+   "options": [
+    "Raka",
+    "Umar",
+    "Sinta",
+    "Vina",
+    "Tomi"
+   ],
+   "answer": "C",
+   "steps": [
+    "Tomi di urutan 5",
+    "Vina bukan 1 dan bukan 4: berarti 2 atau 3",
+    "Sinta-Raka berdampingan, Umar di depannya",
+    "Vina di 3 memisahkan pasangan, jadi Vina di 2",
+    "Urutan: Umar, Vina, Sinta, Raka, Tomi"
+   ],
+   "trap": "Menaruh Vina di urutan 3, padahal Sinta dan Raka jadi terpisah.",
+   "trick": "Tulis lima kotak. Isi yang pasti dulu, lalu pasangan yang menempel."
+  }
+ ],
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}
