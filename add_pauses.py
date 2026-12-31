@@ -7,9 +7,14 @@ wav, al, sec, owav, oal, opz = sys.argv[1:7]; sec = int(sec)
 w = wave.open(wav); sr = w.getframerate(); assert w.getnchannels() == 1 and w.getsampwidth() == 2
 a = np.frombuffer(w.readframes(w.getnframes()), np.int16)
 W = json.load(open(al))
-def quiet(t):  # titik paling hening di sekitar awal kata
-    n = int(sr * .08); lo = max(0, int((t - .8) * sr)); hi = int((t + .1) * sr)
-    return min(range(lo, hi, int(sr * .02)), key=lambda i: np.abs(a[i:i+n].astype(np.float32)).mean()) + n // 2
+def quiet(t):  # tengah hening TERPANJANG di sekitar awal kata (whisper kadang menaruh awal kata sebelum hening)
+    h = int(sr * .02); lo = max(0, int((t - .9) * sr)); hi = int((t + .6) * sr)
+    e = [np.abs(a[i:i+h].astype(np.float32)).mean() for i in range(lo, hi, h)]
+    th = min(e) + 60; best = (0, 0); st = None
+    for k, v in enumerate(e + [1e9]):
+        if v <= th: st = k if st is None else st
+        elif st is not None: best = max(best, (k - st, st)); st = None
+    return lo + int((best[1] + best[0] / 2) * h)
 cuts = [quiet(t) for t, _, x in W if x.startswith("Jawabannya")]
 tt = np.arange(int(sr * .05)) / sr
 tick = (np.sin(2 * np.pi * 1200 * tt) * np.exp(-tt * 90) * 2500).astype(np.int16)
