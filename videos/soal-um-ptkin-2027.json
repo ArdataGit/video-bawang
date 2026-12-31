@@ -1,0 +1,321 @@
+{
+ "slug": "soal-um-ptkin-2027",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "UM-PTKIN 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal UM-PTKIN 2027 + Pembahasan: TPA, Bahasa Arab & Kemampuan Dasar",
+ "sources": [
+  "https://ptkin.ac.id/jadwal",
+  "https://um.ptkin.ac.id/",
+  "https://www.detik.com/hikmah/khazanah/d-8768397/kemenag-buka-pmb-ptkin-2027-sediakan-188-968-kursi-lewat-3-jalur-seleksi",
+  "https://zypia.id/artikel/um-ptkin-2027-jadwal-syarat-biaya-dan-materi-ujian",
+  "https://tirto.id/info-materi-umptkin-2026-jumlah-soal-contoh-literasi-membaca-huDS"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "UJIAN 14–20 JUNI 2027",
+   "big": "Jadwal UM-PTKIN 2027 sudah dirilis Kemenag.",
+   "small": "Pendaftaran 13 April – 4 Juni 2027. Siapkan dari sekarang!"
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "UIN • IAIN • STAIN",
+   "big": "10 Soal UM-PTKIN 2027 + Pembahasan",
+   "small": "Jadwal • Syarat & pilihan prodi • Materi ujian • 10 soal + cara cepat"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Jadwal UM-PTKIN 2027",
+   "items": [
+    "Daftar & bayar",
+    "Finalisasi",
+    "Cetak kartu",
+    "Ujian SSE",
+    "Pengumuman"
+   ],
+   "notes": [
+    "Daftar: 13 April – 4 Juni • Finalisasi: paling lambat 7 Juni 2027",
+    "Ujian SSE: 14–20 Juni • Pengumuman: 30 Juni 2027",
+    "Jalur rapor (SPAN-PTKIN): akun siswa dibuka 4 Januari 2027"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Syarat & Pilihan Prodi",
+   "items": [
+    "Lulusan 2025, 2026, dan 2027 dari MA, SMA, SMK, atau sederajat",
+    "Satu ujian untuk 58 PTKIN dan satu PTN",
+    "Pilih maksimal tiga program studi",
+    "Kuota UM-PTKIN 2027: 78.192 kursi",
+    "Portal: um.ptkin.ac.id"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Materi Ujian",
+   "items": [
+    "Bakat skolastik: verbal, gambar, kuantitatif",
+    "Literasi numerasi (penalaran matematika)",
+    "Literasi Bahasa Indonesia, Inggris, dan Arab",
+    "Literasi ajaran Islam",
+    "Gambaran 2026: 121 soal dalam 140 menit"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal latihan. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Tips Lolos UM-PTKIN",
+   "items": [
+    "Pilih prodi realistis: bandingkan kuota dan peminat",
+    "Urutkan pilihan dari yang paling Anda inginkan",
+    "Cicil Bahasa Arab: sepuluh kosakata per hari",
+    "Latihan pakai timer, sekitar satu menit per soal",
+    "Finalisasi jangan menunggu hari terakhir"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal UM-PTKIN",
+  "sub": "TPA, literasi, Bahasa Arab, dan keislaman + pembahasan",
+  "foot": "Pendaftaran UM-PTKIN dibuka 13 April 2027"
+ },
+ "questions": [
+  {
+   "materi": "TPA • Verbal (Analogi)",
+   "q": "NAKHODA : KAPAL = ... : ...",
+   "options": [
+    "Pilot : Bandara",
+    "Guru : Murid",
+    "Montir : Mobil",
+    "Masinis : Kereta api",
+    "Penumpang : Bus"
+   ],
+   "answer": "D",
+   "steps": [
+    "Nakhoda adalah orang yang mengemudikan",
+    "Yang dikemudikan adalah kapal",
+    "Pola: pengemudi : kendaraannya",
+    "Masinis mengemudikan kereta api"
+   ],
+   "trap": "Pilot memang pengemudi, tetapi bandara bukan kendaraannya (opsi A).",
+   "trick": "Buat kalimat: nakhoda mengemudikan kapal. Uji tiap opsi dengan kalimat yang sama."
+  },
+  {
+   "materi": "TPA • Kuantitatif (Deret)",
+   "q": "5, 7, 11, 19, 35, ...  Bilangan berikutnya adalah ...",
+   "options": [
+    "51",
+    "67",
+    "59",
+    "70",
+    "63"
+   ],
+   "answer": "B",
+   "steps": [
+    "Selisih: 2, 4, 8, 16",
+    "Setiap selisih dikali 2",
+    "Selisih berikutnya: 32",
+    "35 + 32 = 67"
+   ],
+   "trap": "Menambah 16 sekali lagi menghasilkan 51 (opsi A). Selisihnya berlipat, bukan tetap.",
+   "trick": "Tiap suku × 2 − 3. Suku berikutnya: 35 × 2 − 3 = 67."
+  },
+  {
+   "materi": "TPA • Gambar (Pola)",
+   "q": "Perhatikan perubahan arah panah dan isi bulatannya. Gambar yang tepat untuk mengganti tanda tanya adalah ...",
+   "options": [
+    "↓○",
+    "←●",
+    "↙○",
+    "↘●",
+    "↓●"
+   ],
+   "answer": "E",
+   "steps": [
+    "Arah: panah berputar 45° searah jarum jam",
+    "Setelah kanan bawah, panah ke bawah",
+    "Isi bulatan: penuh, kosong, bergantian",
+    "Setelah kosong, giliran penuh"
+   ],
+   "trap": "Arah opsi A sudah benar, tetapi bulatannya kosong. Dua aturan harus terpenuhi.",
+   "trick": "Pisahkan aturan: cek arah dulu, coret yang salah, baru cek isi bulatan.",
+   "pattern": [
+    "↑●",
+    "↗○",
+    "→●",
+    "↘○",
+    "?"
+   ]
+  },
+  {
+   "materi": "Penalaran Matematika",
+   "q": "Dari 240 peserta tryout, 3/8 memilih prodi Tarbiyah. Dari sisanya, 40% memilih Syariah. Peserta lainnya memilih Ekonomi Islam. Banyak peserta yang memilih Ekonomi Islam adalah ...",
+   "options": [
+    "54 orang",
+    "60 orang",
+    "90 orang",
+    "96 orang",
+    "150 orang"
+   ],
+   "answer": "C",
+   "steps": [
+    "Tarbiyah: 3/8 × 240 = 90",
+    "Sisa: 240 − 90 = 150",
+    "Syariah: 40% × 150 = 60",
+    "Ekonomi Islam: 150 − 60 = 90"
+   ],
+   "trap": "Menghitung 40% dari 240 (96 orang) menghasilkan 54 (opsi A). 40% itu dari sisanya.",
+   "trick": "Kalikan sisa: 5/8 × 3/5 = 3/8. Lalu 3/8 × 240 = 90."
+  },
+  {
+   "materi": "TPA • Penalaran Logis",
+   "q": "Semua peserta yang lulus UM-PTKIN harus daftar ulang. Sebagian siswa kelas 12 B lulus UM-PTKIN. Simpulan yang pasti benar adalah ...",
+   "options": [
+    "Sebagian siswa kelas 12 B harus daftar ulang",
+    "Semua siswa kelas 12 B harus daftar ulang",
+    "Semua yang daftar ulang siswa kelas 12 B",
+    "Sebagian siswa kelas 12 B pasti tidak lulus",
+    "Tidak ada siswa kelas 12 B yang daftar ulang"
+   ],
+   "answer": "A",
+   "steps": [
+    "Lulus → harus daftar ulang",
+    "Sebagian siswa 12 B termasuk yang lulus",
+    "Maka sebagian itu harus daftar ulang",
+    "Kelompok lainnya tidak diketahui"
+   ],
+   "trap": "Opsi D terasa wajar, tetapi 'sebagian lulus' tidak memastikan sisanya tidak lulus.",
+   "trick": "Ada kata 'sebagian' di premis? Simpulannya juga memakai 'sebagian'."
+  },
+  {
+   "materi": "Literasi • Bahasa Indonesia",
+   "q": "Akses perpustakaan digital sebuah kampus naik dari 4.000 kali pada Januari menjadi 7.000 kali pada Maret. Pada periode yang sama, kunjungan ke gedungnya tetap sekitar 2.000 orang per bulan. Simpulan yang tepat adalah ...",
+   "options": [
+    "Mahasiswa tidak lagi tertarik ke gedung",
+    "Layanan digital menggantikan gedung",
+    "Kunjungan ke gedung ikut meningkat",
+    "Akses digital naik, kunjungan gedung tetap",
+    "Akses digital naik lebih dari dua kali lipat"
+   ],
+   "answer": "D",
+   "steps": [
+    "Data 1: akses digital 4.000 → 7.000, naik",
+    "Data 2: kunjungan gedung tetap 2.000",
+    "Simpulan harus memuat kedua data",
+    "Hanya opsi D yang sesuai keduanya"
+   ],
+   "trap": "Opsi E: dua kali lipat dari 4.000 adalah 8.000, padahal datanya 7.000.",
+   "trick": "Simpulan tidak boleh melebihi data. Coret opsi yang menambah alasan atau angka baru."
+  },
+  {
+   "materi": "Literasi • Bahasa Inggris",
+   "q": "\"The scholarship covers tuition fees, but students must bear their own living costs.\" The word \"bear\" is closest in meaning to ...",
+   "options": [
+    "carry",
+    "tolerate",
+    "pay for",
+    "reduce",
+    "borrow"
+   ],
+   "answer": "C",
+   "steps": [
+    "Covers tuition fees: beasiswa membayar uang kuliah",
+    "'But' menandai pertentangan",
+    "Biaya hidup tidak dibayar beasiswa",
+    "Jadi bear = menanggung, membayar"
+   ],
+   "trap": "Bear bisa berarti tolerate (opsi B), misalnya 'I can't bear the noise'. Konteksnya beda.",
+   "trick": "Ganti kata yang ditanya dengan tiap opsi, lalu baca ulang. Pilih yang maknanya pas."
+  },
+  {
+   "materi": "Literasi • Bahasa Arab",
+   "q": "Berdasarkan kalimat berikut, untuk apa Ahmad pergi ke maktabah?",
+   "options": [
+    "Membeli buku tulis",
+    "Membaca buku",
+    "Bertemu guru",
+    "Menulis surat",
+    "Mengembalikan buku"
+   ],
+   "answer": "B",
+   "steps": [
+    "Yadzhabu Ahmadu: Ahmad pergi",
+    "Ilal maktabati: ke perpustakaan",
+    "Kulla yaumin: setiap hari",
+    "Liyaqra'al kutuba: untuk membaca buku"
+   ],
+   "trap": "Maktabah juga bisa berarti toko buku, jadi opsi A menggoda. Kata kerjanya: membaca.",
+   "trick": "Ditanya tujuan? Cari huruf lam (li-) di depan kata kerja. Artinya 'untuk'.",
+   "arab": "يَذْهَبُ أَحْمَدُ إِلَى الْمَكْتَبَةِ كُلَّ يَوْمٍ لِيَقْرَأَ الْكُتُبَ"
+  },
+  {
+   "materi": "Bahasa Arab • Tata Bahasa",
+   "q": "Lengkapi kalimat yang berarti \"Para siswi menulis pelajaran di kelas\" berikut.",
+   "options": [
+    "يَكْتُبُ",
+    "تَكْتُبُ",
+    "يَكْتُبُونَ",
+    "تَكْتُبِينَ",
+    "يَكْتُبْنَ"
+   ],
+   "answer": "E",
+   "steps": [
+    "Subjek: ath-thaalibaatu, para siswi",
+    "Bentuk jamak perempuan (hunna)",
+    "Kata kerja harus mengikuti subjeknya",
+    "Pasangan hunna: yaktubna"
+   ],
+   "trap": "Yaktubuuna (opsi C) memang jamak, tetapi untuk laki-laki (hum).",
+   "trick": "Subjek di depan dan berakhiran -aat? Kata kerjanya berakhiran -na: yaktubna.",
+   "arab": "الطَّالِبَاتُ ... الدَّرْسَ فِي الْفَصْلِ"
+  },
+  {
+   "materi": "Ajaran Islam • Moderasi",
+   "q": "Panitia masjid menunda latihan hadrah karena tetangga yang berbeda agama sedang berduka. Sikap ini paling mencerminkan indikator moderasi beragama, yaitu ...",
+   "options": [
+    "Toleransi",
+    "Komitmen kebangsaan",
+    "Penerimaan terhadap tradisi",
+    "Anti-kekerasan",
+    "Kemandirian ekonomi"
+   ],
+   "answer": "A",
+   "steps": [
+    "Ada perbedaan agama antarwarga",
+    "Panitia menghormati tetangga yang berduka",
+    "Menghormati yang berbeda = toleransi",
+    "Empat indikator: kebangsaan, toleransi, anti-kekerasan, tradisi"
+   ],
+   "trap": "Hadrah memang tradisi (opsi C), tetapi yang dinilai adalah sikap kepada tetangga.",
+   "trick": "Tanya: siapa atau apa yang dihormati? Orang yang berbeda = toleransi. Budaya lokal = tradisi."
+  }
+ ],
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}

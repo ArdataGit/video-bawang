@@ -16,6 +16,9 @@ def F(name, s):
          "ib": f"{FD}/opentype/inter/Inter-Bold.otf"}[name]
     return ImageFont.truetype(p, s)
 
+def FA(s): return ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts/NotoNaskhArabic-SemiBold.ttf"), s)
+def is_ar(t): return any("\u0600" <= c <= "\u06ff" for c in t)
+
 BG, INK, SUB = (246, 248, 252), (22, 33, 56), (92, 104, 128)
 PRI, PRI2 = (37, 99, 235), (14, 165, 233)
 OK, OKBG = (16, 150, 96), (226, 247, 236)
@@ -111,6 +114,12 @@ def q_slide(meta, i, q, stage, prog, count=None):
             d.rounded_rectangle((bx, y, bx + bw, y + 130), 18, fill=(238, 244, 255), outline=PRI, width=3)
             d.text((bx + bw // 2, y + 65), s, font=F("ib", 58), fill=PRI if s == "?" else INK, anchor="mm")
         y += 154
+    if q.get("arab"):  # kalimat Arab: kotak sendiri, huruf besar, kanan ke kiri
+        fs_ = 58
+        while d.textlength(q["arab"], font=FA(fs_), direction="rtl") > R - L - 140: fs_ -= 2
+        d.rounded_rectangle((L + 44, y, R - 44, y + 124), 18, fill=(238, 244, 255), outline=PRI, width=3)
+        d.text(((L + R) // 2, y + 62), q["arab"], font=FA(fs_), fill=INK, anchor="mm", direction="rtl", language="ar")
+        y += 146
     fz = 42 if q.get("pattern") else 29; fo = F("im", fz); ans = "ABCDE".index(q["answer"])
     for k, o in enumerate(q["options"]):
         lines = wrap(d, o, F("ib", fz) if k == ans else fo, R - L - 190)
@@ -121,6 +130,8 @@ def q_slide(meta, i, q, stage, prog, count=None):
         d.ellipse((L + 62, y + hgt // 2 - 22, L + 106, y + hgt // 2 + 22), fill=OK if good else PRI)
         d.text((L + 84, y + hgt // 2), "ABCDE"[k], font=F("pb", 24), fill="white", anchor="mm")
         ty = y + hgt // 2 - len(lines) * 19 - (8 if fz > 29 else 0)
+        if is_ar(o):
+            d.text((L + 128, y + hgt // 2), o, font=FA(38), fill=OK if good else INK, anchor="lm", direction="rtl", language="ar"); lines = []
         for l in lines:
             d.text((L + 128, ty), l, font=F("ib", fz) if good else fo, fill=OK if good else INK); ty += 38
         y += hgt + 12
