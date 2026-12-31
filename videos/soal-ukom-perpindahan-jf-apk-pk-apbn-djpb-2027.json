@@ -1,0 +1,300 @@
+{
+ "slug": "soal-ukom-perpindahan-jf-apk-pk-apbn-djpb-2027",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Ukom JF APK & PK APBN 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Uji Kompetensi Perpindahan ke JF APK APBN & PK APBN DJPb 2027 + Pembahasan",
+ "sources": [
+  "PENG-2/PB.7/2026 (KPPN Gorontalo, Kotabumi) dan artikel KPPN Mataram: pengumuman 13 Januari 2026, tahapan awal 19-30 Januari 2026, 2 sertifikat sejak 1 Januari 2020",
+  "KPPN Mataram, Bekasi, Serang, Tangerang: ujian 21-22 April 2026",
+  "jafung-perbendaharaan.info (dicek 31 Des 2026): jalur khusus PPK/PPSPM/bendahara, daftar 11-21 Des 2026, verifikasi 29 Des 2026-7 Jan 2027, jadwal ujian menunggu",
+  "Paparan Sosialisasi Seleksi PJL 2026: metode portofolio, tes daring (CAT KLC), assessment center",
+  "UU 17/2003; UU 1/2004 Pasal 4, 16, 49, 62, 63; PP 71/2010; PP 60/2008",
+  "Artikel terkait: https://ujikom.id/soal-uji-kompetensi-teknis-bidang-keuangan-negara/"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "PERPINDAHAN JABATAN DJPb",
+   "big": "Mau pindah ke JF APK APBN atau PK APBN? Mulai siap dari sekarang.",
+   "small": "Periode I 2026 diumumkan 13 Januari dan tahapannya mulai 19 Januari. Periode I 2027 menunggu pengumuman resmi."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "UJI KOMPETENSI JF PERBENDAHARAAN",
+   "big": "Soal Ukom Perpindahan ke JF APK & PK APBN 2027 + Pembahasan",
+   "small": "Jadwal • Syarat & portofolio • Materi • 10 soal teknis • Tips portofolio"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Jadwal: Pola 2026 & Kabar Terbaru",
+   "items": [
+    "13 Januari 2026: pengumuman Periode I",
+    "19–30 Januari 2026: tahapan awal dan pendaftaran",
+    "21–22 April 2026: uji kompetensi di KPPN",
+    "Jalur khusus PPK, PPSPM, bendahara: daftar 11–21 Desember 2026, verifikasi s.d. 7 Januari 2027, jadwal ujian menunggu",
+    "Periode I 2027: belum resmi, pantau djpb.kemenkeu.go.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Syarat Utama (Pola 2026)",
+   "items": [
+    "Berstatus PNS di kementerian/lembaga pengelola APBN",
+    "PK APBN: minimal D-III, golongan II/c",
+    "APK APBN: minimal D-IV/S-1, golongan III/a",
+    "Pengalaman mengelola keuangan APBN minimal 2 tahun (akumulatif)",
+    "Portofolio: minimal 2 sertifikat pelatihan keuangan APBN, terbit sejak 1 Januari 2020"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Yang Diuji",
+   "items": [
+    "Kompetensi teknis, manajerial, dan sosial kultural",
+    "Metode antara lain portofolio dan tes daring berbasis CAT",
+    "Fokus video ini: kompetensi teknis keuangan negara",
+    "APBN, PNBP, akuntansi, BMN, SPIP, kerugian negara, etika"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal latihan kompetensi teknis. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Pejabat Perbendaharaan",
+   "q": "Menteri Kesehatan memimpin kementerian yang mengelola anggaran program kesehatan. Menurut UU Perbendaharaan Negara, apa kedudukan menteri tersebut atas anggaran kementeriannya?",
+   "options": [
+    "Bendahara Umum Negara",
+    "Kuasa Pengguna Anggaran",
+    "Pejabat Pembuat Komitmen",
+    "Pengguna Anggaran",
+    "Pejabat Penandatangan SPM"
+   ],
+   "answer": "D",
+   "steps": [
+    "Menteri/pimpinan lembaga = Pengguna Anggaran (UU 1/2004 Pasal 4)",
+    "Menteri Keuangan = Bendahara Umum Negara",
+    "KPA menerima kuasa dari Pengguna Anggaran"
+   ],
+   "trap": "KPA terdengar akrab karena ada di setiap satker, padahal ia hanya penerima kuasa.",
+   "trick": "Ada kata kuasa? Berarti ada pemberi kuasanya, yaitu menteri."
+  },
+  {
+   "materi": "Postur APBN",
+   "q": "Pendapatan negara Rp2.900 triliun, belanja negara Rp3.400 triliun, dan PDB Rp25.000 triliun (angka ilustrasi). Berapa persen defisit anggaran terhadap PDB?",
+   "options": [
+    "14,7%",
+    "2,0%",
+    "17,2%",
+    "11,6%",
+    "13,6%"
+   ],
+   "answer": "B",
+   "steps": [
+    "Defisit = belanja - pendapatan",
+    "3.400 - 2.900 = Rp500 triliun",
+    "500 : 25.000 = 0,02 = 2%"
+   ],
+   "trap": "14,7% muncul bila defisit dibagi belanja. Pembaginya harus PDB.",
+   "trick": "1% PDB = 250 triliun. 500 triliun berarti dua kalinya."
+  },
+  {
+   "materi": "Penerimaan Negara (PNBP)",
+   "q": "Satker non-BLU menerima sewa aula Rp12 juta. AC kantor sedang rusak, dan ada usul memakai uang itu langsung untuk perbaikan. Apa tindakan yang tepat?",
+   "options": [
+    "Dipakai langsung, asalkan ada kuitansi",
+    "Dipakai separuh, sisanya disetor",
+    "Disimpan dulu di rekening kantor",
+    "Dipakai langsung dengan izin kepala satker",
+    "Disetor ke kas negara, perbaikan dibiayai dari DIPA"
+   ],
+   "answer": "E",
+   "steps": [
+    "Sewa aula milik negara = PNBP",
+    "Penerimaan disetor seluruhnya ke kas negara",
+    "Tidak boleh langsung membiayai pengeluaran (UU 1/2004 Pasal 16)",
+    "Perbaikan AC memakai alokasi DIPA"
+   ],
+   "trap": "Pilihan D tampak sah karena ada izin. Izin atasan tidak menghapus aturan undang-undang.",
+   "trick": "Uang masuk dan uang keluar punya jalur sendiri. BLU punya aturan khusus."
+  },
+  {
+   "materi": "Basis Kas & Akrual",
+   "q": "Tagihan listrik pemakaian Desember 2026 sebesar Rp40 juta baru dibayar Januari 2027 dari DIPA 2027. Bagaimana penyajiannya?",
+   "options": [
+    "Beban di LO 2026, belanja di LRA 2027",
+    "Beban di LO 2027, belanja di LRA 2026",
+    "Beban dan belanja sama-sama di 2026",
+    "Beban dan belanja sama-sama di 2027",
+    "Cukup dicatat di CaLK 2026"
+   ],
+   "answer": "A",
+   "steps": [
+    "LO berbasis akrual: diakui saat listrik dipakai (2026)",
+    "LRA berbasis kas: diakui saat dibayar (2027)",
+    "Per 31 Desember 2026 timbul utang Rp40 juta di neraca"
+   ],
+   "trap": "Pilihan D: mengira semuanya mengikuti tanggal bayar.",
+   "trick": "LO tanya kapan dipakai, LRA tanya kapan dibayar."
+  },
+  {
+   "materi": "Beban Persediaan",
+   "q": "Saldo awal persediaan ATK Rp15 juta. Selama tahun berjalan dibeli Rp60 juta. Hasil opname fisik akhir tahun Rp20 juta. Berapa beban persediaannya?",
+   "options": [
+    "Rp60 juta",
+    "Rp75 juta",
+    "Rp55 juta",
+    "Rp40 juta",
+    "Rp95 juta"
+   ],
+   "answer": "C",
+   "steps": [
+    "Tersedia = 15 + 60 = Rp75 juta",
+    "Sisa hasil opname = Rp20 juta",
+    "Beban = 75 - 20 = Rp55 juta"
+   ],
+   "trap": "Rp40 juta: saldo awal lupa ditambahkan.",
+   "trick": "Awal tambah beli kurang sisa."
+  },
+  {
+   "materi": "Penyusutan Aset Tetap",
+   "q": "Kendaraan dinas dibeli Rp350 juta, masa manfaat 7 tahun, metode garis lurus tanpa nilai residu. Berapa nilai bukunya setelah disusutkan penuh 3 tahun?",
+   "options": [
+    "Rp150 juta",
+    "Rp200 juta",
+    "Rp250 juta",
+    "Rp300 juta",
+    "Rp50 juta"
+   ],
+   "answer": "B",
+   "steps": [
+    "Penyusutan per tahun = 350 : 7 = Rp50 juta",
+    "Akumulasi 3 tahun = Rp150 juta",
+    "Nilai buku = 350 - 150 = Rp200 juta"
+   ],
+   "trap": "Rp150 juta itu akumulasi penyusutan, bukan nilai buku.",
+   "trick": "Kalikan dengan sisa umur: 4 tahun x 50 juta = 200 juta."
+  },
+  {
+   "materi": "Barang Milik Negara",
+   "q": "Gedung kantor lama tidak lagi dipakai untuk tugas dan fungsi instansi, dan tidak ada rencana pemanfaatannya. Apa yang wajib dilakukan Pengguna Barang?",
+   "options": [
+    "Menjualnya langsung ke pembeli tertinggi",
+    "Menghapusnya dari catatan aset",
+    "Meminjamkannya ke koperasi pegawai",
+    "Menyerahkannya kepada Menteri Keuangan selaku Pengelola Barang",
+    "Membiarkannya sampai ada kebutuhan"
+   ],
+   "answer": "D",
+   "steps": [
+    "Menteri Keuangan = Pengelola Barang",
+    "Menteri/pimpinan lembaga = Pengguna Barang",
+    "Tanah/bangunan yang tidak dimanfaatkan untuk tugas instansi wajib diserahkan (UU 1/2004 Pasal 49)"
+   ],
+   "trap": "Menjual langsung terlihat menguntungkan negara, tetapi pemindahtanganan perlu persetujuan.",
+   "trick": "Pengguna memakai, Pengelola memutuskan. Tidak dipakai? Kembalikan."
+  },
+  {
+   "materi": "Pengendalian Intern (SPIP)",
+   "q": "Satu pegawai memegang kunci gudang, mencatat persediaan, sekaligus menghitung fisiknya. Pimpinan lalu memisahkan ketiga tugas itu. Ini penerapan unsur SPIP yang mana?",
+   "options": [
+    "Kegiatan pengendalian",
+    "Lingkungan pengendalian",
+    "Penilaian risiko",
+    "Informasi dan komunikasi",
+    "Pemantauan"
+   ],
+   "answer": "A",
+   "steps": [
+    "SPIP punya 5 unsur (PP 60/2008)",
+    "Penilaian risiko = mengenali apa yang bisa salah",
+    "Kegiatan pengendalian = tindakan mencegahnya",
+    "Pemisahan fungsi termasuk di dalamnya"
+   ],
+   "trap": "Penilaian risiko. Pimpinan memang melihat risiko, tetapi yang ditanya tindakannya.",
+   "trick": "Ada tindakan nyata seperti memisahkan atau membatasi? Kegiatan pengendalian."
+  },
+  {
+   "materi": "Kerugian Negara",
+   "q": "Pemeriksaan kas menemukan kekurangan Rp25 juta karena kelalaian Bendahara Pengeluaran. Siapa yang berwenang menetapkan pengenaan ganti kerugian negara terhadap bendahara?",
+   "options": [
+    "Kuasa Pengguna Anggaran",
+    "Kepala KPPN",
+    "Inspektorat Jenderal",
+    "Direktur Jenderal Perbendaharaan",
+    "Badan Pemeriksa Keuangan (BPK)"
+   ],
+   "answer": "E",
+   "steps": [
+    "Cek dulu siapa pelakunya",
+    "Bendahara: ditetapkan BPK (UU 1/2004 Pasal 62)",
+    "Bukan bendahara: menteri/pimpinan lembaga (Pasal 63)"
+   ],
+   "trap": "KPA memang atasannya, tetapi bukan penetap ganti rugi bendahara.",
+   "trick": "Bendahara, BPK. Sama-sama berawalan B."
+  },
+  {
+   "materi": "Etika & Akuntabilitas",
+   "q": "Akhir Desember, pekerjaan baru selesai 80%. Atasan meminta Anda menandatangani BAST 100% agar anggaran tidak hangus. Apa sikap yang paling tepat?",
+   "options": [
+    "Menandatangani karena perintah atasan",
+    "Menandatangani, lalu mengawasi sampai selesai",
+    "Menolak, menyampaikan kondisi riil, dan mengusulkan penyelesaian sesuai ketentuan akhir tahun",
+    "Meminta rekan lain yang menandatangani",
+    "Menolak tanpa penjelasan"
+   ],
+   "answer": "C",
+   "steps": [
+    "BAST harus sesuai kondisi nyata",
+    "BAST 100% = bukti tidak benar, berisiko kerugian negara",
+    "Laporkan progres 80% apa adanya",
+    "Tawarkan jalur resmi akhir tahun"
+   ],
+   "trap": "Pilihan B terasa bertanggung jawab, tetapi dokumennya tetap tidak benar.",
+   "trick": "Cari jawaban yang jujur sekaligus memberi solusi."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Tips Menyiapkan Portofolio",
+   "items": [
+    "Kumpulkan sertifikat, cek tanggal terbit: sejak 1 Januari 2020 (pola 2026)",
+    "Pastikan topiknya pengelolaan keuangan APBN",
+    "Kurang dari dua? Ikuti pelatihan yang diakui dari sekarang",
+    "Siapkan SK penugasan PPK, PPSPM, bendahara, atau penyusun laporan keuangan",
+    "Pindai rapi, beri nama file jelas, cocokkan dengan pengumuman 2027"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Keuangan Negara",
+  "sub": "Soal kompetensi teknis + pembahasan lengkap",
+  "foot": "Siap sebelum pengumuman Periode I 2027 terbit"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
