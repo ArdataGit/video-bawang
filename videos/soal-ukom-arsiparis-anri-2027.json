@@ -1,0 +1,301 @@
+{
+ "slug": "soal-ukom-arsiparis-anri-2027",
+ "platform": "ujikom",
+ "cta_domain": "ujikom.id",
+ "brand": {
+  "domain": "ujikom.id",
+  "letter": "U"
+ },
+ "chip": "Ukom Arsiparis ANRI 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Uji Kompetensi Arsiparis ANRI 2027 + Pembahasan (Kenaikan Jenjang & Perpindahan Jabatan)",
+ "sources": [
+  "Pengumuman ANRI sertifikasi SDM kearsipan 2026: pendaftaran perdana 12 Januari 2026; Angkatan I RM daftar 9 Mar-10 Apr, ujian 5-7 Mei; Angkatan II daftar 13 Jul-14 Agu, ujian 8-10 Sep",
+  "SE Kepala ANRI 1/2024 (kenaikan jabatan, alih kategori, perpindahan); pengangkatan kembali: Perka ANRI 6/2016 Pasal 5",
+  "Peraturan ANRI 7/2025: TUK di ANRI, lembaga kearsipan provinsi, lembaga kearsipan PTN (Pasal 11); bobot (Pasal 46); nilai lulus >70, Ahli Utama >90 (Pasal 52-53)",
+  "Perka ANRI 6/2016 Pasal 45: kelompok peserta",
+  "UU 43/2009; PP 28/2012",
+  "Jadwal 2027 belum ditemukan per 2 Januari 2027",
+  "Artikel terkait: https://ujikom.id/soal-cat-uji-kompetensi-jf-arsiparis-anri-tingkat-terampil-ahli/"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "UKOM ARSIPARIS 2027",
+   "big": "Tahun lalu, pendaftaran ukom arsiparis sudah buka 12 Januari.",
+   "small": "Jadwal 2027 menunggu pengumuman ANRI. Siapkan diri sebelum jadwalnya keluar."
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "KENAIKAN JENJANG & PERPINDAHAN JABATAN",
+   "big": "10 Soal Uji Kompetensi Arsiparis ANRI 2027 + Pembahasan",
+   "small": "Siapa yang wajib • Pola jadwal • Bobot & nilai lulus • 5 soal keterampilan • 5 soal keahlian"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "list",
+   "num": "01",
+   "head": "Siapa yang Wajib Ukom?",
+   "items": [
+    "Arsiparis yang naik jenjang",
+    "PNS dari jabatan lain yang pindah ke JF Arsiparis",
+    "Alih kategori dari keterampilan ke keahlian",
+    "PNS yang diangkat kembali sebagai arsiparis",
+    "Dasar: SE Kepala ANRI 1/2024 dan Perka ANRI 6/2016"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Jadwal & Tempat: Pola 2026",
+   "items": [
+    "Pendaftaran paling awal: 12 Januari 2026",
+    "Angkatan I: daftar 9 Maret–10 April, ujian 5–7 Mei",
+    "Angkatan II: daftar 13 Juli–14 Agustus, ujian 8–10 September",
+    "Daring atau di TUK: ANRI, lembaga kearsipan provinsi, dan PTN",
+    "Daftar lewat siarsiparis.anri.go.id. Jadwal 2027: tunggu pengumuman"
+   ]
+  },
+  {
+   "cue": "Ketiga",
+   "kind": "list",
+   "num": "03",
+   "head": "Bobot & Nilai Lulus",
+   "items": [
+    "Naik jenjang keterampilan: portofolio 25%, tertulis 20%, praktik 25%, wawancara 30%",
+    "Ahli Pertama ke Ahli Muda: portofolio 20%, tertulis 15%, praktik 20%, makalah 20%, wawancara 25%",
+    "Terampil sampai Ahli Madya: nilai di atas 70",
+    "Ahli Utama: nilai di atas 90",
+    "Dasar: Peraturan ANRI 7/2025"
+   ]
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "5 soal keterampilan, 5 soal keahlian. Ini soal latihan, bukan soal resmi ANRI."
+  }
+ ],
+ "questions": [
+  {
+   "materi": "Keterampilan: Arsip Inaktif",
+   "q": "Berkas pengadaan di unit pengolah sudah jarang dibuka. Menurut JRA, retensi aktifnya habis, tetapi retensi inaktifnya masih berjalan. Apa langkah yang tepat?",
+   "options": [
+    "Dimusnahkan supaya lemari lega",
+    "Diserahkan ke ANRI sebagai arsip statis",
+    "Dipindahkan ke unit kearsipan",
+    "Tetap di unit pengolah sampai retensi inaktif habis",
+    "Dipindai, lalu aslinya dibuang"
+   ],
+   "answer": "C",
+   "steps": [
+    "Penggunaan menurun = arsip inaktif (UU 43/2009)",
+    "Arsip inaktif pindah dari unit pengolah ke unit kearsipan",
+    "Sertakan daftar arsip dan berita acara"
+   ],
+   "trap": "Pilihan A: yang habis baru retensi aktifnya, belum boleh musnah.",
+   "trick": "Aktif di pengolah, inaktif di kearsipan."
+  },
+  {
+   "materi": "Keterampilan: Pemberkasan",
+   "q": "Setelah arsip aktif diberkaskan, tersusun daftar arsip aktif. Daftar ini terdiri atas apa saja?",
+   "options": [
+    "Daftar berkas dan daftar isi berkas",
+    "JRA dan klasifikasi arsip",
+    "Berita acara dan daftar arsip usul musnah",
+    "Daftar pencarian arsip dan inventaris",
+    "Buku agenda dan lembar disposisi"
+   ],
+   "answer": "A",
+   "steps": [
+    "Daftar berkas: identitas tiap berkas",
+    "Daftar isi berkas: rincian tiap surat di dalamnya",
+    "Disampaikan ke unit kearsipan paling lama 6 bulan (PP 28/2012 Pasal 42)"
+   ],
+   "trap": "Pilihan B: JRA dan klasifikasi itu alat kerjanya, bukan hasil pemberkasan.",
+   "trick": "Map dan isinya. Daftar berkas, daftar isi berkas."
+  },
+  {
+   "materi": "Keterampilan: Hitung Retensi",
+   "q": "Berkas kegiatan ditutup 31 Desember 2022. Menurut JRA: aktif 2 tahun, inaktif 3 tahun, keterangan musnah, dihitung sejak berkas ditutup. Kapan seluruh retensinya habis?",
+   "options": [
+    "31 Desember 2024",
+    "31 Desember 2025",
+    "31 Desember 2026",
+    "31 Desember 2027",
+    "31 Desember 2028"
+   ],
+   "answer": "D",
+   "steps": [
+    "Aktif 2 tahun: sampai 31 Desember 2024",
+    "Inaktif 3 tahun berikutnya: sampai 31 Desember 2027",
+    "Total 2 + 3 = 5 tahun"
+   ],
+   "trap": "Pilihan A baru akhir masa aktif. Pilihan B hanya menghitung masa inaktif.",
+   "trick": "Jumlahkan dulu retensinya, baru tambahkan ke tahun tutup berkas."
+  },
+  {
+   "materi": "Keterampilan: Pemusnahan",
+   "q": "Retensi sebuah berkas kontrak sudah habis dan keterangannya musnah. Ternyata kontrak itu masih menjadi bukti perkara di pengadilan. Apa yang dilakukan?",
+   "options": [
+    "Dimusnahkan karena retensinya habis",
+    "Ditunda, lalu retensinya ditentukan kembali",
+    "Dimusnahkan setelah dipindai",
+    "Diserahkan ke ANRI sebagai arsip statis",
+    "Dimusnahkan sebagian saja"
+   ],
+   "answer": "B",
+   "steps": [
+    "Syarat musnah: tidak ada nilai guna",
+    "Retensi habis dan berketerangan musnah",
+    "Tidak dilarang peraturan",
+    "Tidak terkait perkara yang berjalan (PP 28/2012 Pasal 65)"
+   ],
+   "trap": "Pilihan A: retensi habis baru satu dari empat syarat.",
+   "trick": "Ada perkara? Tahan dulu."
+  },
+  {
+   "materi": "Keterampilan: Arsip Vital",
+   "q": "Banjir mulai masuk kantor dan tim hanya sempat menyelamatkan satu kelompok arsip. Mana yang didahulukan?",
+   "options": [
+    "Undangan rapat minggu ini",
+    "Laporan bulanan yang salinannya ada di pusat",
+    "Arsip inaktif yang siap dimusnahkan",
+    "Surat masuk yang paling baru",
+    "Sertifikat tanah dan dokumen aset asli"
+   ],
+   "answer": "E",
+   "steps": [
+    "Arsip vital = syarat dasar kelangsungan operasional",
+    "Tidak dapat diperbarui dan tidak tergantikan",
+    "Dokumen kepemilikan asli masuk ciri ini"
+   ],
+   "trap": "Pilihan D: arsip baru dan sering dipakai itu aktif, belum tentu vital.",
+   "trick": "Tanya: kalau hilang, bisakah kantor berjalan dan bisakah diganti?"
+  },
+  {
+   "materi": "Keahlian: Arsip Terjaga",
+   "q": "Kementerian Anda baru menandatangani perjanjian internasional. Apa kewajiban terhadap arsipnya?",
+   "options": [
+    "Cukup disimpan di biro yang menangani",
+    "Dimusnahkan setelah 5 tahun",
+    "Dilaporkan ke ANRI setelah retensinya habis",
+    "Diberkaskan dan dilaporkan ke ANRI paling lama 1 tahun",
+    "Cukup diunggah ke situs kementerian"
+   ],
+   "answer": "D",
+   "steps": [
+    "Perjanjian internasional = arsip terjaga",
+    "Diberkaskan dan dilaporkan paling lama 1 tahun sejak kegiatan",
+    "Salinan autentik diserahkan paling lama 1 tahun setelah pelaporan (UU 43/2009 Pasal 43)"
+   ],
+   "trap": "Pilihan C mencampur arsip terjaga dengan arsip statis.",
+   "trick": "Vital untuk kantor, terjaga untuk negara."
+  },
+  {
+   "materi": "Keahlian: Pengolahan Arsip Statis",
+   "q": "Lembaga kearsipan menerima arsip statis dari dua dinas. Rekan Anda mengusulkan semuanya dicampur menurut topik. Apa langkah yang tepat?",
+   "options": [
+    "Digabung menurut topik",
+    "Dipisah per pencipta dan tatanan aslinya dipertahankan",
+    "Diurutkan menurut abjad judul",
+    "Dikelompokkan menurut ukuran kertas",
+    "Dicampur lalu diurutkan per tahun"
+   ],
+   "answer": "B",
+   "steps": [
+    "Asas asal usul: jangan campur pencipta arsip",
+    "Asas aturan asli: pertahankan susunan semula",
+    "Keduanya menjaga konteks arsip (PP 28/2012 Pasal 96)",
+    "Pencarian topik dibantu sarana temu balik"
+   ],
+   "trap": "Pilihan A terasa praktis seperti di perpustakaan, tetapi konteks arsip hilang.",
+   "trick": "Dua pertanyaan: dari siapa, dan susunan aslinya bagaimana?"
+  },
+  {
+   "materi": "Keahlian: Preservasi",
+   "q": "Ruang simpan arsip statis mulai lembap, tetapi arsipnya belum rusak. Anda mengatur suhu dan kelembapan serta mengendalikan hama. Tindakan ini termasuk apa?",
+   "options": [
+    "Akuisisi",
+    "Preservasi kuratif",
+    "Penyusutan",
+    "Restorasi",
+    "Preservasi preventif"
+   ],
+   "answer": "E",
+   "steps": [
+    "Arsip belum rusak = mencegah",
+    "Preventif: penyimpanan, pengendalian hama, reproduksi, rencana bencana",
+    "Kuratif: perawatan arsip (PP 28/2012 Pasal 98)"
+   ],
+   "trap": "Pilihan B: kuratif untuk merawat arsip yang sudah bermasalah.",
+   "trick": "Belum rusak, preventif. Sudah rusak, kuratif."
+  },
+  {
+   "materi": "Keahlian: Layanan Arsip Statis",
+   "q": "Peneliti ingin membaca arsip statis berstatus tertutup yang sudah disimpan lebih dari 25 tahun. Bagaimana ketentuannya?",
+   "options": [
+    "Dapat dinyatakan terbuka lewat penetapan kepala lembaga kearsipan",
+    "Otomatis terbuka tanpa penetapan",
+    "Tertutup selamanya",
+    "Terbuka jika peneliti membayar",
+    "Hanya pencipta arsip yang boleh membuka"
+   ],
+   "answer": "A",
+   "steps": [
+    "Arsip statis pada dasarnya terbuka untuk umum",
+    "Yang tertutup dapat dinyatakan terbuka setelah 25 tahun",
+    "Penetapnya Kepala ANRI atau kepala lembaga kearsipan (UU 43/2009 Pasal 65 dan 66)"
+   ],
+   "trap": "Pilihan B: angkanya cocok, tetapi kata otomatis membuatnya salah.",
+   "trick": "Ingat dua hal: 25 tahun dan penetapan."
+  },
+  {
+   "materi": "Keahlian: Alih Media",
+   "q": "Tiga rak kontrak selesai dipindai. Kepala unit meminta aslinya langsung dimusnahkan supaya ruangan lega. Apa saran Anda?",
+   "options": [
+    "Musnahkan, karena hasil pindai sudah sah",
+    "Musnahkan setelah dicadangkan dua kali",
+    "Simpan aslinya, autentikasi hasil alih media, pemusnahan ikuti JRA",
+    "Serahkan ke pengepul dengan tanda terima",
+    "Kembalikan ke rekanan"
+   ],
+   "answer": "C",
+   "steps": [
+    "Hasil alih media diautentikasi pimpinan",
+    "Arsip asli tetap disimpan untuk kepentingan hukum (PP 28/2012 Pasal 49)",
+    "Pemusnahan punya syarat dan prosedur sendiri"
+   ],
+   "trap": "Pilihan A: hasilnya memang bisa jadi alat bukti, tetapi bukan izin memusnahkan.",
+   "trick": "Memindai itu menyalin, bukan menggantikan."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "04",
+   "head": "Tips Menjelang Ukom",
+   "items": [
+    "Rapikan portofolio: kumpulkan bukti kerja sesuai jenjang",
+    "Latih wawancara: ceritakan satu kasus arsip yang Anda tangani",
+    "Pindah ke keahlian: siapkan ide makalah dari masalah di kantor",
+    "Sinkronkan data SiARSIPARIS dan cek angka kredit",
+    "Baca UU 43/2009 dan PP 28/2012, lalu rutin latihan soal"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Arsiparis Lengkap",
+  "sub": "Soal model CAT + pembahasan per jenjang",
+  "foot": "Siap sebelum jadwal ukom 2027 keluar"
+ },
+ "cta": "Latihan soal lengkap di ujikom.id"
+}
