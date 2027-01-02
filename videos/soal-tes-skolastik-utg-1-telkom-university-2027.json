@@ -1,0 +1,305 @@
+{
+ "slug": "soal-tes-skolastik-utg-1-telkom-university-2027",
+ "platform": "utbk",
+ "cta_domain": "utbk.or.id",
+ "brand": {
+  "domain": "utbk.or.id",
+  "letter": "U"
+ },
+ "chip": "UTG 1 Telkom University 2027",
+ "format": "youtube-16x9",
+ "title": "10 Soal Tes Skolastik UTG 1 Telkom University 2027 + Pembahasan Lengkap",
+ "sources": [
+  "https://smb.telkomuniversity.ac.id/jalur-seleksi/utg-1/",
+  "https://bewara.co.id/pendaftaran-beasiswa-telkom-university-2027-dibuka-cek-syarat-dan-cara-daftarnya",
+  "https://utbk.or.id/soal-tes-masuk-telkom-university-pembahasan/"
+ ],
+ "sections": [
+  {
+   "kind": "title",
+   "tag": "TES ONLINE 31 JANUARI 2027",
+   "big": "Pendaftaran UTG 1 Telkom University tutup 29 Januari.",
+   "small": "Satu PIN bisa untuk 5 prodi. Jangan sia-siakan karena belum latihan!"
+  },
+  {
+   "cue": "Halo",
+   "kind": "title",
+   "tag": "TES SKOLASTIK",
+   "big": "10 Soal UTG 1 Telkom University 2027 + Pembahasan",
+   "small": "Jadwal • Kisi-kisi 7 subtes • 10 soal + cara cepat • Tips"
+  },
+  {
+   "cue": "Pertama",
+   "kind": "flow",
+   "num": "01",
+   "head": "Jadwal UTG 1 2027",
+   "items": [
+    "Daftar 5 Des – 29 Jan",
+    "Cetak kartu peserta",
+    "Tes online 31 Jan",
+    "Pengumuman menyusul"
+   ],
+   "notes": [
+    "PIN Rp400.000, bisa memilih 1 sampai 5 program studi",
+    "SMA/SMK/MA sederajat semua jurusan, maksimal 25 tahun per 1 Agustus 2027",
+    "Beberapa prodi mensyaratkan tidak buta warna",
+    "Info resmi: smb.telkomuniversity.ac.id"
+   ]
+  },
+  {
+   "cue": "Kedua",
+   "kind": "list",
+   "num": "02",
+   "head": "Kisi-kisi Tes Skolastik",
+   "items": [
+    "Penalaran Umum",
+    "Pengetahuan Kuantitatif",
+    "Pengetahuan dan Pemahaman Umum",
+    "Penalaran Matematika",
+    "Memahami Bacaan dan Menulis",
+    "Literasi Bahasa Indonesia",
+    "Literasi Bahasa Inggris"
+   ]
+  },
+  {
+   "cue": "Kabar baiknya",
+   "kind": "title",
+   "tag": "SEKALI BELAJAR",
+   "big": "Materinya mirip SNBT.",
+   "small": "Latihan untuk UTG 1 sekaligus jadi persiapan UTBK-SNBT."
+  },
+  {
+   "cue": "Sekarang kita masuk",
+   "kind": "title",
+   "tag": "SESI SOAL",
+   "big": "Saatnya Latihan!",
+   "small": "10 soal mewakili 7 subtes. Jawab dulu sebelum pembahasan muncul."
+  }
+ ],
+ "sections_after": [
+  {
+   "cue": "Itu tadi",
+   "kind": "list",
+   "num": "03",
+   "head": "Sebelum 31 Januari",
+   "items": [
+    "Cetak kartu peserta: baru saat itu pendaftaran dinyatakan selesai",
+    "Jangan menunggu 29 Januari untuk mendaftar",
+    "Pakai kelima pilihan prodi, urutkan dari yang paling diminati",
+    "Cek laptop, kamera, dan internet sehari sebelum tes",
+    "Latihan campuran 7 subtes pakai timer"
+   ]
+  },
+  {
+   "cue": "Kalau Anda ingin latihan",
+   "kind": "cta"
+  }
+ ],
+ "cta_slide": {
+  "head": "Latihan Soal Telkom University",
+  "sub": "Tes Skolastik 7 subtes + pembahasan",
+  "foot": "Mulai sekarang, sebelum tes online 31 Januari 2027"
+ },
+ "questions": [
+  {
+   "materi": "Penalaran Umum • Logika",
+   "q": "Jika peserta sudah mencetak kartu peserta, maka pendaftarannya dinyatakan selesai. Pendaftaran Rani belum dinyatakan selesai. Simpulan yang tepat adalah ...",
+   "options": [
+    "Rani belum membeli PIN",
+    "Rani belum mencetak kartu peserta",
+    "Rani belum memilih program studi",
+    "Rani sudah mencetak kartu peserta",
+    "Rani pasti gagal seleksi"
+   ],
+   "answer": "B",
+   "steps": [
+    "P: sudah mencetak kartu",
+    "Q: pendaftaran selesai",
+    "Premis 2: Q tidak terjadi",
+    "Maka P juga tidak terjadi: kartu belum dicetak"
+   ],
+   "trap": "PIN dan prodi (opsi A, C) masuk akal di dunia nyata, tetapi tidak ada di premis.",
+   "trick": "Jika P maka Q. Bila Q salah, P pasti salah. Namanya modus tollens."
+  },
+  {
+   "materi": "Penalaran Umum • Deret Angka",
+   "q": "Perhatikan deret berikut.\n3,  4,  8,  17,  33,  ...\nAngka berikutnya adalah ...",
+   "options": [
+    "49",
+    "50",
+    "54",
+    "58",
+    "66"
+   ],
+   "answer": "D",
+   "steps": [
+    "Selisih: 1, 4, 9, 16",
+    "Itu bilangan kuadrat: 1², 2², 3², 4²",
+    "Selisih berikutnya: 5² = 25",
+    "33 + 25 = 58"
+   ],
+   "trap": "Deretnya mirip dikali dua, lalu memilih 66 (opsi E). Padahal 3 ke 4 tidak dikali dua.",
+   "trick": "Tulis selisihnya dulu. Hafalkan 1, 4, 9, 16, 25: sering muncul sebagai selisih."
+  },
+  {
+   "materi": "Pengetahuan Kuantitatif • Perbandingan",
+   "q": "Diketahui x dan y bilangan bulat positif dengan x + y = 12.\nP = xy   dan   Q = 36\nHubungan P dan Q yang benar adalah ...",
+   "options": [
+    "P lebih besar dari Q",
+    "P lebih kecil dari Q",
+    "P sama dengan Q",
+    "P dua kali Q",
+    "Hubungannya tidak dapat ditentukan"
+   ],
+   "answer": "E",
+   "steps": [
+    "Coba x = 5, y = 7: P = 35, jadi P < Q",
+    "Coba x = 6, y = 6: P = 36, jadi P = Q",
+    "Dua hasil berbeda, keduanya memenuhi syarat",
+    "Jadi hubungannya tidak pasti"
+   ],
+   "trap": "Berhenti setelah satu percobaan, lalu memilih opsi B. Soal tidak menyebut x dan y berbeda.",
+   "trick": "Uji minimal dua pasang angka, termasuk angka kembar. Hasil berubah? Tidak dapat ditentukan."
+  },
+  {
+   "materi": "Pengetahuan Kuantitatif • Persentase",
+   "q": "Harga sebuah laptop dinaikkan 20%, lalu diberi diskon 20% dari harga baru. Harga akhirnya Rp9.600.000. Harga laptop mula-mula adalah ...",
+   "options": [
+    "Rp9.600.000",
+    "Rp9.800.000",
+    "Rp10.000.000",
+    "Rp10.400.000",
+    "Rp11.520.000"
+   ],
+   "answer": "C",
+   "steps": [
+    "Naik 20% = dikali 1,2",
+    "Diskon 20% = dikali 0,8",
+    "1,2 x 0,8 = 0,96",
+    "Harga awal = 9.600.000 : 0,96 = 10.000.000"
+   ],
+   "trap": "Mengira naik 20% lalu turun 20% kembali ke harga semula (opsi A).",
+   "trick": "Naik lalu turun dengan persen sama selalu rugi: 20 x 20 : 100 = 4%. Sisa 96%."
+  },
+  {
+   "materi": "Pengetahuan Umum • Makna Kata",
+   "q": "Mahasiswa bersikap SKEPTIS terhadap rencana itu karena klaimnya belum didukung data. Makna kata 'skeptis' pada kalimat tersebut adalah ...",
+   "options": [
+    "ragu-ragu",
+    "menolak",
+    "marah",
+    "antusias",
+    "tidak tahu"
+   ],
+   "answer": "A",
+   "steps": [
+    "Petunjuk: 'belum didukung data'",
+    "Klaim tanpa data membuat orang kurang percaya",
+    "skeptis = kurang percaya, ragu-ragu"
+   ],
+   "trap": "'Menolak' (opsi B) terlalu jauh. Orang skeptis bisa berubah pikiran jika datanya ada.",
+   "trick": "Baca alasan setelah kata 'karena'. Di situ biasanya ada petunjuk maknanya."
+  },
+  {
+   "materi": "Penalaran Matematika • Pertidaksamaan",
+   "q": "Paket internet A: biaya tetap Rp65.000 ditambah Rp2.000 per GB.\nPaket internet B: biaya tetap Rp20.000 ditambah Rp5.000 per GB.\nPaket A mulai lebih murah ketika pemakaian melebihi ...",
+   "options": [
+    "9 GB",
+    "15 GB",
+    "17 GB",
+    "20 GB",
+    "23 GB"
+   ],
+   "answer": "B",
+   "steps": [
+    "A lebih murah: 65 + 2x < 20 + 5x",
+    "65 - 20 < 5x - 2x",
+    "45 < 3x",
+    "x > 15, jadi melebihi 15 GB"
+   ],
+   "trap": "Menghitung 45 : 5 = 9 (opsi A). Paket A juga punya biaya per GB.",
+   "trick": "Titik impas = selisih biaya tetap : selisih biaya per GB. 45 : 3 = 15."
+  },
+  {
+   "materi": "Penalaran Matematika • Peluang",
+   "q": "Sebuah kelompok belajar terdiri atas 4 siswa putra dan 3 siswa putri. Dua orang dipilih secara acak. Peluang terpilih minimal satu siswa putri adalah ...",
+   "options": [
+    "2/7",
+    "3/7",
+    "4/7",
+    "5/7",
+    "6/7"
+   ],
+   "answer": "D",
+   "steps": [
+    "Semua cara memilih 2 dari 7: 21",
+    "Tanpa putri, 2 dari 4 putra: 6",
+    "Peluang tanpa putri: 6/21 = 2/7",
+    "Minimal satu putri: 1 - 2/7 = 5/7"
+   ],
+   "trap": "Hanya menghitung tepat satu putri: 12/21 = 4/7 (opsi C). Dua putri juga termasuk.",
+   "trick": "Ada kata 'minimal satu'? Hitung 1 dikurangi peluang tidak ada sama sekali."
+  },
+  {
+   "materi": "Membaca & Menulis • Kalimat Efektif",
+   "q": "Kalimat berikut yang efektif adalah ...",
+   "options": [
+    "Bagi peserta tes diwajibkan mencetak kartu.",
+    "Para peserta-peserta wajib mencetak kartu.",
+    "Peserta wajib mencetak kartu sebelum mengikuti tes.",
+    "Karena kartu belum dicetak, sehingga pendaftaran belum selesai.",
+    "Di dalam pengumuman itu menjelaskan jadwal tes."
+   ],
+   "answer": "C",
+   "steps": [
+    "A dan E: subjek hilang karena kata depan di awal",
+    "B: 'para' + kata ulang = jamak ganda",
+    "D: 'karena' dan 'sehingga' dipakai bersamaan",
+    "C: subjek dan predikat jelas, tidak boros"
+   ],
+   "trap": "Opsi A dan E terdengar wajar di percakapan, padahal tidak punya subjek.",
+   "trick": "Tanya: siapa pelakunya? Jika diawali bagi, di dalam, atau untuk, curigai subjeknya hilang."
+  },
+  {
+   "materi": "Literasi Indonesia • Simpulan",
+   "q": "Tahun ini kampus menambah 200 titik Wi-Fi. Namun, keluhan koneksi lambat justru meningkat pada jam kuliah. Hasil pemeriksaan menunjukkan kapasitas jaringan utama tidak ikut ditambah.\nSimpulan yang tepat adalah ...",
+   "options": [
+    "Menambah titik Wi-Fi tidak cukup tanpa menambah kapasitas jaringan utama",
+    "Jumlah titik Wi-Fi sebaiknya dikurangi",
+    "Koneksi lambat terjadi sepanjang hari",
+    "Keluhan muncul karena mahasiswa bertambah",
+    "Menambah titik Wi-Fi tidak ada gunanya sama sekali"
+   ],
+   "answer": "A",
+   "steps": [
+    "Fakta 1: titik Wi-Fi bertambah",
+    "Fakta 2: keluhan malah naik",
+    "Penyebab: kapasitas utama tetap",
+    "Simpulan harus memuat keduanya"
+   ],
+   "trap": "Opsi E berlebihan. Teks hanya menunjukkan bahwa menambah titik saja belum cukup.",
+   "trick": "Waspadai kata ekstrem: sama sekali, selalu, pasti. Cek apakah teks mendukungnya."
+  },
+  {
+   "materi": "Literasi Inggris • Reading",
+   "q": "Online exams save travel time, but they depend on a stable connection. Students who test their devices a day earlier can fix problems before the exam starts. Those who do not may lose valuable minutes.\nWhat does the author suggest?",
+   "options": [
+    "Online exams are easier than paper exams",
+    "Students should avoid online exams",
+    "A stable connection is not important",
+    "Students should travel a day earlier",
+    "Checking devices early can prevent lost time"
+   ],
+   "answer": "E",
+   "steps": [
+    "Kalimat 1: kelebihan dan syaratnya",
+    "Kalimat 2: cek perangkat sehari sebelumnya",
+    "Kalimat 3: akibat jika tidak dicek",
+    "Saran penulis: periksa perangkat lebih awal"
+   ],
+   "trap": "Opsi D memakai kata 'a day earlier' dari teks, tetapi kegiatannya diganti: travel.",
+   "trick": "Jangan pilih karena katanya sama. Cocokkan maknanya dengan kalimat di teks."
+  }
+ ],
+ "cta": "Latihan soal lengkap di utbk.or.id"
+}
